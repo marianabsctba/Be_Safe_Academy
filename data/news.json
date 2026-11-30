@@ -1,6 +1,123 @@
 {
-  "updated_at": "2026-11-30T00:28:11.738726+00:00",
+  "updated_at": "2026-11-30T13:58:49.540804+00:00",
   "items": [
+    {
+      "title": "A seguradora Pacific Blue Cross investiga ataque cibernético",
+      "summary": "A seguradora canadense Pacific Blue Cross está investigando um grande incidente cibernético que afetou alguns de seus sistemas e deixou seu site offline. [...]",
+      "category": "INCIDENTES",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
+      "published": "2026-11-30T13:08:08+00:00",
+      "image": ""
+    },
+    {
+      "title": "Falha crítica do RabbitMQ OAuth2 pode conceder acesso de administrador sem credenciais",
+      "summary": "Uma vulnerabilidade crítica no corretor de mensagens RabbitMQ permite que qualquer pessoa que possa acessar a porta de gerenciamento crie tokens de acesso privilegiado sem credenciais em implantações que usam o login OAuth2 do plug-in de gerenciamento. Os mant",
+      "category": "VULNERABILIDADES",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
+      "published": "2026-11-30T12:23:02+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhoSmv1wVrvDjv-wA339pSP0_Z4HGtw1JngF5I6qBEC6NYUfAcPSpSDzFJBbKNGwOEZ5f119weBXHmo5gtdjetJm64uqyVs2iqY1dWZUaJxoN3tzQJ5OoY-kPNvG3mrBdRSD9TvcqzTZEnSf3cSehG6neViAmVnKG6pNzDNeygTowIJg0nfXfgIsfdHIDw/s1600/rabbitmq.jpg"
+    },
+    {
+      "title": "ThreatBook elimina versão de código aberto do CyberStrikeAI depois que hackers o usam para automatizar ataques",
+      "summary": "A empresa chinesa de segurança cibernética ThreatBook, que adquiriu a plataforma de testes de penetração de inteligência artificial (IA) de código aberto CyberStrikeAI no final de setembro de 2026, disse que está descontinuando imediatamente a ferramenta após ",
+      "category": "AMEAÇAS",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
+      "published": "2026-11-30T12:04:14+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEihlNUzjWAY_QykmrTP0aDu2ATGVPIg-xBZzyBdYqfRqARShZdL0-GpGlmj8KKNHQ-l6Yhzy1UEciyX1cGQYpYUx0soXN37ICfPhH7-TDrlLQHoI0bCKZ9YaLBvWbhlYvjtNpO7EHLHWx9upzVovS5zGXgLdbXumvGsAris9utNvZQUh0zBXRCVbQ8o-e-J/s1600/CyberStrikeAI.jpg"
+    },
+    {
+      "title": "Quântica e segurança cibernética – tudo o que você queria saber, mas tinha medo de perguntar",
+      "summary": "A computação quântica é uma tecnologia emergente com potencial para enormes benefícios e riscos não insignificantes para a criptografia atual. O post Quantum e segurança cibernética – tudo o que você queria saber, mas tinha medo de perguntar apareceu pela prim",
+      "category": "DEFESA",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/quantum-and-cybersecurity-everything-you-wanted-to-know-but-were-afraid-to-ask/",
+      "published": "2026-11-30T12:00:00+00:00",
+      "image": ""
+    },
+    {
+      "title": "Líder do grupo Com pega 14,5 anos por chantagear meninas",
+      "summary": "Um dos líderes do “The Com”, um coletivo de crimes cibernéticos online que tem como alvo crianças e adolescentes, foi condenado a 14 anos e meio de prisão por chantagear um número não revelado de meninas. [...]",
+      "category": "DEFESA",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/",
+      "published": "2026-11-30T11:24:10+00:00",
+      "image": ""
+    },
+    {
+      "title": "Falha crítica do RubyGems pode permitir que qualquer editor de Gem execute código no registro",
+      "summary": "RubyGems.org, o registro central das gems da comunidade Ruby, corrigiu uma falha crítica que permitia que qualquer conta com uma chave de API compatível com push alimentasse uma expressão regular controlada pelo invasor nos metadados de um upload de gem. Em te",
+      "category": "INCIDENTES",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
+      "published": "2026-11-30T10:43:14+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4kOAlrNdJPeiYZ8iWNwxba58TktUoF3Ei1ERYUi2vmGcBHdmyaB2FsRHJ0hTkr6DB4ZbMrqK02q-SVbKjpLfunNog-q9O-AXRBuhbOIa4u3p4BXA_9pQt4qZYA9hgc3nxHip1HUIKXaWq7yF7p-6sQ6jYxjYs67wS_CqiGYt4cTP8lr-ZvzFfV5WaMTk/s1600/rubygems.jpg"
+    },
+    {
+      "title": "Desenvolvedor do RuneScape divulga violação e alerta jogadores para alterarem senhas",
+      "summary": "A Jagex, desenvolvedora e editora britânica de videogames por trás do RuneScape e do Old School RuneScape, disse aos jogadores que os invasores roubaram seus dados após violar seus sistemas. [...]",
+      "category": "INCIDENTES",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
+      "published": "2026-11-30T10:10:14+00:00",
+      "image": ""
+    },
+    {
+      "title": "Violação de dados científicos de Boston expõe 177 mil pessoas",
+      "summary": "A violação de dados foi descoberta em 12 de maio e foi resultado de um ataque de phishing de voz (vishing). A postagem Violação de dados da Boston Scientific expõe 177.000 pessoas apareceu pela primeira vez na SecurityWeek.",
+      "category": "AMEAÇAS",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/",
+      "published": "2026-11-30T10:02:45+00:00",
+      "image": ""
+    },
+    {
+      "title": "A violação de dados do easyDNS expõe informações pessoais do cliente, chaves AWS",
+      "summary": "O registrador canadense de nomes de domínio easyDNS diz que os invasores roubaram informações pessoais de alguns clientes e chaves da AWS após violar sua conta da AWS na semana passada. [...]",
+      "category": "INCIDENTES",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
+      "published": "2026-11-30T08:53:56+00:00",
+      "image": ""
+    },
+    {
+      "title": "Malware Android atinge 182 bancos e usa IA para encontrar vítimas com mais dinheiro",
+      "summary": "Pesquisadores de segurança cibernética divulgaram detalhes de um malware bancário e de criptomoeda para Android chamado Godfather Tech (教父科技), projetado para se passar por 182 bancos em 56 países e territórios e 38 plataformas de criptografia e pagamento. As d",
+      "category": "AMEAÇAS",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
+      "published": "2026-11-30T08:51:11+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjdXD_6WFJuQRa-JsiOMUM5sTWr6pK5VGRLdNfvn3leJlrHqI04TAgHA2Y6SuCVKVrGy-rTe83tiaNHAYqfdjjtg6bdHg6e17LIrBqO0ff3nSX3ZHvAYO0msokLYC4neEAO-NWHpoiUUwJkxVdz4JvE1s6uTEd8vmf9Kpesn9DTil5gwMZ8L8LS1jMBnNBH/s1600/android-trojan.jpg"
+    },
+    {
+      "title": "Malware Android atinge 182 bancos e usa IA para encontrar vítimas com mais dinheiro - The Hacker News",
+      "summary": "Malware Android atinge 182 bancos e usa IA para encontrar vítimas com mais dinheiro The Hacker News",
+      "category": "AMEAÇAS",
+      "source": "The Hacker News",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNazBocmRfMkVCUUFuY0JqMVJDbWIwTURlQ20tYzVnUDJCbE5XcEdJTGVnWkdod1VKNnJ3ZlRrYzJQYmpvNUJkTXc4NFZ3Q1F0YmFZSF92VUJjYWkxc2M5Q2FGQy1TcUdvaFpoN3IydTdqZUUwMVhtNXZSWVg4UlhfY2lR?oc=5",
+      "published": "2026-11-30T08:51:00+00:00",
+      "image": ""
+    },
+    {
+      "title": "O departamento governamental que mais gasta no Reino Unido confirma que foi atingido por um ataque cibernético",
+      "summary": "O Departamento do Trabalho e Pensões do Reino Unido desligou os seus sistemas devido a um ataque cibernético deliberado. A postagem O departamento governamental que mais gasta no Reino Unido confirma que foi atingido por um ataque cibernético apareceu pela pri",
+      "category": "INCIDENTES",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/",
+      "published": "2026-11-30T08:22:53+00:00",
+      "image": ""
+    },
+    {
+      "title": "Falha crítica de Erlang/OTP TLS pode permitir que invasores se façam passar por servidores e interceptem tráfego criptografado",
+      "summary": "Uma falha crítica de segurança foi divulgada na implementação do cliente TLS Erlang/Open Telecom Platform (OTP) que um invasor poderia explorar para se passar por um servidor HTTPS/TLS legítimo e interceptar a comunicação criptografada. A vulnerabilidade, rast",
+      "category": "VULNERABILIDADES",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
+      "published": "2026-11-30T05:46:07+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjSV7VTLNMK923QJh8PgwDBLvHpDfXp0nPkruTsKNpTxvql17Egs7oaHcn_ULspUPfy0vdzPs3odx69ae4LKf4IlUhZSQMmuWm6rkT48-RcYdSH2ZOJmd0HGAMVjro9ALQH8gBlby1iOSN55mni-mJGsvZ1LdFul6LNe3Lb2y8dmo1WrBL_nAkVbAcZp2GY/s1600/erlang.jpg"
+    },
     {
       "title": "Defesa contra ARTEX com Microsoft Perception",
       "summary": "ARTEX ataca na velocidade da máquina. Veja como o Microsoft Perception transforma um artigo sobre ameaças em verificações de exposição, detecções e correções priorizadas. A postagem Defendendo-se contra ARTEX com Microsoft Perception apareceu pela primeira vez",
@@ -21,7 +138,7 @@
     },
     {
       "title": "Webz.io lança APIs dark web de autoatendimento com créditos mensais gratuitos",
-      "summary": "Webz.io lançou cinco APIs de autoatendimento da dark web para ajudar as equipes de segurança a descobrir contas violadas, cookies de sessão roubados, chaves de API expostas e discussões clandestinas sobre suas organizações. As APIs incluem US$ 5 em créditos me",
+      "summary": "Webz.io lançou cinco APIs dark web de autoatendimento para ajudar as equipes de segurança a descobrir contas violadas, cookies de sessão roubados, chaves de API expostas e discussões clandestinas sobre suas organizações. As APIs incluem US$ 5 em créditos mensa",
       "category": "INCIDENTES",
       "source": "BleepingComputer",
       "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
@@ -45,123 +162,6 @@
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPajIyUVUwMld2OFlHRldnWXh6RXo5V2NhTEpPWFF1T2ZOdmg3c0RLbTRLc2ZPMlpQbmxUWXJRdGdfZFZjWWhpZVhoMFdMTkM2YVlUbWtxeU93amd1YVY0ZUR5ZWh0UEFUaVRnODJkUUs5ZGYxaWVITE9JU0pWTklGY25CMGZkS1lPRm5vaWJndjhXcklIdzJuYWR5NWpiVkNRQ3V1MkhkNm9RdmxLcWMzRjcxY2tmUQ?oc=5",
       "published": "2026-11-29T08:30:58+00:00",
       "image": ""
-    },
-    {
-      "title": "College Board confirma violação de dados após alterações não autorizadas de senha",
-      "summary": "O College Board confirmou que sofreu uma violação de dados depois que os alunos relataram mudanças inesperadas de senha no Dia de Ação de Graças, e a organização disse que os agentes da ameaça obtiveram acesso ao registro de suas contas e aos sistemas de solic",
-      "category": "AMEAÇAS",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
-      "published": "2026-11-28T17:45:59+00:00",
-      "image": ""
-    },
-    {
-      "title": "Utilitários Q-Dir e DesktopOK do Windows comprometidos para enviar Python RAT",
-      "summary": "Os canais de distribuição oficiais dos utilitários Q-Dir e DesktopOK do Windows foram comprometidos para fornecer instaladores trojanizados contendo malware de acesso remoto baseado em Python. [...]",
-      "category": "AMEAÇAS",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
-      "published": "2026-11-28T15:32:49+00:00",
-      "image": ""
-    },
-    {
-      "title": "Gerenciador de senhas pCloud atingido por ataque cibernético envolvendo exposição de endereço de e-mail e tentativas de login",
-      "summary": "O gerenciador de senhas multiplataforma pCloud Pass confirmou que foi alvo de um ataque cibernético depois que usuários relataram ter visto dispositivos desconhecidos conectados às suas contas. “Ocorreu um ataque cibernético direcionado ao pCloud Pass, que foi",
-      "category": "INCIDENTES",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
-      "published": "2026-11-28T08:08:11+00:00",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEizySCkvtf5mXH_3zoxzuk-QyEdUnYmspglEsVYdqRITloUFrUDZCQJcwtQG09teFmXo2IJOknOQb7CXhUpjKjGnadD6TuOIvVWIoWmKcaxb8-1uwf-3AiXZPYCFf2RzDkHNZ06d2Q5OS6AcCV7JHjTACCJH2f5aipC8vllpOwj1dSBYQJtqJ_wDc5nXQwU/s1600/pcloud.jpg"
-    },
-    {
-      "title": "Gerenciador de senhas pCloud atingido por ataque cibernético envolvendo exposição de endereço de e-mail e tentativas de login - The Hacker News",
-      "summary": "Gerenciador de senhas pCloud atingido por ataque cibernético envolvendo exposição de endereço de e-mail e tentativas de login The Hacker News",
-      "category": "INCIDENTES",
-      "source": "The Hacker News",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbjVBbUkwQVdNZU5PWmgtTmJQM19WVVBHLWFnd2VTWlFPM0JDQkU1WlR6WnZyLVhwQTlZQ2JxVDh0VlotYzFNTno2aUNGeEtiRTJaU2hCNUtTTmMwb2FXdEJsUFFxSmFDeEhDVFoxN3Rkc3k4ZDRSXzk2dS0tck1fTQ?oc=5",
-      "published": "2026-11-28T08:08:00+00:00",
-      "image": ""
-    },
-    {
-      "title": "pCloud confirma hack do gerenciador de senhas após alertas de login suspeitos",
-      "summary": "O gerenciador de senhas pCloud Pass sofreu um ataque cibernético, com usuários relatando que dispositivos desconhecidos haviam se conectado às suas contas mesmo com a autenticação de dois fatores (2FA) habilitada. [...]",
-      "category": "INCIDENTES",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
-      "published": "2026-11-27T19:26:04+00:00",
-      "image": ""
-    },
-    {
-      "title": "Nova violação de dados da Boston Scientific expõe informações médicas pessoais",
-      "summary": "A empresa de tecnologia médica Boston Scientific está enviando avisos de violação de dados a indivíduos afetados por um ataque cibernético à empresa. [...]",
-      "category": "INCIDENTES",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
-      "published": "2026-11-27T18:57:42+00:00",
-      "image": ""
-    },
-    {
-      "title": "Cacti zero-day sem patch com PoC público oferece execução remota de código",
-      "summary": "Uma vulnerabilidade de dia zero na plataforma de monitoramento de rede Cacti foi divulgada publicamente, juntamente com uma exploração de prova de conceito que permite que invasores não autenticados executem comandos em servidores vulneráveis. [...]",
-      "category": "VULNERABILIDADES",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
-      "published": "2026-11-27T17:06:13+00:00",
-      "image": ""
-    },
-    {
-      "title": "Supostos hackers ligados ao Vietnã visam o Sudeste Asiático em campanha de espionagem no Mar da China Meridional",
-      "summary": "Um grupo de hackers patrocinado pelo Vietnã foi atribuído a ataques direcionados a organizações militares, governamentais e legislativas do Sudeste Asiático, com o objetivo de coletar informações sobre a defesa do Mar do Sul da China e acordos militares. O con",
-      "category": "INCIDENTES",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
-      "published": "2026-11-27T16:36:11+00:00",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj19T-kU1dmVfKt2PtUQ2I25MGovj8kmv6lMkk6inlif4yLeezJS4kVRTvsARL5UkpTT66jYru6k2b5bmWfjjlkmG4JznSKmkmd4ldXcyxTw3xsU5nP6_jxfWMw9thW37m5usfr-eWAZBHq6bPuS613CIx9XgWxPcSVFcZVgz_9tWd5Nu8YWAxexuqcVPrN/s1600/data.jpg"
-    },
-    {
-      "title": "Matters.AI consegue a maior pré-série de segurança cibernética da Índia, uma rodada para combater os riscos de dados de IA",
-      "summary": "A startup de segurança consolida quatro ferramentas de segurança legadas em uma plataforma autônoma que usa IA sensível ao contexto para rastrear a linhagem de dados confidenciais, analisar a intenção do usuário e remediar automaticamente ameaças em ambientes ",
-      "category": "AMEAÇAS",
-      "source": "Dark Reading",
-      "url": "https://www.darkreading.com/cyber-risk/matters-india-cybersecurity-pre-series-ai-data-risks",
-      "published": "2026-11-27T15:27:20+00:00",
-      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blte7893676670a76d5/6aa13f3e0a3bef09c363535c/Data_security(1800)_ber1a_Alamy.png?width=720&quality=80&disable=upscale"
-    },
-    {
-      "title": "Plataforma em nuvem da Força Aérea dos EUA supostamente hackeada na última violação federal",
-      "summary": "Os hackers teriam violado a plataforma de computação Cloud One da Força Aérea dos EUA, somando-se a uma recente onda de ataques cibernéticos que afetaram agências governamentais dos EUA, incluindo o FBI, a CIA e o Departamento do Tesouro. [...]",
-      "category": "INCIDENTES",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
-      "published": "2026-11-27T15:09:40+00:00",
-      "image": ""
-    },
-    {
-      "title": "Seu firewall não é suficiente: o risco oculto das VMs não gerenciadas",
-      "summary": "Máquinas virtuais esquecidas, servidores sem patches e permissões de acesso excessivas podem criar pontos cegos de segurança em toda a infraestrutura de TI. O ISPsystem explica como o gerenciamento centralizado da infraestrutura, os controles de acesso e a aut",
-      "category": "VULNERABILIDADES",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/",
-      "published": "2026-11-27T15:00:10+00:00",
-      "image": ""
-    },
-    {
-      "title": "Malwarebytes Antivirus: ganhe 50% de desconto durante a Black Friday 2026",
-      "summary": "A promoção 2026 Black Friday e Cyber ​​​​Monday da Malwarebytes já está no ar, oferecendo 50% de desconto em assinaturas de segurança para indivíduos, famílias e pequenas empresas, incluindo software antivírus, VPN, proteção contra roubo de identidade e serviç",
-      "category": "AMEAÇAS",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026/",
-      "published": "2026-11-27T14:22:06+00:00",
-      "image": ""
-    },
-    {
-      "title": "Falhas no 'Modo Deus' podem causar estragos no controle de fronteiras",
-      "summary": "Os atacantes poderiam ter perturbado a entrada de viajantes na Nigéria, Etiópia, Zâmbia, Sri Lanka, Fiji e Gana através de várias vulnerabilidades nos seus sistemas online de vistos e imigração.",
-      "category": "INCIDENTES",
-      "source": "Dark Reading",
-      "url": "https://www.darkreading.com/vulnerabilities-threats/god-mode-flaws-wreak-border-control-havoc",
-      "published": "2026-11-27T14:00:00+00:00",
-      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf04ed1ecab1b2c42/66cc9d45781c434a1b20ebb3/airport1800_RoadPix_alamy.jpg?width=720&quality=80&disable=upscale"
     }
   ]
 }
