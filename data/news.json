@@ -1,166 +1,166 @@
 {
-  "updated_at": "2026-11-30T13:58:49.540804+00:00",
+  "updated_at": "2026-12-01T05:54:08.923446+00:00",
   "items": [
     {
-      "title": "A seguradora Pacific Blue Cross investiga ataque cibernético",
-      "summary": "A seguradora canadense Pacific Blue Cross está investigando um grande incidente cibernético que afetou alguns de seus sistemas e deixou seu site offline. [...]",
-      "category": "INCIDENTES",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
-      "published": "2026-11-30T13:08:08+00:00",
-      "image": ""
-    },
-    {
-      "title": "Falha crítica do RabbitMQ OAuth2 pode conceder acesso de administrador sem credenciais",
-      "summary": "Uma vulnerabilidade crítica no corretor de mensagens RabbitMQ permite que qualquer pessoa que possa acessar a porta de gerenciamento crie tokens de acesso privilegiado sem credenciais em implantações que usam o login OAuth2 do plug-in de gerenciamento. Os mant",
+      "title": "Hackers exploram Rejetto HFS para atingir servidores Check Point enquanto CISA sinaliza duas falhas",
+      "summary": "A Agência de Segurança Cibernética e de Infraestrutura dos EUA (CISA) adicionou na segunda-feira duas falhas de segurança que afetam o Rejetto HTTP File Server (HFS) e o TYPO3 ao seu catálogo de Vulnerabilidades Exploradas Conhecidas (KEV), citando evidências ",
       "category": "VULNERABILIDADES",
       "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
-      "published": "2026-11-30T12:23:02+00:00",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhoSmv1wVrvDjv-wA339pSP0_Z4HGtw1JngF5I6qBEC6NYUfAcPSpSDzFJBbKNGwOEZ5f119weBXHmo5gtdjetJm64uqyVs2iqY1dWZUaJxoN3tzQJ5OoY-kPNvG3mrBdRSD9TvcqzTZEnSf3cSehG6neViAmVnKG6pNzDNeygTowIJg0nfXfgIsfdHIDw/s1600/rabbitmq.jpg"
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
+      "published": "2026-12-01T05:10:24+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhduix_BoU74-W3_CAP_JZj6x8gpCgJE_PasM8nMrlWGeyS3Ocuo5QuJZdIO6LWWbAUP-kZI9rWUzBBwQefs8if9RGkKf1mrTCcKTUg403Nisnr5ro7KkqTHLkG1bqiPqGcrpx5St7lwhJ1Qg37Cd16AAOedrK33dMuwM4oIwHO6C_9ZJfXWdQqXQfmuUPf/s1600/cisa.png"
     },
     {
-      "title": "ThreatBook elimina versão de código aberto do CyberStrikeAI depois que hackers o usam para automatizar ataques",
-      "summary": "A empresa chinesa de segurança cibernética ThreatBook, que adquiriu a plataforma de testes de penetração de inteligência artificial (IA) de código aberto CyberStrikeAI no final de setembro de 2026, disse que está descontinuando imediatamente a ferramenta após ",
-      "category": "AMEAÇAS",
+      "title": "Claude AI encontra ataque quântico em matemática ML-KEM e ML-DSA, mas está longe de ser prático",
+      "summary": "Um algoritmo quântico encontrado pelos modelos Claude não lançados da Anthropic pode, em teoria, resolver alguns dos problemas matemáticos por trás do ML-KEM e ML-DSA mais rápido do que qualquer método conhecido anteriormente, à medida que os tamanhos das chav",
+      "category": "INCIDENTES",
       "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
-      "published": "2026-11-30T12:04:14+00:00",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEihlNUzjWAY_QykmrTP0aDu2ATGVPIg-xBZzyBdYqfRqARShZdL0-GpGlmj8KKNHQ-l6Yhzy1UEciyX1cGQYpYUx0soXN37ICfPhH7-TDrlLQHoI0bCKZ9YaLBvWbhlYvjtNpO7EHLHWx9upzVovS5zGXgLdbXumvGsAris9utNvZQUh0zBXRCVbQ8o-e-J/s1600/CyberStrikeAI.jpg"
+      "url": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
+      "published": "2026-12-01T02:29:47+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjM_0wvLhQvwoXi6OAlaPQ2ZAQ8yab8KxfcdC_4ZDasZ0GZoQxhbxXF1UGDZihcvavgB7n6PwDMUSs89a3ILRaGmMFPI-RuG_gEqNIOKsWtQTNjdR7tF9Lc5lXyMxuG_HBzDb5cffN1DADnDpUQlget24nPeQhNrwDRzQl9z1QFnJX0QB1wIwUUT8pbyAs/s1600/Anthropic.png"
     },
     {
-      "title": "Quântica e segurança cibernética – tudo o que você queria saber, mas tinha medo de perguntar",
-      "summary": "A computação quântica é uma tecnologia emergente com potencial para enormes benefícios e riscos não insignificantes para a criptografia atual. O post Quantum e segurança cibernética – tudo o que você queria saber, mas tinha medo de perguntar apareceu pela prim",
-      "category": "DEFESA",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/quantum-and-cybersecurity-everything-you-wanted-to-know-but-were-afraid-to-ask/",
-      "published": "2026-11-30T12:00:00+00:00",
-      "image": ""
-    },
-    {
-      "title": "Líder do grupo Com pega 14,5 anos por chantagear meninas",
-      "summary": "Um dos líderes do “The Com”, um coletivo de crimes cibernéticos online que tem como alvo crianças e adolescentes, foi condenado a 14 anos e meio de prisão por chantagear um número não revelado de meninas. [...]",
+      "title": "A nova atualização do Google Authenticator bloqueia as contas dos usuários do iOS 27",
+      "summary": "Uma nova atualização do Google Authenticator lançada hoje está fazendo com que o aplicativo trave imediatamente após o lançamento em iPhones com iOS 27, impedindo que os usuários acessem seus códigos de autenticação de dois fatores (2FA) e bloqueando algumas d",
       "category": "DEFESA",
       "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/",
-      "published": "2026-11-30T11:24:10+00:00",
+      "url": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
+      "published": "2026-11-30T23:16:29+00:00",
       "image": ""
     },
     {
-      "title": "Falha crítica do RubyGems pode permitir que qualquer editor de Gem execute código no registro",
-      "summary": "RubyGems.org, o registro central das gems da comunidade Ruby, corrigiu uma falha crítica que permitia que qualquer conta com uma chave de API compatível com push alimentasse uma expressão regular controlada pelo invasor nos metadados de um upload de gem. Em te",
-      "category": "INCIDENTES",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
-      "published": "2026-11-30T10:43:14+00:00",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4kOAlrNdJPeiYZ8iWNwxba58TktUoF3Ei1ERYUi2vmGcBHdmyaB2FsRHJ0hTkr6DB4ZbMrqK02q-SVbKjpLfunNog-q9O-AXRBuhbOIa4u3p4BXA_9pQt4qZYA9hgc3nxHip1HUIKXaWq7yF7p-6sQ6jYxjYs67wS_CqiGYt4cTP8lr-ZvzFfV5WaMTk/s1600/rubygems.jpg"
+      "title": "Android Fraud Toolkit coloca 182 bancos na mira",
+      "summary": "O malware Android da Godfather Tech se junta a um número crescente de ferramentas de crimeware móvel que usam IA para avaliar a situação financeira da vítima.",
+      "category": "AMEAÇAS",
+      "source": "Dark Reading",
+      "url": "https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs",
+      "published": "2026-11-30T22:09:52+00:00",
+      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt1c7408624f105460/6b0deae55c0104092ad54fed/mobile_HappyEva_shutterstock.jpg?width=720&quality=80&disable=upscale"
     },
     {
-      "title": "Desenvolvedor do RuneScape divulga violação e alerta jogadores para alterarem senhas",
-      "summary": "A Jagex, desenvolvedora e editora britânica de videogames por trás do RuneScape e do Old School RuneScape, disse aos jogadores que os invasores roubaram seus dados após violar seus sistemas. [...]",
+      "title": "Turnitin confirma dados de alunos expostos em violação de plataforma educacional",
+      "summary": "A empresa de tecnologia educacional Turnitin divulgou uma atualização sobre o ataque cibernético da semana passada, confirmando que os agentes da ameaça obtiveram acesso não autorizado a determinados sistemas entre 1º de outubro e 23 de novembro.",
+      "category": "AMEAÇAS",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
+      "published": "2026-11-30T21:26:26+00:00",
+      "image": ""
+    },
+    {
+      "title": "O papel em evolução do CISO: do risco à resiliência",
+      "summary": "Neste vídeo, Renee Guttmann, ex-CISO de longa data, reflete sobre mais de três décadas de segurança cibernética, compartilhando lições sobre a construção de programas de segurança em grandes empresas globais e como ser um líder cibernético mudou.",
+      "category": "DEFESA",
+      "source": "Dark Reading",
+      "url": "https://www.darkreading.com/cybersecurity-operations/ciso-evolving-role-risk-resilience",
+      "published": "2026-11-30T20:48:18+00:00",
+      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltfda6190451ba3b07/6b0dbf55d60f222af60686a7/leadership1800_Maskot_GettyImages.jpg?width=720&quality=80&disable=upscale"
+    },
+    {
+      "title": "Dm de drogaria alemã divulga violação de dados de clientes do Bazaarvoice",
+      "summary": "A varejista de drogarias alemã dm informou aos clientes que suas informações pessoais foram expostas em uma violação de dados no Bazaarvoice, um serviço terceirizado que ela usa para coletar e gerenciar avaliações de produtos. [...]",
       "category": "INCIDENTES",
       "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
-      "published": "2026-11-30T10:10:14+00:00",
+      "url": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
+      "published": "2026-11-30T20:18:59+00:00",
       "image": ""
     },
     {
-      "title": "Violação de dados científicos de Boston expõe 177 mil pessoas",
-      "summary": "A violação de dados foi descoberta em 12 de maio e foi resultado de um ataque de phishing de voz (vishing). A postagem Violação de dados da Boston Scientific expõe 177.000 pessoas apareceu pela primeira vez na SecurityWeek.",
-      "category": "AMEAÇAS",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/",
-      "published": "2026-11-30T10:02:45+00:00",
-      "image": ""
-    },
-    {
-      "title": "A violação de dados do easyDNS expõe informações pessoais do cliente, chaves AWS",
-      "summary": "O registrador canadense de nomes de domínio easyDNS diz que os invasores roubaram informações pessoais de alguns clientes e chaves da AWS após violar sua conta da AWS na semana passada. [...]",
-      "category": "INCIDENTES",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
-      "published": "2026-11-30T08:53:56+00:00",
-      "image": ""
-    },
-    {
-      "title": "Malware Android atinge 182 bancos e usa IA para encontrar vítimas com mais dinheiro",
-      "summary": "Pesquisadores de segurança cibernética divulgaram detalhes de um malware bancário e de criptomoeda para Android chamado Godfather Tech (教父科技), projetado para se passar por 182 bancos em 56 países e territórios e 38 plataformas de criptografia e pagamento. As d",
-      "category": "AMEAÇAS",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
-      "published": "2026-11-30T08:51:11+00:00",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjdXD_6WFJuQRa-JsiOMUM5sTWr6pK5VGRLdNfvn3leJlrHqI04TAgHA2Y6SuCVKVrGy-rTe83tiaNHAYqfdjjtg6bdHg6e17LIrBqO0ff3nSX3ZHvAYO0msokLYC4neEAO-NWHpoiUUwJkxVdz4JvE1s6uTEd8vmf9Kpesn9DTil5gwMZ8L8LS1jMBnNBH/s1600/android-trojan.jpg"
-    },
-    {
-      "title": "Malware Android atinge 182 bancos e usa IA para encontrar vítimas com mais dinheiro - The Hacker News",
-      "summary": "Malware Android atinge 182 bancos e usa IA para encontrar vítimas com mais dinheiro The Hacker News",
-      "category": "AMEAÇAS",
-      "source": "The Hacker News",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNazBocmRfMkVCUUFuY0JqMVJDbWIwTURlQ20tYzVnUDJCbE5XcEdJTGVnWkdod1VKNnJ3ZlRrYzJQYmpvNUJkTXc4NFZ3Q1F0YmFZSF92VUJjYWkxc2M5Q2FGQy1TcUdvaFpoN3IydTdqZUUwMVhtNXZSWVg4UlhfY2lR?oc=5",
-      "published": "2026-11-30T08:51:00+00:00",
-      "image": ""
-    },
-    {
-      "title": "O departamento governamental que mais gasta no Reino Unido confirma que foi atingido por um ataque cibernético",
-      "summary": "O Departamento do Trabalho e Pensões do Reino Unido desligou os seus sistemas devido a um ataque cibernético deliberado. A postagem O departamento governamental que mais gasta no Reino Unido confirma que foi atingido por um ataque cibernético apareceu pela pri",
-      "category": "INCIDENTES",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/",
-      "published": "2026-11-30T08:22:53+00:00",
-      "image": ""
-    },
-    {
-      "title": "Falha crítica de Erlang/OTP TLS pode permitir que invasores se façam passar por servidores e interceptem tráfego criptografado",
-      "summary": "Uma falha crítica de segurança foi divulgada na implementação do cliente TLS Erlang/Open Telecom Platform (OTP) que um invasor poderia explorar para se passar por um servidor HTTPS/TLS legítimo e interceptar a comunicação criptografada. A vulnerabilidade, rast",
+      "title": "Campanha 'React2Keys' saqueia credenciais organizacionais via React2Shell",
+      "summary": "Um invasor automatizou a exploração da falha crítica ‘React2Shell’ Next.js, coletando dezenas de milhares de credenciais de sistemas de nuvem, IA e CI/CD em mais de 400 organizações.",
       "category": "VULNERABILIDADES",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
-      "published": "2026-11-30T05:46:07+00:00",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjSV7VTLNMK923QJh8PgwDBLvHpDfXp0nPkruTsKNpTxvql17Egs7oaHcn_ULspUPfy0vdzPs3odx69ae4LKf4IlUhZSQMmuWm6rkT48-RcYdSH2ZOJmd0HGAMVjro9ALQH8gBlby1iOSN55mni-mJGsvZ1LdFul6LNe3Lb2y8dmo1WrBL_nAkVbAcZp2GY/s1600/erlang.jpg"
+      "source": "Dark Reading",
+      "url": "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell",
+      "published": "2026-11-30T19:36:32+00:00",
+      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt7d5689e35f4a9126/6b0dd16bfa9b8385baebfa50/silver_key_ring-Nicolae_Popescu-GettyImages-2228662222.jpg?width=720&quality=80&disable=upscale"
     },
     {
-      "title": "Defesa contra ARTEX com Microsoft Perception",
-      "summary": "ARTEX ataca na velocidade da máquina. Veja como o Microsoft Perception transforma um artigo sobre ameaças em verificações de exposição, detecções e correções priorizadas. A postagem Defendendo-se contra ARTEX com Microsoft Perception apareceu pela primeira vez",
-      "category": "AMEAÇAS",
-      "source": "Microsoft Security",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/",
-      "published": "2026-11-29T18:15:41+00:00",
-      "image": ""
-    },
-    {
-      "title": "New Balance Japan sofre violação expondo 3,7 milhões de registros de clientes",
-      "summary": "A New Balance Japan anunciou que sofreu uma violação de dados de terceiros que expôs 3,74 milhões de registros de clientes de sua loja online. [...]",
-      "category": "INCIDENTES",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
-      "published": "2026-11-29T15:16:42+00:00",
-      "image": ""
-    },
-    {
-      "title": "Webz.io lança APIs dark web de autoatendimento com créditos mensais gratuitos",
-      "summary": "Webz.io lançou cinco APIs dark web de autoatendimento para ajudar as equipes de segurança a descobrir contas violadas, cookies de sessão roubados, chaves de API expostas e discussões clandestinas sobre suas organizações. As APIs incluem US$ 5 em créditos mensa",
-      "category": "INCIDENTES",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
-      "published": "2026-11-29T14:20:29+00:00",
-      "image": ""
-    },
-    {
-      "title": "Hackers invadiram o sistema de computação em nuvem da Força Aérea, mas partes críticas não foram afetadas",
-      "summary": "O incidente está sendo investigado pelo Conselho de Segurança Nacional e pelo Conselho de Segurança Interna da Casa Branca. A postagem Hackers entraram no sistema de computação em nuvem da Força Aérea, mas partes críticas não foram afetadas apareceu pela prime",
-      "category": "INCIDENTES",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
-      "published": "2026-11-29T08:30:58+00:00",
-      "image": ""
-    },
-    {
-      "title": "Hackers invadiram o sistema de computação em nuvem da Força Aérea, mas partes críticas não foram afetadas",
-      "summary": "Hackers invadiram o sistema de computação em nuvem da Força Aérea, mas partes críticas não foram afetadas SecurityWeek",
+      "title": "A importância do código aberto para proteger cargas de trabalho de IA: destaques da KubeCon 2026",
+      "summary": "Principais conclusões para equipes de segurança da comunidade nativa da nuvem com novas ferramentas de código aberto para adoção segura de IA por agentes.",
       "category": "CLOUD & IA",
+      "source": "Dark Reading",
+      "url": "https://www.darkreading.com/cloud-security/open-source-secure-ai-workloads-kubecon-2026",
+      "published": "2026-11-30T19:15:23+00:00",
+      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltbc87c7aea9cee5f4/6b0dc9ab87abd8072d25fcbb/cloud_AI_-_BlackJack3D_-2204619012.jpg?width=720&quality=80&disable=upscale"
+    },
+    {
+      "title": "pCloud afirma que hackers acessaram dados criptografados do gerenciador de senhas",
+      "summary": "O pCloud diz que os invasores podem ver os e-mails dos usuários e uma cópia criptografada dos dados do pCloud Pass, mas não as senhas mestras que os protegem. A postagem pCloud diz que hackers acessaram dados criptografados do gerenciador de senhas apareceu pe",
+      "category": "INCIDENTES",
       "source": "SecurityWeek",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPajIyUVUwMld2OFlHRldnWXh6RXo5V2NhTEpPWFF1T2ZOdmg3c0RLbTRLc2ZPMlpQbmxUWXJRdGdfZFZjWWhpZVhoMFdMTkM2YVlUbWtxeU93amd1YVY0ZUR5ZWh0UEFUaVRnODJkUUs5ZGYxaWVITE9JU0pWTklGY25CMGZkS1lPRm5vaWJndjhXcklIdzJuYWR5NWpiVkNRQ3V1MkhkNm9RdmxLcWMzRjcxY2tmUQ?oc=5",
-      "published": "2026-11-29T08:30:58+00:00",
+      "url": "https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/",
+      "published": "2026-11-30T18:55:41+00:00",
+      "image": ""
+    },
+    {
+      "title": "Vulnerabilidade de cactos ‘4HTTP2SHELL’ explorada em ataques",
+      "summary": "O bug de injeção de SQL pode permitir que usuários não autenticados executem comandos no servidor Cacti. A postagem Vulnerabilidade de cactos ‘4HTTP2SHELL’ explorada em ataques apareceu pela primeira vez em SecurityWeek.",
+      "category": "VULNERABILIDADES",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/",
+      "published": "2026-11-30T18:38:45+00:00",
+      "image": ""
+    },
+    {
+      "title": "Vulnerabilidade de cactos ‘4HTTP2SHELL’ explorada em ataques - SecurityWeek",
+      "summary": "Vulnerabilidade de cactos ‘4HTTP2SHELL’ explorada em ataques SecurityWeek",
+      "category": "VULNERABILIDADES",
+      "source": "SecurityWeek",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaF8tZzQ3TkVnVFdCeFRmSDc4THVtVmRCcmxxX09HRGVtWV81ZlNud25lTFV0UTNtRHM5M0YzLVNwRS1VWVdzbjF1dzB1cFdacXRhbWotT29WLVNZX3MySVRIU01xblNWRGZaRmRrMk12cVh4Y0xXaUVpNUtzaFowRGNrc3YyTmM3dlE?oc=5",
+      "published": "2026-11-30T18:38:45+00:00",
+      "image": ""
+    },
+    {
+      "title": "Conselho do Colégio de Administradores do SAT violado em ataque assistido por IA",
+      "summary": "Os invasores acessaram sistemas usados ​​para criação de contas e envio de pedidos de ajuda financeira e iniciaram redefinições de senha em alguns casos. A postagem SAT Administrator College Board violada em ataque assistido por IA apareceu pela primeira vez e",
+      "category": "INCIDENTES",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/",
+      "published": "2026-11-30T18:27:07+00:00",
+      "image": ""
+    },
+    {
+      "title": "Novo ataque Weight2Shell esconde backdoors de IA que são ativados em hardware específico",
+      "summary": "Pesquisadores de segurança cibernética divulgaram detalhes de uma técnica chamada Weight2Shell que faz com que duas máquinas executando o mesmo modelo de inteligência artificial (IA) e carregando pesos idênticos produzam comportamentos diferentes. A demonstraç",
+      "category": "INCIDENTES",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
+      "published": "2026-11-30T17:53:41+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgq2MJj90z6x4GleZm2EwZ9wESR69ASr1pqT3w3NTt7Lccx5iXdzU8yeikS9udkYPlhqQKNMk3AQgsukQKbKZgzTuQf1ILoob6fneDeHM8x6dagfTFNGqpMxIFmuAEf-_wV9aQSmzYkR3WX7XSwK2c9b6-ObgIs5rtf0pl84734pVhaphwYz3C_AZSeDH32/s1600/ai-models.jpg"
+    },
+    {
+      "title": "Novo ataque Weight2Shell esconde backdoors de IA que são ativados em hardware específico - The Hacker News",
+      "summary": "Novo ataque Weight2Shell esconde backdoors de IA que são ativados em hardware específico The Hacker News",
+      "category": "INCIDENTES",
+      "source": "The Hacker News",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9zemRwLUZJeDVSR1hQNlY1d2I5azFTYkh4ZDhwV0czOFlTNDRiM2I2LW5pRFlnMnlWNW15V015QzF0NEluR1doZmxOd1BJMW91SEZJeWdqZU9ob0Fad2FjR0xjYWlFWnBuVW4xZzZzOGZtLUZMSXdkNVpLVQ?oc=5",
+      "published": "2026-11-30T17:53:00+00:00",
+      "image": ""
+    },
+    {
+      "title": "GreedyRat Botnet transforma caixas de Android TV sequestradas em dinheiro por meio de aplicativos legítimos de compartilhamento de largura de banda",
+      "summary": "Um botnet chamado GreedyRat passou anos sequestrando caixas baratas de Android TV e vendendo a largura de banda da Internet de seus proprietários, disse hoje XLab, a equipe de pesquisa de ameaças da empresa chinesa de segurança cibernética QiAnXin. Uma caixa i",
+      "category": "AMEAÇAS",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
+      "published": "2026-11-30T16:38:52+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuA97ApO38qgDS4eWumWTXoYFsY00GsioSdgwVmSmO9FIFfkbp1ttRVeUq18cogESoje8nK7WwlsRUS2aSNXxq8joaDOpeFObaN3YlZBm86aafqN5gPrylT_11tx08mjpVSaOLNzfv2qCItsqXQ9Ri_V2S6hFU2jxkvSezS1dLIsjxQUMcHm6fQnUR2_A/s1600/android-botnet.jpg"
+    },
+    {
+      "title": "GreedyRat Botnet transforma caixas de Android TV sequestradas em dinheiro por meio de aplicativos legítimos de compartilhamento de largura de banda - The Hacker News",
+      "summary": "GreedyRat Botnet transforma caixas de Android TV sequestradas em dinheiro por meio de aplicativos legítimos de compartilhamento de largura de banda The Hacker News",
+      "category": "AMEAÇAS",
+      "source": "The Hacker News",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVXNEVFo4ckpCd01KYktYdV9PNGNENy1pTm1TZERWX0JMQVRYSkxwWndoWFBDQV8zdm5JRldLWDRoSUFQVkRESGxrYkYxNDhZYUc4cEZXT01WYXRMd2VITTU5cXRDWEhrUHhXejVjYlpOUVVzd3hvWVBYZ1AwZHYtMEY0YXA?oc=5",
+      "published": "2026-11-30T16:38:00+00:00",
+      "image": ""
+    },
+    {
+      "title": "Hackers exploram falha crítica do WordPress WP Rocket para violar sites",
+      "summary": "Os hackers estão explorando ativamente uma falha crítica, rastreada como CVE-2026-125812, no plugin de cache WP Rocket que permite a execução de código PHP arbitrário em sites WordPress. [...]",
+      "category": "VULNERABILIDADES",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
+      "published": "2026-11-30T16:20:14+00:00",
       "image": ""
     }
   ]
