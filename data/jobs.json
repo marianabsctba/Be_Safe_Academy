@@ -1,15 +1,123 @@
 {
-  "updated_at": "2026-11-30T08:59:00.247546Z",
+  "updated_at": "2026-12-01T03:08:00.375165Z",
   "scope": "Brasil inteiro + remoto elegível para Brasil",
-  "count": 1931,
+  "count": 1948,
   "sources": {
-    "Jobicy": 422,
-    "Gupy": 747,
+    "Jobicy": 426,
+    "Gupy": 755,
     "Remotive": 19,
     "LinkedIn": 8,
-    "Arbeitnow": 735
+    "Arbeitnow": 740
   },
   "items": [
+    {
+      "id": "66ebeadd34e89c14",
+      "title": "Solutions Engineer, Cyber Security",
+      "company": "DeleteMe",
+      "location": "USA",
+      "remote": true,
+      "work_model": "REMOTO",
+      "track": "GRC",
+      "seniority": "SÊNIOR",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/165011-solutions-engineer-cyber-security-2",
+      "published": "2026-11-30T14:47:11Z",
+      "summary": "About DeleteMe : DeleteMe is the leader in proactive privacy protection. We help security teams reduce their human attack surface by continuously monitoring and removing exposed personal data (PII) from the open web — the very data threat actors use to launch social engineering, phishing, Gen-AI deepfake, doxxing campaigns, physical threats, and identity fraud. Operating as a f…",
+      "labs": [
+        {
+          "name": "GRC Tour",
+          "url": "https://github.com/marianabsctba/GRC_Tour_Senhor_dos_Aneis"
+        },
+        {
+          "name": "Desafio GRC",
+          "url": "https://github.com/marianabsctba/Desafio_Pratico_GRC"
+        }
+      ]
+    },
+    {
+      "id": "c42350d68ad663f4",
+      "title": "Senior Security Engineer",
+      "company": "Airtm",
+      "location": "LATAM",
+      "remote": true,
+      "work_model": "REMOTO",
+      "track": "APPSEC",
+      "seniority": "SÊNIOR",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/164988-senior-security-engineer-6",
+      "published": "2026-11-30T13:35:46Z",
+      "summary": "About us: Airtm is a financial-infrastructure company building the future of the online-work economy. We are on a mission to empower the world's growing number of Digital Entrepreneurs in the Global South, giving them the financial freedom to thrive. The problem is clear: in emerging markets, accessing the dollar economy is difficult. Cross-border payments are slow, expensive, …",
+      "labs": [
+        {
+          "name": "Aulinha WAAP",
+          "url": "https://github.com/marianabsctba/Aulinha_WAAP"
+        }
+      ]
+    },
+    {
+      "id": "a47d163c5af177de",
+      "title": "WebApp Offensive Security Software Engineer",
+      "company": "Horizon3.ai",
+      "location": "USA",
+      "remote": true,
+      "work_model": "REMOTO",
+      "track": "RED TEAM / PENTEST",
+      "seniority": "START",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/164982-webapp-offensive-security-software-engineer",
+      "published": "2026-11-30T12:42:36Z",
+      "summary": "Get to Know Us Horizon3 is a fast-growing, remote cybersecurity company dedicated to the mission of enabling organizations to proactively find and fix and verify exploitable attack vectors before criminals exploit them. Our flagship product, the NodeZeroTM platform, delivers production-safe autonomous pentests and other key assessment operations that scale across the largest in…",
+      "labs": [
+        {
+          "name": "Desafio Red Team",
+          "url": "https://github.com/marianabsctba/Desafio_Estagio_Red_Team"
+        }
+      ]
+    },
+    {
+      "id": "cc30498d3566b1e9",
+      "title": "Senior Research Staff, Adversarial Intelligence",
+      "company": "Horizon3.ai",
+      "location": "USA",
+      "remote": true,
+      "work_model": "REMOTO",
+      "track": "RED TEAM / PENTEST",
+      "seniority": "START",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/164975-senior-research-staff-adversarial-intelligence",
+      "published": "2026-11-30T12:41:39Z",
+      "summary": "Get to Know Us Horizon3 is a fast-growing, remote cybersecurity company dedicated to the mission of enabling organizations to proactively find, fix and verify exploitable attack vectors before criminals exploit them. Our flagship product, the NodeZeroTM platform, delivers production-safe autonomous pentests and other key assessment operations that scale across the largest inter…",
+      "labs": [
+        {
+          "name": "Desafio Red Team",
+          "url": "https://github.com/marianabsctba/Desafio_Estagio_Red_Team"
+        }
+      ]
+    },
+    {
+      "id": "478dd2a0f9c84b67",
+      "title": "Government Security Operations Architect",
+      "company": "Geotab",
+      "location": "USA",
+      "remote": true,
+      "work_model": "REMOTO",
+      "track": "SOC / BLUE TEAM",
+      "seniority": "START",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/164932-government-security-operations-architect",
+      "published": "2026-11-30T10:52:12Z",
+      "summary": "Who we are: Geotab ® is a global leader in IoT and connected transportation and certified “Great Place to Work™.” We are a company of diverse and talented individuals who work together to help businesses grow and succeed, and increase the safety and sustainability of our communities. Geotab is advancing security, connecting commercial vehicles to the internet and providing web-…",
+      "labs": [
+        {
+          "name": "Curso SOC N1",
+          "url": "https://github.com/marianabsctba/Curso_SOC_N1"
+        },
+        {
+          "name": "SIEM Deploy Lab",
+          "url": "https://github.com/marianabsctba/SIEM_Deploy_Lab"
+        }
+      ]
+    },
     {
       "id": "6b44dfdd2fe5d759",
       "title": "Digital Forensics and Incident Response (DFIR) Analyst | NDA",
@@ -103,6 +211,70 @@
         {
           "name": "Desafio GRC",
           "url": "https://github.com/marianabsctba/Desafio_Pratico_GRC"
+        }
+      ]
+    },
+    {
+      "id": "93c536590848b009",
+      "title": "Analista Administrativo | Agência de Juazeiro/BA",
+      "company": "Cresol",
+      "location": "Juazeiro, Bahia, Brasil",
+      "remote": false,
+      "work_model": "NÃO INFORMADO",
+      "track": "APPSEC",
+      "seniority": "NÃO INFORMADO",
+      "source": "Gupy",
+      "url": "https://cresolcarreiras.gupy.io/jobs/12960061?jobBoardSource=gupy_public_page",
+      "published": "2026-11-30T00:00:00Z",
+      "summary": "Descrição da vaga Venha fazer a diferença com a gente! 🧡 Estamos em busca de um(a) Analista Administrativo para fortalecer ainda mais o nosso time! Se você acredita no poder do trabalho em equipe, na construção de um ambiente colaborativo e no impacto positivo que pode gerar na comunidade, essa oportunidade é para você! Aqui na Cresol, crescimento é sobre desenvolver talentos, …",
+      "labs": [
+        {
+          "name": "Aulinha WAAP",
+          "url": "https://github.com/marianabsctba/Aulinha_WAAP"
+        }
+      ]
+    },
+    {
+      "id": "e4b9622860243372",
+      "title": "Analista de Segurança da Informação III - Foco em AppSec & DevSecOps",
+      "company": "Central Ailos",
+      "location": "Brasil / BR",
+      "remote": true,
+      "work_model": "REMOTO",
+      "track": "APPSEC",
+      "seniority": "NÃO INFORMADO",
+      "source": "Gupy",
+      "url": "https://centralailos.gupy.io/jobs/12937916?jobBoardSource=gupy_public_page",
+      "published": "2026-11-30T00:00:00Z",
+      "summary": "Descrição da vaga Se você quer colocar seu talento em expansão, embarque com a gente nessa jornada de oportunidades, desenvolvimento e muita cooperação para mover você em direção a um universo a ser explorado! Responsabilidades e atribuições Conduzir iniciativas de segurança alinhadas aos principais frameworks e padrões de mercado (OWASP, NIST, ISO 27001, ASVS, BACEN, entre out…",
+      "labs": [
+        {
+          "name": "Aulinha WAAP",
+          "url": "https://github.com/marianabsctba/Aulinha_WAAP"
+        }
+      ]
+    },
+    {
+      "id": "db269c751efb285f",
+      "title": "Account Executive - Tecnologia",
+      "company": "FCamara",
+      "location": "São Paulo, São Paulo, Brasil",
+      "remote": false,
+      "work_model": "NÃO INFORMADO",
+      "track": "SOC / BLUE TEAM",
+      "seniority": "NÃO INFORMADO",
+      "source": "Gupy",
+      "url": "https://fcamara.gupy.io/jobs/12964181?jobBoardSource=gupy_public_page",
+      "published": "2026-11-30T00:00:00Z",
+      "summary": "Descrição da vaga Buscamos uma pessoa com perfil hunter, forte atuação consultiva e experiência na prospecção e desenvolvimento de novos negócios em tecnologia. Esperamos alguém com vivência em projetos de transformação digital, capaz de identificar oportunidades estratégicas, conduzir negociações complexas e construir relacionamentos sólidos com clientes de diferentes segmento…",
+      "labs": [
+        {
+          "name": "Curso SOC N1",
+          "url": "https://github.com/marianabsctba/Curso_SOC_N1"
+        },
+        {
+          "name": "SIEM Deploy Lab",
+          "url": "https://github.com/marianabsctba/SIEM_Deploy_Lab"
         }
       ]
     },
@@ -602,6 +774,30 @@
       ]
     },
     {
+      "id": "37e1df178ebe6492",
+      "title": "Data Engineer AWS e Databricks | SR (Remote)",
+      "company": "Compass UOL",
+      "location": "Brasil / BR",
+      "remote": true,
+      "work_model": "REMOTO",
+      "track": "SOC / BLUE TEAM",
+      "seniority": "SÊNIOR",
+      "source": "Gupy",
+      "url": "https://compass.gupy.io/jobs/12952309?jobBoardSource=gupy_public_page",
+      "published": "2026-11-27T00:00:00Z",
+      "summary": "Descrição da vaga . Responsabilidades e atribuições Construir e manter pipelines escaláveis para ingestão, transformação e disponibilização de dados. Administrar e integrar o Databricks ao ecossistema AWS, incluindo Unity Catalog e acesso a dados no S3. Desenvolver automações e APIs em Python e manter serviços e APIs existentes em Java. Desenvolver e manter APIs REST em produçã…",
+      "labs": [
+        {
+          "name": "Curso SOC N1",
+          "url": "https://github.com/marianabsctba/Curso_SOC_N1"
+        },
+        {
+          "name": "SIEM Deploy Lab",
+          "url": "https://github.com/marianabsctba/SIEM_Deploy_Lab"
+        }
+      ]
+    },
+    {
       "id": "e94b9897586bc1d1",
       "title": "Pessoa Consultora de Experiência do Cliente Júnior",
       "company": "Creditas Soluções Financeiras",
@@ -652,6 +848,30 @@
       "seniority": "SÊNIOR",
       "source": "Gupy",
       "url": "https://clicksign.gupy.io/jobs/12955657?jobBoardSource=gupy_public_page",
+      "published": "2026-11-27T00:00:00Z",
+      "summary": "Descrição da vaga Sobre a Clicksign Somos uma empresa brasileira líder em assinaturas eletrônicas. Em essência, facilitamos relações entre pessoas e empresas no ambiente digital. Por trás da nossa tecnologia de ponta e foco em segurança, temos a missão de fazer o mundo crescer, tornando as relações digitais cada vez mais inteligentes. Como trabalhamos: Nossa essência é o Trust.…",
+      "labs": [
+        {
+          "name": "Curso SOC N1",
+          "url": "https://github.com/marianabsctba/Curso_SOC_N1"
+        },
+        {
+          "name": "SIEM Deploy Lab",
+          "url": "https://github.com/marianabsctba/SIEM_Deploy_Lab"
+        }
+      ]
+    },
+    {
+      "id": "07d4e8a890b74300",
+      "title": "Value Stream Leader / Product Leader | Contract Intelligence",
+      "company": "Clicksign",
+      "location": "Brasil / BR",
+      "remote": true,
+      "work_model": "REMOTO",
+      "track": "SOC / BLUE TEAM",
+      "seniority": "SÊNIOR",
+      "source": "Gupy",
+      "url": "https://clicksign.gupy.io/jobs/12957504?jobBoardSource=gupy_public_page",
       "published": "2026-11-27T00:00:00Z",
       "summary": "Descrição da vaga Sobre a Clicksign Somos uma empresa brasileira líder em assinaturas eletrônicas. Em essência, facilitamos relações entre pessoas e empresas no ambiente digital. Por trás da nossa tecnologia de ponta e foco em segurança, temos a missão de fazer o mundo crescer, tornando as relações digitais cada vez mais inteligentes. Como trabalhamos: Nossa essência é o Trust.…",
       "labs": [
@@ -1030,30 +1250,6 @@
       ]
     },
     {
-      "id": "b115824a937fc4b9",
-      "title": "AI Engineer | Senior (Hybrid/SP)",
-      "company": "Compass UOL",
-      "location": "Brasil / BR",
-      "remote": true,
-      "work_model": "REMOTO",
-      "track": "SOC / BLUE TEAM",
-      "seniority": "SÊNIOR",
-      "source": "Gupy",
-      "url": "https://compass.gupy.io/jobs/12945127?jobBoardSource=gupy_public_page",
-      "published": "2026-11-26T00:00:00Z",
-      "summary": "Descrição da vaga . Responsabilidades e atribuições Atuar como principal referência técnica em Inteligência Artificial; Definir arquiteturas, frameworks, padrões técnicos e práticas de governança para soluções de IA em escala corporativa; Projetar, desenvolver e escalar soluções de IA Generativa e IA Agêntica, desde a concepção até a implantação em produção; Liderar tecnicament…",
-      "labs": [
-        {
-          "name": "Curso SOC N1",
-          "url": "https://github.com/marianabsctba/Curso_SOC_N1"
-        },
-        {
-          "name": "SIEM Deploy Lab",
-          "url": "https://github.com/marianabsctba/SIEM_Deploy_Lab"
-        }
-      ]
-    },
-    {
       "id": "1ef633f1d3961c13",
       "title": "Analista de Atendimento Técnico I",
       "company": "GrupoSC",
@@ -1070,30 +1266,6 @@
         {
           "name": "Aulinha WAAP",
           "url": "https://github.com/marianabsctba/Aulinha_WAAP"
-        }
-      ]
-    },
-    {
-      "id": "003b7e2570beadb8",
-      "title": "Analista de FinOps Sr",
-      "company": "Darede",
-      "location": "Barueri, São Paulo, Brasil",
-      "remote": false,
-      "work_model": "NÃO INFORMADO",
-      "track": "GRC",
-      "seniority": "SÊNIOR",
-      "source": "Gupy",
-      "url": "https://darede.gupy.io/jobs/12947769?jobBoardSource=gupy_public_page",
-      "published": "2026-11-26T00:00:00Z",
-      "summary": "Descrição da vaga A Darede tem o objetivo de continuar revolucionando os negócios em Cloud no Brasil e nos tornarmos a mais relevante consultoria do segmento afinal THE FUTURE IS CLOUD. Como Analista de FinOps Sr você irá r ealizar análises avançadas de consumo e custos em ambientes AWS, identificando oportunidades de otimização, desperdícios, anomalias e tendências de crescime…",
-      "labs": [
-        {
-          "name": "GRC Tour",
-          "url": "https://github.com/marianabsctba/GRC_Tour_Senhor_dos_Aneis"
-        },
-        {
-          "name": "Desafio GRC",
-          "url": "https://github.com/marianabsctba/Desafio_Pratico_GRC"
         }
       ]
     },
@@ -1130,6 +1302,54 @@
       "url": "https://darede.gupy.io/jobs/12950002?jobBoardSource=gupy_public_page",
       "published": "2026-11-26T00:00:00Z",
       "summary": "Descrição da vaga A Darede tem o objetivo de continuar revolucionando os negócios em Cloud no Brasil e nos tornarmos a mais relevante consultoria do segmento afinal THE FUTURE IS CLOUD. Como Analista de Infra Clous Sr você irá p rojetar, implementar e gerenciar infraestruturas de rede complexas, resilientes e seguras em ambientes multicluster e multicontas, utilizando AWS Organ…",
+      "labs": [
+        {
+          "name": "Curso SOC N1",
+          "url": "https://github.com/marianabsctba/Curso_SOC_N1"
+        },
+        {
+          "name": "SIEM Deploy Lab",
+          "url": "https://github.com/marianabsctba/SIEM_Deploy_Lab"
+        }
+      ]
+    },
+    {
+      "id": "003b7e2570beadb8",
+      "title": "Analista de FinOps Sr",
+      "company": "Darede",
+      "location": "Barueri, São Paulo, Brasil",
+      "remote": false,
+      "work_model": "NÃO INFORMADO",
+      "track": "GRC",
+      "seniority": "SÊNIOR",
+      "source": "Gupy",
+      "url": "https://darede.gupy.io/jobs/12947769?jobBoardSource=gupy_public_page",
+      "published": "2026-11-26T00:00:00Z",
+      "summary": "Descrição da vaga A Darede tem o objetivo de continuar revolucionando os negócios em Cloud no Brasil e nos tornarmos a mais relevante consultoria do segmento afinal THE FUTURE IS CLOUD. Como Analista de FinOps Sr você irá r ealizar análises avançadas de consumo e custos em ambientes AWS, identificando oportunidades de otimização, desperdícios, anomalias e tendências de crescime…",
+      "labs": [
+        {
+          "name": "GRC Tour",
+          "url": "https://github.com/marianabsctba/GRC_Tour_Senhor_dos_Aneis"
+        },
+        {
+          "name": "Desafio GRC",
+          "url": "https://github.com/marianabsctba/Desafio_Pratico_GRC"
+        }
+      ]
+    },
+    {
+      "id": "b115824a937fc4b9",
+      "title": "AI Engineer | Senior (Hybrid/SP)",
+      "company": "Compass UOL",
+      "location": "Brasil / BR",
+      "remote": true,
+      "work_model": "REMOTO",
+      "track": "SOC / BLUE TEAM",
+      "seniority": "SÊNIOR",
+      "source": "Gupy",
+      "url": "https://compass.gupy.io/jobs/12945127?jobBoardSource=gupy_public_page",
+      "published": "2026-11-26T00:00:00Z",
+      "summary": "Descrição da vaga . Responsabilidades e atribuições Atuar como principal referência técnica em Inteligência Artificial; Definir arquiteturas, frameworks, padrões técnicos e práticas de governança para soluções de IA em escala corporativa; Projetar, desenvolver e escalar soluções de IA Generativa e IA Agêntica, desde a concepção até a implantação em produção; Liderar tecnicament…",
       "labs": [
         {
           "name": "Curso SOC N1",
@@ -1977,30 +2197,6 @@
       ]
     },
     {
-      "id": "44c4aa8805874300",
-      "title": "Analista Cloud AWS Sênior",
-      "company": "Darede",
-      "location": "São Paulo, São Paulo, Brasil",
-      "remote": false,
-      "work_model": "NÃO INFORMADO",
-      "track": "GRC",
-      "seniority": "SÊNIOR",
-      "source": "Gupy",
-      "url": "https://darede.gupy.io/jobs/12944200?jobBoardSource=gupy_public_page",
-      "published": "2026-11-25T00:00:00Z",
-      "summary": "Descrição da vaga A Darede tem o objetivo de continuar revolucionando os negócios em Cloud no Brasil e nos tornarmos a mais relevante consultoria do segmento afinal THE FUTURE IS CLOUD. Como Analista Cloud AWS Sênior na Darede, você irá a tuar na sustentação e evolução de ambientes AWS; Realizar troubleshooting avançado de incidentes, identificando causa-raiz e conduzindo ações…",
-      "labs": [
-        {
-          "name": "GRC Tour",
-          "url": "https://github.com/marianabsctba/GRC_Tour_Senhor_dos_Aneis"
-        },
-        {
-          "name": "Desafio GRC",
-          "url": "https://github.com/marianabsctba/Desafio_Pratico_GRC"
-        }
-      ]
-    },
-    {
       "id": "2a50da8529841975",
       "title": "Analista de Infraestrutura Cloud Sênior",
       "company": "Darede",
@@ -2021,6 +2217,30 @@
         {
           "name": "SIEM Deploy Lab",
           "url": "https://github.com/marianabsctba/SIEM_Deploy_Lab"
+        }
+      ]
+    },
+    {
+      "id": "44c4aa8805874300",
+      "title": "Analista Cloud AWS Sênior",
+      "company": "Darede",
+      "location": "São Paulo, São Paulo, Brasil",
+      "remote": false,
+      "work_model": "NÃO INFORMADO",
+      "track": "GRC",
+      "seniority": "SÊNIOR",
+      "source": "Gupy",
+      "url": "https://darede.gupy.io/jobs/12944200?jobBoardSource=gupy_public_page",
+      "published": "2026-11-25T00:00:00Z",
+      "summary": "Descrição da vaga A Darede tem o objetivo de continuar revolucionando os negócios em Cloud no Brasil e nos tornarmos a mais relevante consultoria do segmento afinal THE FUTURE IS CLOUD. Como Analista Cloud AWS Sênior na Darede, você irá a tuar na sustentação e evolução de ambientes AWS; Realizar troubleshooting avançado de incidentes, identificando causa-raiz e conduzindo ações…",
+      "labs": [
+        {
+          "name": "GRC Tour",
+          "url": "https://github.com/marianabsctba/GRC_Tour_Senhor_dos_Aneis"
+        },
+        {
+          "name": "Desafio GRC",
+          "url": "https://github.com/marianabsctba/Desafio_Pratico_GRC"
         }
       ]
     },
@@ -2445,6 +2665,26 @@
       ]
     },
     {
+      "id": "b2a392ff385516e4",
+      "title": "[Programa de Estágio] Corporate Rio de Janeiro",
+      "company": "Banco ABC Brasil",
+      "location": "Rio de Janeiro, Rio de Janeiro, Brasil",
+      "remote": false,
+      "work_model": "NÃO INFORMADO",
+      "track": "APPSEC",
+      "seniority": "START",
+      "source": "Gupy",
+      "url": "https://abcbrasil.gupy.io/jobs/12917073?jobBoardSource=gupy_public_page",
+      "published": "2026-11-23T00:00:00Z",
+      "summary": "Descrição da vaga No banco ABC Brasil, a gente acredita na autenticidade de cada um. Afinal, temos nosso jeito de fazer as coisas, de se relacionar, de transformar negócios e construir um futuro sustentável, de maneira inclusiva, respeitosa e acolhedora. Porque a gente se interessa genuinamente pelas pessoas e cria relações verdadeiras, com confiança e proximidade. Que tal dar …",
+      "labs": [
+        {
+          "name": "Aulinha WAAP",
+          "url": "https://github.com/marianabsctba/Aulinha_WAAP"
+        }
+      ]
+    },
+    {
       "id": "a16b92fc9986a5e6",
       "title": "Analista de Planejamento e Políticas de Crédito Júnior | Auto Fin",
       "company": "Creditas Soluções Financeiras",
@@ -2533,30 +2773,6 @@
       ]
     },
     {
-      "id": "8c1a31ad1a048297",
-      "title": "Analista de Processos Sênior",
-      "company": "FCamara",
-      "location": "São Paulo, São Paulo, Brasil",
-      "remote": false,
-      "work_model": "NÃO INFORMADO",
-      "track": "GRC",
-      "seniority": "SÊNIOR",
-      "source": "Gupy",
-      "url": "https://fcamara.gupy.io/jobs/12931243?jobBoardSource=gupy_public_page",
-      "published": "2026-11-23T00:00:00Z",
-      "summary": "Descrição da vaga A FCAMARA está em busca de profissionais com perfil de Analista de Processos Sênior para atuar em parceria com uma empresa líder global em mineração. O cliente possui um portfólio de operações competitivas de classe mundial, com uma ampla gama de opções de desenvolvimento futuro, fornece muitos dos metais e minerais que possibilitam o futuro para um mundo mais…",
-      "labs": [
-        {
-          "name": "GRC Tour",
-          "url": "https://github.com/marianabsctba/GRC_Tour_Senhor_dos_Aneis"
-        },
-        {
-          "name": "Desafio GRC",
-          "url": "https://github.com/marianabsctba/Desafio_Pratico_GRC"
-        }
-      ]
-    },
-    {
       "id": "cc5aebe36fbfe268",
       "title": "Analista de Marketing - Eventos | Pleno/Sênior",
       "company": "FCamara",
@@ -2577,6 +2793,30 @@
         {
           "name": "SIEM Deploy Lab",
           "url": "https://github.com/marianabsctba/SIEM_Deploy_Lab"
+        }
+      ]
+    },
+    {
+      "id": "8c1a31ad1a048297",
+      "title": "Analista de Processos Sênior",
+      "company": "FCamara",
+      "location": "São Paulo, São Paulo, Brasil",
+      "remote": false,
+      "work_model": "NÃO INFORMADO",
+      "track": "GRC",
+      "seniority": "SÊNIOR",
+      "source": "Gupy",
+      "url": "https://fcamara.gupy.io/jobs/12931243?jobBoardSource=gupy_public_page",
+      "published": "2026-11-23T00:00:00Z",
+      "summary": "Descrição da vaga A FCAMARA está em busca de profissionais com perfil de Analista de Processos Sênior para atuar em parceria com uma empresa líder global em mineração. O cliente possui um portfólio de operações competitivas de classe mundial, com uma ampla gama de opções de desenvolvimento futuro, fornece muitos dos metais e minerais que possibilitam o futuro para um mundo mais…",
+      "labs": [
+        {
+          "name": "GRC Tour",
+          "url": "https://github.com/marianabsctba/GRC_Tour_Senhor_dos_Aneis"
+        },
+        {
+          "name": "Desafio GRC",
+          "url": "https://github.com/marianabsctba/Desafio_Pratico_GRC"
         }
       ]
     },
@@ -4802,6 +5042,30 @@
       ]
     },
     {
+      "id": "9fb072a23c735625",
+      "title": "Sênior Quality Engineer (QE)",
+      "company": "Clicksign",
+      "location": "Brasil / BR",
+      "remote": true,
+      "work_model": "REMOTO",
+      "track": "SOC / BLUE TEAM",
+      "seniority": "SÊNIOR",
+      "source": "Gupy",
+      "url": "https://clicksign.gupy.io/jobs/12892650?jobBoardSource=gupy_public_page",
+      "published": "2026-11-13T00:00:00Z",
+      "summary": "Descrição da vaga Sobre a Clicksign Somos uma empresa brasileira líder em assinaturas eletrônicas. Em essência, facilitamos relações entre pessoas e empresas no ambiente digital. Por trás da nossa tecnologia de ponta e foco em segurança, temos a missão de fazer o mundo crescer, tornando as relações digitais cada vez mais inteligentes. Como trabalhamos: Nossa essência é o Trust.…",
+      "labs": [
+        {
+          "name": "Curso SOC N1",
+          "url": "https://github.com/marianabsctba/Curso_SOC_N1"
+        },
+        {
+          "name": "SIEM Deploy Lab",
+          "url": "https://github.com/marianabsctba/SIEM_Deploy_Lab"
+        }
+      ]
+    },
+    {
       "id": "56f9b4a855f0bf9e",
       "title": "Analista de Alianças Pleno",
       "company": "Darede",
@@ -4818,6 +5082,30 @@
         {
           "name": "Aulinha WAAP",
           "url": "https://github.com/marianabsctba/Aulinha_WAAP"
+        }
+      ]
+    },
+    {
+      "id": "87bb08cee4fc1df2",
+      "title": "12888198 - Desenvolvedor Full Stack Pleno",
+      "company": "MTP Métodos e Tecnologia – Brasil",
+      "location": "Rio de Janeiro, Rio de Janeiro, Brasil",
+      "remote": false,
+      "work_model": "NÃO INFORMADO",
+      "track": "SOC / BLUE TEAM",
+      "seniority": "PLENO",
+      "source": "Gupy",
+      "url": "https://mtpbrasil.gupy.io/jobs/12888198?jobBoardSource=gupy_public_page",
+      "published": "2026-11-13T00:00:00Z",
+      "summary": "Descrição da vaga A MTP – Métodos e Tecnologia é uma multinacional espanhola com 28 anos de atuação, presente em mais de 21 países, com sedes no Brasil, Espanha e México. Somos especialistas em Digital Business Assurance , unindo estratégia, tecnologia e inovação para apoiar grandes empresas em sua jornada de transformação digital. Com mais de 80 clientes ativos nos setores de …",
+      "labs": [
+        {
+          "name": "Curso SOC N1",
+          "url": "https://github.com/marianabsctba/Curso_SOC_N1"
+        },
+        {
+          "name": "SIEM Deploy Lab",
+          "url": "https://github.com/marianabsctba/SIEM_Deploy_Lab"
         }
       ]
     },
@@ -4876,30 +5164,6 @@
       "seniority": "PLENO",
       "source": "Gupy",
       "url": "https://mtpbrasil.gupy.io/jobs/12888087?jobBoardSource=gupy_public_page",
-      "published": "2026-11-13T00:00:00Z",
-      "summary": "Descrição da vaga A MTP – Métodos e Tecnologia é uma multinacional espanhola com 28 anos de atuação, presente em mais de 21 países, com sedes no Brasil, Espanha e México. Somos especialistas em Digital Business Assurance , unindo estratégia, tecnologia e inovação para apoiar grandes empresas em sua jornada de transformação digital. Com mais de 80 clientes ativos nos setores de …",
-      "labs": [
-        {
-          "name": "Curso SOC N1",
-          "url": "https://github.com/marianabsctba/Curso_SOC_N1"
-        },
-        {
-          "name": "SIEM Deploy Lab",
-          "url": "https://github.com/marianabsctba/SIEM_Deploy_Lab"
-        }
-      ]
-    },
-    {
-      "id": "87bb08cee4fc1df2",
-      "title": "12888198 - Desenvolvedor Full Stack Pleno",
-      "company": "MTP Métodos e Tecnologia – Brasil",
-      "location": "Rio de Janeiro, Rio de Janeiro, Brasil",
-      "remote": false,
-      "work_model": "NÃO INFORMADO",
-      "track": "SOC / BLUE TEAM",
-      "seniority": "PLENO",
-      "source": "Gupy",
-      "url": "https://mtpbrasil.gupy.io/jobs/12888198?jobBoardSource=gupy_public_page",
       "published": "2026-11-13T00:00:00Z",
       "summary": "Descrição da vaga A MTP – Métodos e Tecnologia é uma multinacional espanhola com 28 anos de atuação, presente em mais de 21 países, com sedes no Brasil, Espanha e México. Somos especialistas em Digital Business Assurance , unindo estratégia, tecnologia e inovação para apoiar grandes empresas em sua jornada de transformação digital. Com mais de 80 clientes ativos nos setores de …",
       "labs": [
@@ -5633,6 +5897,26 @@
       ]
     },
     {
+      "id": "6a320182ef7ec9d5",
+      "title": "Jovem Aprendiz - Customer Success",
+      "company": "Clicksign",
+      "location": "Brasil / BR",
+      "remote": true,
+      "work_model": "REMOTO",
+      "track": "APPSEC",
+      "seniority": "NÃO INFORMADO",
+      "source": "Gupy",
+      "url": "https://clicksign.gupy.io/jobs/12871752?jobBoardSource=gupy_public_page",
+      "published": "2026-11-11T00:00:00Z",
+      "summary": "Descrição da vaga Sobre a Clicksign Somos uma empresa brasileira líder em assinaturas eletrônicas. Em essência, facilitamos relações entre pessoas e empresas no ambiente digital. Por trás da nossa tecnologia de ponta e foco em segurança, temos a missão de fazer o mundo crescer, tornando as relações digitais cada vez mais inteligentes. Como trabalhamos: Nossa essência é o Trust.…",
+      "labs": [
+        {
+          "name": "Aulinha WAAP",
+          "url": "https://github.com/marianabsctba/Aulinha_WAAP"
+        }
+      ]
+    },
+    {
       "id": "1473cf3814df85bc",
       "title": "Software Developer (Backend SaaS)",
       "company": "Canonical",
@@ -6023,30 +6307,6 @@
         {
           "name": "Desafio Red Team",
           "url": "https://github.com/marianabsctba/Desafio_Estagio_Red_Team"
-        }
-      ]
-    },
-    {
-      "id": "5dabedd18cf2d9e1",
-      "title": "Solutions Engineer, Cyber Security",
-      "company": "DeleteMe",
-      "location": "USA",
-      "remote": true,
-      "work_model": "REMOTO",
-      "track": "GRC",
-      "seniority": "SÊNIOR",
-      "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/154932-solutions-engineer-cyber-security",
-      "published": "2026-11-09T04:35:04Z",
-      "summary": "About DeleteMe: DeleteMe is the leader in proactive privacy protection. We help security teams reduce their human attack surface by continuously monitoring and removing exposed personal data (PII) from the open web — the very data threat actors use to launch social engineering, phishing, Gen-AI deepfake, doxxing campaigns, physical threats, and identity fraud. Operating as a fa…",
-      "labs": [
-        {
-          "name": "GRC Tour",
-          "url": "https://github.com/marianabsctba/GRC_Tour_Senhor_dos_Aneis"
-        },
-        {
-          "name": "Desafio GRC",
-          "url": "https://github.com/marianabsctba/Desafio_Pratico_GRC"
         }
       ]
     },
@@ -6714,26 +6974,6 @@
       ]
     },
     {
-      "id": "bba0a6d1da4afe23",
-      "title": "Analista Jurídico I - (Foco em Análise de Dados e Automações)",
-      "company": "Central Ailos",
-      "location": "Blumenau, Santa Catarina, Brasil",
-      "remote": false,
-      "work_model": "NÃO INFORMADO",
-      "track": "APPSEC",
-      "seniority": "NÃO INFORMADO",
-      "source": "Gupy",
-      "url": "https://centralailos.gupy.io/jobs/12805588?jobBoardSource=gupy_public_page",
-      "published": "2026-11-05T00:00:00Z",
-      "summary": "Descrição da vaga Se você quer colocar seu talento em expansão, embarque com a gente nessa jornada de oportunidades, desenvolvimento e muita cooperação para mover você em direção a um universo a ser explorado! Responsabilidades e atribuições • Monitorar o SLA das demandas sob sua responsabilidade, objetivando o cumprimento dentro dos prazos; • Prestar apoio e realizar atividade…",
-      "labs": [
-        {
-          "name": "Aulinha WAAP",
-          "url": "https://github.com/marianabsctba/Aulinha_WAAP"
-        }
-      ]
-    },
-    {
       "id": "63cf39705585a6f2",
       "title": "Analista de Distribuição de Veículos - Vinhedo/SP",
       "company": "Volkswagen do Brasil - vagas",
@@ -6746,6 +6986,26 @@
       "url": "https://vwbrasil.gupy.io/jobs/12842553?jobBoardSource=gupy_public_page",
       "published": "2026-11-05T00:00:00Z",
       "summary": "Descrição da vaga O Analista de Distribuição de Veículos é o profissional responsável por gerenciar os processos que garantem que os veículos produzidos cheguem da fábrica até a rede de concessionários de maneira eficiente, dentro das metas de vendas, cumprimento de prazos, custos e qualidade de atendimento. Ele atua na interface entre produção, logística, vendas e concessionár…",
+      "labs": [
+        {
+          "name": "Aulinha WAAP",
+          "url": "https://github.com/marianabsctba/Aulinha_WAAP"
+        }
+      ]
+    },
+    {
+      "id": "bba0a6d1da4afe23",
+      "title": "Analista Jurídico I - (Foco em Análise de Dados e Automações)",
+      "company": "Central Ailos",
+      "location": "Blumenau, Santa Catarina, Brasil",
+      "remote": false,
+      "work_model": "NÃO INFORMADO",
+      "track": "APPSEC",
+      "seniority": "NÃO INFORMADO",
+      "source": "Gupy",
+      "url": "https://centralailos.gupy.io/jobs/12805588?jobBoardSource=gupy_public_page",
+      "published": "2026-11-05T00:00:00Z",
+      "summary": "Descrição da vaga Se você quer colocar seu talento em expansão, embarque com a gente nessa jornada de oportunidades, desenvolvimento e muita cooperação para mover você em direção a um universo a ser explorado! Responsabilidades e atribuições • Monitorar o SLA das demandas sob sua responsabilidade, objetivando o cumprimento dentro dos prazos; • Prestar apoio e realizar atividade…",
       "labs": [
         {
           "name": "Aulinha WAAP",
@@ -7542,30 +7802,6 @@
       ]
     },
     {
-      "id": "b794a9ca8c6ea11d",
-      "title": "256.961 | Auxiliar de Enfermagem - Santos",
-      "company": "Afip",
-      "location": "Santos, São Paulo, Brasil",
-      "remote": false,
-      "work_model": "NÃO INFORMADO",
-      "track": "GRC",
-      "seniority": "NÃO INFORMADO",
-      "source": "Gupy",
-      "url": "https://afip.gupy.io/jobs/12810403?jobBoardSource=gupy_public_page",
-      "published": "2026-10-30T00:00:00Z",
-      "summary": "Descrição da vaga 🔎Quem somos: Somos uma instituição privada, sem fins lucrativos e filantrópica que, há mais de 45 anos, se dedica com paixão a transformar a saúde dos brasileiros por meio da ciência e do cuidado. Nosso compromisso é melhorar a qualidade de vida da população e oferecer serviços de excelência em diagnóstico, com eficiência e alta tecnologia. Atualmente, dedicam…",
-      "labs": [
-        {
-          "name": "GRC Tour",
-          "url": "https://github.com/marianabsctba/GRC_Tour_Senhor_dos_Aneis"
-        },
-        {
-          "name": "Desafio GRC",
-          "url": "https://github.com/marianabsctba/Desafio_Pratico_GRC"
-        }
-      ]
-    },
-    {
       "id": "c151a4c3b1cf22db",
       "title": "12813667 - SDR",
       "company": "MTP Métodos e Tecnologia – Brasil",
@@ -7610,6 +7846,30 @@
         {
           "name": "SIEM Deploy Lab",
           "url": "https://github.com/marianabsctba/SIEM_Deploy_Lab"
+        }
+      ]
+    },
+    {
+      "id": "b794a9ca8c6ea11d",
+      "title": "256.961 | Auxiliar de Enfermagem - Santos",
+      "company": "Afip",
+      "location": "Santos, São Paulo, Brasil",
+      "remote": false,
+      "work_model": "NÃO INFORMADO",
+      "track": "GRC",
+      "seniority": "NÃO INFORMADO",
+      "source": "Gupy",
+      "url": "https://afip.gupy.io/jobs/12810403?jobBoardSource=gupy_public_page",
+      "published": "2026-10-30T00:00:00Z",
+      "summary": "Descrição da vaga 🔎Quem somos: Somos uma instituição privada, sem fins lucrativos e filantrópica que, há mais de 45 anos, se dedica com paixão a transformar a saúde dos brasileiros por meio da ciência e do cuidado. Nosso compromisso é melhorar a qualidade de vida da população e oferecer serviços de excelência em diagnóstico, com eficiência e alta tecnologia. Atualmente, dedicam…",
+      "labs": [
+        {
+          "name": "GRC Tour",
+          "url": "https://github.com/marianabsctba/GRC_Tour_Senhor_dos_Aneis"
+        },
+        {
+          "name": "Desafio GRC",
+          "url": "https://github.com/marianabsctba/Desafio_Pratico_GRC"
         }
       ]
     },
@@ -7677,7 +7937,7 @@
       "id": "4cdd422b6187b433",
       "title": "Analista de Sucesso do Cliente Pl.",
       "company": "UOL EdTech",
-      "location": "São Paulo, São Paulo, Brasil",
+      "location": "SAO PAULO, São Paulo, Brasil",
       "remote": false,
       "work_model": "NÃO INFORMADO",
       "track": "APPSEC",
@@ -7864,6 +8124,26 @@
       "url": "https://jobicy.com/jobs/157316-head-of-security-2",
       "published": "2026-10-27T09:49:22Z",
       "summary": "About us: Airtm is a financial-infrastructure company building the future of the online-work economy. We are on a mission to empower the world's growing number of Digital Entrepreneurs in the Global South, giving them the financial freedom to thrive. The problem is clear: in emerging markets, accessing the dollar economy is difficult. Cross-border payments are slow, expensive, …",
+      "labs": [
+        {
+          "name": "Aulinha WAAP",
+          "url": "https://github.com/marianabsctba/Aulinha_WAAP"
+        }
+      ]
+    },
+    {
+      "id": "3afdec39372680f2",
+      "title": "Assistente de Atendimento I - Foco em Atendimento Telefônico e Suporte as Cooperativas| Vaga Afirmativa PCD",
+      "company": "Central Ailos",
+      "location": "Blumenau, Santa Catarina, Brasil",
+      "remote": false,
+      "work_model": "NÃO INFORMADO",
+      "track": "APPSEC",
+      "seniority": "START",
+      "source": "Gupy",
+      "url": "https://centralailos.gupy.io/jobs/12782765?jobBoardSource=gupy_public_page",
+      "published": "2026-10-27T00:00:00Z",
+      "summary": "Descrição da vaga Se você se identifica com o cooperativismo, gosta de pessoas e das diferenças entre elas, gosta de desafios, faz acontecer, contribui para o desenvolvimento das pessoas e é protagonista de sua vida e carreira, seu lugar pode ser aqui com a gente! Responsabilidades e atribuições Atuação presencial na Central em horário comercial 9h as 18h; Será responsável por …",
       "labs": [
         {
           "name": "Aulinha WAAP",
@@ -8883,6 +9163,30 @@
       ]
     },
     {
+      "id": "d8212db9aac50486",
+      "title": "Analista de Service Desk Junior",
+      "company": "Darede",
+      "location": "Brasil / BR",
+      "remote": true,
+      "work_model": "REMOTO",
+      "track": "SOC / BLUE TEAM",
+      "seniority": "START",
+      "source": "Gupy",
+      "url": "https://darede.gupy.io/jobs/12740709?jobBoardSource=gupy_public_page",
+      "published": "2026-10-16T00:00:00Z",
+      "summary": "Descrição da vaga A Darede tem o objetivo de continuar revolucionando os negócios em Cloud no Brasil e nos tornarmos a mais relevante consultoria do segmento afinal THE FUTURE IS CLOUD! Nosso Analista de Service Desk Jr tem papel importantíssimo na Darede pois é nosso primeiro ponto de contato com os clientes, atuando no entendimento da \"dor\" do cliente e fazendo a interface co…",
+      "labs": [
+        {
+          "name": "Curso SOC N1",
+          "url": "https://github.com/marianabsctba/Curso_SOC_N1"
+        },
+        {
+          "name": "SIEM Deploy Lab",
+          "url": "https://github.com/marianabsctba/SIEM_Deploy_Lab"
+        }
+      ]
+    },
+    {
       "id": "67f622e9956a54b2",
       "title": "Senior Software Architect (C# / AI First) - GovTech SaaS company",
       "company": "Truelogic",
@@ -8899,6 +9203,30 @@
         {
           "name": "Aulinha WAAP",
           "url": "https://github.com/marianabsctba/Aulinha_WAAP"
+        }
+      ]
+    },
+    {
+      "id": "a41f94460baa750f",
+      "title": "12734351 - Especialista de Governança e Controle Estratégico",
+      "company": "MTP Métodos e Tecnologia – Brasil",
+      "location": "São Paulo, São Paulo, Brasil",
+      "remote": false,
+      "work_model": "NÃO INFORMADO",
+      "track": "GRC",
+      "seniority": "SÊNIOR",
+      "source": "Gupy",
+      "url": "https://mtpbrasil.gupy.io/jobs/12734351?jobBoardSource=gupy_public_page",
+      "published": "2026-10-15T00:00:00Z",
+      "summary": "Descrição da vaga A MTP – Métodos e Tecnologia é uma multinacional espanhola com 28 anos de atuação, presente em mais de 21 países, com sedes no Brasil, Espanha e México. Somos especialistas em Digital Business Assurance , unindo estratégia, tecnologia e inovação para apoiar grandes empresas em sua jornada de transformação digital. Com mais de 80 clientes ativos nos setores de …",
+      "labs": [
+        {
+          "name": "GRC Tour",
+          "url": "https://github.com/marianabsctba/GRC_Tour_Senhor_dos_Aneis"
+        },
+        {
+          "name": "Desafio GRC",
+          "url": "https://github.com/marianabsctba/Desafio_Pratico_GRC"
         }
       ]
     },
@@ -8943,50 +9271,6 @@
         {
           "name": "SIEM Deploy Lab",
           "url": "https://github.com/marianabsctba/SIEM_Deploy_Lab"
-        }
-      ]
-    },
-    {
-      "id": "a85b0b3685a270e5",
-      "title": "Account Executive - Tecnologia",
-      "company": "FCamara",
-      "location": "São Paulo, São Paulo, Brasil",
-      "remote": false,
-      "work_model": "NÃO INFORMADO",
-      "track": "APPSEC",
-      "seniority": "SÊNIOR",
-      "source": "Gupy",
-      "url": "https://fcamara.gupy.io/jobs/12732967?jobBoardSource=gupy_public_page",
-      "published": "2026-10-15T00:00:00Z",
-      "summary": "Descrição da vaga Buscamos uma pessoas Account Executive Sênior especializada no setor de Varejo (Retail), com sólida experiência comercial em serviços de tecnologia, perfil hunter consultivo e relacionamento ativo com empresas e executivos do segmento. Procuramos um profissional que já atue comercialmente no ecossistema de varejo, conheça os desafios de negócio e tecnologia do…",
-      "labs": [
-        {
-          "name": "Aulinha WAAP",
-          "url": "https://github.com/marianabsctba/Aulinha_WAAP"
-        }
-      ]
-    },
-    {
-      "id": "a41f94460baa750f",
-      "title": "12734351 - Especialista de Governança e Controle Estratégico",
-      "company": "MTP Métodos e Tecnologia – Brasil",
-      "location": "São Paulo, São Paulo, Brasil",
-      "remote": false,
-      "work_model": "NÃO INFORMADO",
-      "track": "GRC",
-      "seniority": "SÊNIOR",
-      "source": "Gupy",
-      "url": "https://mtpbrasil.gupy.io/jobs/12734351?jobBoardSource=gupy_public_page",
-      "published": "2026-10-15T00:00:00Z",
-      "summary": "Descrição da vaga A MTP – Métodos e Tecnologia é uma multinacional espanhola com 28 anos de atuação, presente em mais de 21 países, com sedes no Brasil, Espanha e México. Somos especialistas em Digital Business Assurance , unindo estratégia, tecnologia e inovação para apoiar grandes empresas em sua jornada de transformação digital. Com mais de 80 clientes ativos nos setores de …",
-      "labs": [
-        {
-          "name": "GRC Tour",
-          "url": "https://github.com/marianabsctba/GRC_Tour_Senhor_dos_Aneis"
-        },
-        {
-          "name": "Desafio GRC",
-          "url": "https://github.com/marianabsctba/Desafio_Pratico_GRC"
         }
       ]
     },
@@ -9347,6 +9631,26 @@
       ]
     },
     {
+      "id": "4c95ecb381f8fb11",
+      "title": "Médica(o) do Trabalho - Curitiba/ São José dos Pinhais",
+      "company": "Volkswagen do Brasil - vagas",
+      "location": "São José dos Pinhais, Paraná, Brasil",
+      "remote": false,
+      "work_model": "NÃO INFORMADO",
+      "track": "IAM / PAM",
+      "seniority": "NÃO INFORMADO",
+      "source": "Gupy",
+      "url": "https://vwbrasil.gupy.io/jobs/12698179?jobBoardSource=gupy_public_page",
+      "published": "2026-10-08T00:00:00Z",
+      "summary": "Descrição da vaga Esta(e) Médica(o) fará parte da equipe de Saúde Corporativa e Segurança do Trabalho da unidade de produção de São José dos Pinhais. Somos responsáveis pelo cuidado de aproximadamente 3.000 colaboradores, promovendo a saúde, o bem-estar e a qualidade de vida por meio de ações que incentivam uma postura cada vez mais proativa em relação ao cuidado com a saúde. N…",
+      "labs": [
+        {
+          "name": "Aulinha PAM",
+          "url": "https://github.com/marianabsctba/Aulinha_PAM"
+        }
+      ]
+    },
+    {
       "id": "f1e4447772ba8d32",
       "title": "Analista de Infraestrutura Cloud Sr",
       "company": "Darede",
@@ -9367,26 +9671,6 @@
         {
           "name": "Desafio GRC",
           "url": "https://github.com/marianabsctba/Desafio_Pratico_GRC"
-        }
-      ]
-    },
-    {
-      "id": "4c95ecb381f8fb11",
-      "title": "Médica(o) do Trabalho - Curitiba/ São José dos Pinhais",
-      "company": "Volkswagen do Brasil - vagas",
-      "location": "São José dos Pinhais, Paraná, Brasil",
-      "remote": false,
-      "work_model": "NÃO INFORMADO",
-      "track": "IAM / PAM",
-      "seniority": "NÃO INFORMADO",
-      "source": "Gupy",
-      "url": "https://vwbrasil.gupy.io/jobs/12698179?jobBoardSource=gupy_public_page",
-      "published": "2026-10-08T00:00:00Z",
-      "summary": "Descrição da vaga Esta(e) Médica(o) fará parte da equipe de Saúde Corporativa e Segurança do Trabalho da unidade de produção de São José dos Pinhais. Somos responsáveis pelo cuidado de aproximadamente 3.000 colaboradores, promovendo a saúde, o bem-estar e a qualidade de vida por meio de ações que incentivam uma postura cada vez mais proativa em relação ao cuidado com a saúde. N…",
-      "labs": [
-        {
-          "name": "Aulinha PAM",
-          "url": "https://github.com/marianabsctba/Aulinha_PAM"
         }
       ]
     },
@@ -11993,18 +12277,18 @@
       ]
     },
     {
-      "id": "f39196dcb4d6784f",
-      "title": "Analista de CRO Júnior/Pleno",
+      "id": "14e521c7416a48dd",
+      "title": "Angular Front-End Developer Mid | Remoto",
       "company": "Compass",
       "location": "Brasil",
       "remote": true,
       "work_model": "REMOTO",
       "track": "APPSEC",
-      "seniority": "START",
+      "seniority": "SÊNIOR",
       "source": "Gupy",
-      "url": "https://compass.gupy.io/jobs/12903231?jobBoardSource=gupy_public_page",
+      "url": "https://compass.gupy.io/jobs/12811053?jobBoardSource=gupy_public_page",
       "published": null,
-      "summary": "Página da Vaga | Analista de CRO Júnior/Pleno Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Analista de CRO Júnior/Pleno Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga Sobre a vaga Buscamos pessoas Analistas de CRO Júnior ou Pleno com experiência em desenvolvimento front-end para construir e implementar testes A/B e personalizaçõ…",
+      "summary": "Página da Vaga | Angular Front-End Developer Mid | Remoto Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Angular Front-End Developer Mid | Remoto Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga . Responsabilidades e atribuições Implementar a camada visual da aplicação de acordo com os requisitos especificados e o layout definido pe…",
       "labs": [
         {
           "name": "Aulinha WAAP",
@@ -12033,6 +12317,26 @@
       ]
     },
     {
+      "id": "f39196dcb4d6784f",
+      "title": "Analista de CRO Júnior/Pleno",
+      "company": "Compass",
+      "location": "Brasil",
+      "remote": true,
+      "work_model": "REMOTO",
+      "track": "APPSEC",
+      "seniority": "START",
+      "source": "Gupy",
+      "url": "https://compass.gupy.io/jobs/12903231?jobBoardSource=gupy_public_page",
+      "published": null,
+      "summary": "Página da Vaga | Analista de CRO Júnior/Pleno Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Analista de CRO Júnior/Pleno Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga Sobre a vaga Buscamos pessoas Analistas de CRO Júnior ou Pleno com experiência em desenvolvimento front-end para construir e implementar testes A/B e personalizaçõ…",
+      "labs": [
+        {
+          "name": "Aulinha WAAP",
+          "url": "https://github.com/marianabsctba/Aulinha_WAAP"
+        }
+      ]
+    },
+    {
       "id": "670ac84e0c1b30c3",
       "title": "Analista de SEO Pleno",
       "company": "Compass",
@@ -12053,18 +12357,38 @@
       ]
     },
     {
-      "id": "14e521c7416a48dd",
-      "title": "Angular Front-End Developer Mid | Remoto",
-      "company": "Compass",
+      "id": "9c590f23549317c6",
+      "title": "GERENTE DE RELACIONAMENTO MIDDLE II",
+      "company": "Abcbrasil",
       "location": "Brasil",
-      "remote": true,
-      "work_model": "REMOTO",
+      "remote": false,
+      "work_model": "NÃO INFORMADO",
       "track": "APPSEC",
       "seniority": "SÊNIOR",
       "source": "Gupy",
-      "url": "https://compass.gupy.io/jobs/12811053?jobBoardSource=gupy_public_page",
+      "url": "https://abcbrasil.gupy.io/jobs/12854288?jobBoardSource=gupy_public_page",
       "published": null,
-      "summary": "Página da Vaga | Angular Front-End Developer Mid | Remoto Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Angular Front-End Developer Mid | Remoto Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga . Responsabilidades e atribuições Implementar a camada visual da aplicação de acordo com os requisitos especificados e o layout definido pe…",
+      "summary": "Página da Vaga | GERENTE DE RELACIONAMENTO MIDDLE II Pular para o conteúdo principal Ir para a página da empresa Candidatar-se GERENTE DE RELACIONAMENTO MIDDLE II Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga No Banco ABC Brasil, a gente acredita na autenticidade de cada um. Afinal, temos nosso jeito de fazer as coisas, de se relacionar, de transformar neg…",
+      "labs": [
+        {
+          "name": "Aulinha WAAP",
+          "url": "https://github.com/marianabsctba/Aulinha_WAAP"
+        }
+      ]
+    },
+    {
+      "id": "8ff2abe649cab751",
+      "title": "Coordenador de Crédito Middle",
+      "company": "Abcbrasil",
+      "location": "Brasil",
+      "remote": false,
+      "work_model": "NÃO INFORMADO",
+      "track": "APPSEC",
+      "seniority": "SÊNIOR",
+      "source": "Gupy",
+      "url": "https://abcbrasil.gupy.io/jobs/12825650?jobBoardSource=gupy_public_page",
+      "published": null,
+      "summary": "Página da Vaga | Coordenador de Crédito Middle Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Coordenador de Crédito Middle Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga No Banco ABC Brasil, a gente acredita na autenticidade de cada um. Afinal, temos nosso jeito de fazer as coisas, de se relacionar, de transformar negócios e cons…",
       "labs": [
         {
           "name": "Aulinha WAAP",
@@ -12093,30 +12417,6 @@
       ]
     },
     {
-      "id": "c8e21a5314a577f1",
-      "title": "GERENTE DE RELACIONAMENTO CORPORATE AGRO III - RIBEIRÃO PRETO",
-      "company": "Abcbrasil",
-      "location": "Brasil",
-      "remote": false,
-      "work_model": "NÃO INFORMADO",
-      "track": "SOC / BLUE TEAM",
-      "seniority": "SÊNIOR",
-      "source": "Gupy",
-      "url": "https://abcbrasil.gupy.io/jobs/12668050?jobBoardSource=gupy_public_page",
-      "published": null,
-      "summary": "Página da Vaga | GERENTE DE RELACIONAMENTO CORPORATE AGRO III - RIBEIRÃO PRETO Pular para o conteúdo principal Ir para a página da empresa Candidatar-se GERENTE DE RELACIONAMENTO CORPORATE AGRO III - RIBEIRÃO PRETO Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga No Banco ABC Brasil, a gente acredita na autenticidade de cada um. Afinal, temos nosso jeito de f…",
-      "labs": [
-        {
-          "name": "Curso SOC N1",
-          "url": "https://github.com/marianabsctba/Curso_SOC_N1"
-        },
-        {
-          "name": "SIEM Deploy Lab",
-          "url": "https://github.com/marianabsctba/SIEM_Deploy_Lab"
-        }
-      ]
-    },
-    {
       "id": "72fcfcc278d04151",
       "title": "Analista de Crédito Corporate Sênior",
       "company": "Abcbrasil",
@@ -12129,6 +12429,66 @@
       "url": "https://abcbrasil.gupy.io/jobs/12801161?jobBoardSource=gupy_public_page",
       "published": null,
       "summary": "Página da Vaga | Analista de Crédito Corporate Sênior Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Analista de Crédito Corporate Sênior Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga No Banco ABC Brasil, a gente acredita na autenticidade de cada um. Afinal, temos nosso jeito de fazer as coisas, de se relacionar, de transformar n…",
+      "labs": [
+        {
+          "name": "Aulinha WAAP",
+          "url": "https://github.com/marianabsctba/Aulinha_WAAP"
+        }
+      ]
+    },
+    {
+      "id": "cfaed3c5034cc1cb",
+      "title": "GERENTE GERAL MIDDLE - CENTRO OESTE - GOIANIA",
+      "company": "Abcbrasil",
+      "location": "Brasil",
+      "remote": false,
+      "work_model": "NÃO INFORMADO",
+      "track": "APPSEC",
+      "seniority": "SÊNIOR",
+      "source": "Gupy",
+      "url": "https://abcbrasil.gupy.io/jobs/12797179?jobBoardSource=gupy_public_page",
+      "published": null,
+      "summary": "Página da Vaga | GERENTE GERAL MIDDLE - CENTRO OESTE - GOIANIA Pular para o conteúdo principal Ir para a página da empresa Candidatar-se GERENTE GERAL MIDDLE - CENTRO OESTE - GOIANIA Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga No Banco ABC Brasil, a gente acredita na autenticidade de cada um. Afinal, temos nosso jeito de fazer as coisas, de se relacionar…",
+      "labs": [
+        {
+          "name": "Aulinha WAAP",
+          "url": "https://github.com/marianabsctba/Aulinha_WAAP"
+        }
+      ]
+    },
+    {
+      "id": "a06777c639ccfa26",
+      "title": "GERENTE DE RELACIONAMENTO AGRO II - PF/PJ - QUERÊNCIA - MT",
+      "company": "Abcbrasil",
+      "location": "Brasil",
+      "remote": false,
+      "work_model": "NÃO INFORMADO",
+      "track": "APPSEC",
+      "seniority": "SÊNIOR",
+      "source": "Gupy",
+      "url": "https://abcbrasil.gupy.io/jobs/12791825?jobBoardSource=gupy_public_page",
+      "published": null,
+      "summary": "Página da Vaga | GERENTE DE RELACIONAMENTO AGRO II - PF/PJ - QUERÊNCIA - MT Pular para o conteúdo principal Ir para a página da empresa Candidatar-se GERENTE DE RELACIONAMENTO AGRO II - PF/PJ - QUERÊNCIA - MT Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga No Banco ABC Brasil, a gente acredita na autenticidade de cada um. Afinal, temos nosso jeito de fazer a…",
+      "labs": [
+        {
+          "name": "Aulinha WAAP",
+          "url": "https://github.com/marianabsctba/Aulinha_WAAP"
+        }
+      ]
+    },
+    {
+      "id": "7b50e536d3387509",
+      "title": "ANALISTA DE PROJETOS SR",
+      "company": "Abcbrasil",
+      "location": "Brasil",
+      "remote": false,
+      "work_model": "NÃO INFORMADO",
+      "track": "APPSEC",
+      "seniority": "SÊNIOR",
+      "source": "Gupy",
+      "url": "https://abcbrasil.gupy.io/jobs/12920413?jobBoardSource=gupy_public_page",
+      "published": null,
+      "summary": "Página da Vaga | ANALISTA DE PROJETOS SR Pular para o conteúdo principal Ir para a página da empresa Candidatar-se ANALISTA DE PROJETOS SR Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga No Banco ABC Brasil, a gente acredita na autenticidade de cada um. Afinal, temos nosso jeito de fazer as coisas, de se relacionar, de transformar negócios e construir um fut…",
       "labs": [
         {
           "name": "Aulinha WAAP",
@@ -12161,106 +12521,6 @@
       ]
     },
     {
-      "id": "cfaed3c5034cc1cb",
-      "title": "GERENTE GERAL MIDDLE - CENTRO OESTE - GOIANIA",
-      "company": "Abcbrasil",
-      "location": "Brasil",
-      "remote": false,
-      "work_model": "NÃO INFORMADO",
-      "track": "APPSEC",
-      "seniority": "SÊNIOR",
-      "source": "Gupy",
-      "url": "https://abcbrasil.gupy.io/jobs/12797179?jobBoardSource=gupy_public_page",
-      "published": null,
-      "summary": "Página da Vaga | GERENTE GERAL MIDDLE - CENTRO OESTE - GOIANIA Pular para o conteúdo principal Ir para a página da empresa Candidatar-se GERENTE GERAL MIDDLE - CENTRO OESTE - GOIANIA Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga No Banco ABC Brasil, a gente acredita na autenticidade de cada um. Afinal, temos nosso jeito de fazer as coisas, de se relacionar…",
-      "labs": [
-        {
-          "name": "Aulinha WAAP",
-          "url": "https://github.com/marianabsctba/Aulinha_WAAP"
-        }
-      ]
-    },
-    {
-      "id": "7b50e536d3387509",
-      "title": "ANALISTA DE PROJETOS SR",
-      "company": "Abcbrasil",
-      "location": "Brasil",
-      "remote": false,
-      "work_model": "NÃO INFORMADO",
-      "track": "APPSEC",
-      "seniority": "SÊNIOR",
-      "source": "Gupy",
-      "url": "https://abcbrasil.gupy.io/jobs/12920413?jobBoardSource=gupy_public_page",
-      "published": null,
-      "summary": "Página da Vaga | ANALISTA DE PROJETOS SR Pular para o conteúdo principal Ir para a página da empresa Candidatar-se ANALISTA DE PROJETOS SR Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga No Banco ABC Brasil, a gente acredita na autenticidade de cada um. Afinal, temos nosso jeito de fazer as coisas, de se relacionar, de transformar negócios e construir um fut…",
-      "labs": [
-        {
-          "name": "Aulinha WAAP",
-          "url": "https://github.com/marianabsctba/Aulinha_WAAP"
-        }
-      ]
-    },
-    {
-      "id": "a06777c639ccfa26",
-      "title": "GERENTE DE RELACIONAMENTO AGRO II - PF/PJ - QUERÊNCIA - MT",
-      "company": "Abcbrasil",
-      "location": "Brasil",
-      "remote": false,
-      "work_model": "NÃO INFORMADO",
-      "track": "APPSEC",
-      "seniority": "SÊNIOR",
-      "source": "Gupy",
-      "url": "https://abcbrasil.gupy.io/jobs/12791825?jobBoardSource=gupy_public_page",
-      "published": null,
-      "summary": "Página da Vaga | GERENTE DE RELACIONAMENTO AGRO II - PF/PJ - QUERÊNCIA - MT Pular para o conteúdo principal Ir para a página da empresa Candidatar-se GERENTE DE RELACIONAMENTO AGRO II - PF/PJ - QUERÊNCIA - MT Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga No Banco ABC Brasil, a gente acredita na autenticidade de cada um. Afinal, temos nosso jeito de fazer a…",
-      "labs": [
-        {
-          "name": "Aulinha WAAP",
-          "url": "https://github.com/marianabsctba/Aulinha_WAAP"
-        }
-      ]
-    },
-    {
-      "id": "8ff2abe649cab751",
-      "title": "Coordenador de Crédito Middle",
-      "company": "Abcbrasil",
-      "location": "Brasil",
-      "remote": false,
-      "work_model": "NÃO INFORMADO",
-      "track": "APPSEC",
-      "seniority": "SÊNIOR",
-      "source": "Gupy",
-      "url": "https://abcbrasil.gupy.io/jobs/12825650?jobBoardSource=gupy_public_page",
-      "published": null,
-      "summary": "Página da Vaga | Coordenador de Crédito Middle Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Coordenador de Crédito Middle Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga No Banco ABC Brasil, a gente acredita na autenticidade de cada um. Afinal, temos nosso jeito de fazer as coisas, de se relacionar, de transformar negócios e cons…",
-      "labs": [
-        {
-          "name": "Aulinha WAAP",
-          "url": "https://github.com/marianabsctba/Aulinha_WAAP"
-        }
-      ]
-    },
-    {
-      "id": "9c590f23549317c6",
-      "title": "GERENTE DE RELACIONAMENTO MIDDLE II",
-      "company": "Abcbrasil",
-      "location": "Brasil",
-      "remote": false,
-      "work_model": "NÃO INFORMADO",
-      "track": "APPSEC",
-      "seniority": "SÊNIOR",
-      "source": "Gupy",
-      "url": "https://abcbrasil.gupy.io/jobs/12854288?jobBoardSource=gupy_public_page",
-      "published": null,
-      "summary": "Página da Vaga | GERENTE DE RELACIONAMENTO MIDDLE II Pular para o conteúdo principal Ir para a página da empresa Candidatar-se GERENTE DE RELACIONAMENTO MIDDLE II Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga No Banco ABC Brasil, a gente acredita na autenticidade de cada um. Afinal, temos nosso jeito de fazer as coisas, de se relacionar, de transformar neg…",
-      "labs": [
-        {
-          "name": "Aulinha WAAP",
-          "url": "https://github.com/marianabsctba/Aulinha_WAAP"
-        }
-      ]
-    },
-    {
       "id": "db139bf75a65bfca",
       "title": "AI Transformation & Strategy Analyst | Builders",
       "company": "Creditas",
@@ -12281,6 +12541,50 @@
       ]
     },
     {
+      "id": "b614a3e0810b8d91",
+      "title": "Analista Administrativo (Recuperação de Crédito) | Cresol Mato Grosso",
+      "company": "Cresolcarreiras",
+      "location": "Brasil",
+      "remote": false,
+      "work_model": "NÃO INFORMADO",
+      "track": "APPSEC",
+      "seniority": "SÊNIOR",
+      "source": "Gupy",
+      "url": "https://cresolcarreiras.gupy.io/jobs/12908727?jobBoardSource=gupy_public_page",
+      "published": null,
+      "summary": "Página da Vaga | Analista Administrativo (Recuperação de Crédito) | Cresol Mato Grosso Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Analista Administrativo (Recuperação de Crédito) | Cresol Mato Grosso Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga Venha fazer a diferença com a gente! 🧡 Estamos em busca de um(a) Analista Adminis…",
+      "labs": [
+        {
+          "name": "Aulinha WAAP",
+          "url": "https://github.com/marianabsctba/Aulinha_WAAP"
+        }
+      ]
+    },
+    {
+      "id": "f42170265644b651",
+      "title": "Analista de Monitoramento - 12x36 | Cresol Confederação - CSC - Atuar em escala 12x36 - 00:00 à 12:00 FB",
+      "company": "Cresolcarreiras",
+      "location": "Brasil",
+      "remote": false,
+      "work_model": "NÃO INFORMADO",
+      "track": "SOC / BLUE TEAM",
+      "seniority": "SÊNIOR",
+      "source": "Gupy",
+      "url": "https://cresolcarreiras.gupy.io/jobs/12714101?jobBoardSource=gupy_public_page",
+      "published": null,
+      "summary": "Página da Vaga | Analista de Monitoramento - 12x36 | Cresol Confederação - CSC - Atuar em escala 12x36 - 00:00 à 12:00 FB Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Analista de Monitoramento - 12x36 | Cresol Confederação - CSC - Atuar em escala 12x36 - 00:00 à 12:00 FB Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga Venha fazer…",
+      "labs": [
+        {
+          "name": "Curso SOC N1",
+          "url": "https://github.com/marianabsctba/Curso_SOC_N1"
+        },
+        {
+          "name": "SIEM Deploy Lab",
+          "url": "https://github.com/marianabsctba/SIEM_Deploy_Lab"
+        }
+      ]
+    },
+    {
       "id": "de504f1f351d4d34",
       "title": "Analista de Crédito de Cooperativa | Cresol Evolução",
       "company": "Cresolcarreiras",
@@ -12293,26 +12597,6 @@
       "url": "https://cresolcarreiras.gupy.io/jobs/12955294?jobBoardSource=gupy_public_page",
       "published": null,
       "summary": "Página da Vaga | Analista de Crédito de Cooperativa | Cresol Evolução Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Analista de Crédito de Cooperativa | Cresol Evolução Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga Venha fazer a diferença com a gente! 🧡 Estamos em busca de um(a) Analista de Crédito de Cooperativa para fortalecer…",
-      "labs": [
-        {
-          "name": "Aulinha WAAP",
-          "url": "https://github.com/marianabsctba/Aulinha_WAAP"
-        }
-      ]
-    },
-    {
-      "id": "15c8eec9bb549a6f",
-      "title": "Analista Administrativo (Risco) | Cresol Mato Grosso - Nova Mutum/MT",
-      "company": "Cresolcarreiras",
-      "location": "Brasil",
-      "remote": false,
-      "work_model": "NÃO INFORMADO",
-      "track": "APPSEC",
-      "seniority": "SÊNIOR",
-      "source": "Gupy",
-      "url": "https://cresolcarreiras.gupy.io/jobs/12827527?jobBoardSource=gupy_public_page",
-      "published": null,
-      "summary": "Página da Vaga | Analista Administrativo (Risco) | Cresol Mato Grosso - Nova Mutum/MT Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Analista Administrativo (Risco) | Cresol Mato Grosso - Nova Mutum/MT Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga Venha fazer a diferença com a gente! 🧡 Estamos em busca de um(a) Analista Administr…",
       "labs": [
         {
           "name": "Aulinha WAAP",
@@ -12361,66 +12645,6 @@
       ]
     },
     {
-      "id": "b614a3e0810b8d91",
-      "title": "Analista Administrativo (Recuperação de Crédito) | Cresol Mato Grosso",
-      "company": "Cresolcarreiras",
-      "location": "Brasil",
-      "remote": false,
-      "work_model": "NÃO INFORMADO",
-      "track": "APPSEC",
-      "seniority": "SÊNIOR",
-      "source": "Gupy",
-      "url": "https://cresolcarreiras.gupy.io/jobs/12908727?jobBoardSource=gupy_public_page",
-      "published": null,
-      "summary": "Página da Vaga | Analista Administrativo (Recuperação de Crédito) | Cresol Mato Grosso Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Analista Administrativo (Recuperação de Crédito) | Cresol Mato Grosso Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga Venha fazer a diferença com a gente! 🧡 Estamos em busca de um(a) Analista Adminis…",
-      "labs": [
-        {
-          "name": "Aulinha WAAP",
-          "url": "https://github.com/marianabsctba/Aulinha_WAAP"
-        }
-      ]
-    },
-    {
-      "id": "0bac632f889c092b",
-      "title": "Analista de Customer Success (Vaga afirmativa para Pessoa com Deficiência - PCD)",
-      "company": "Clicksign",
-      "location": "Brasil",
-      "remote": true,
-      "work_model": "REMOTO",
-      "track": "APPSEC",
-      "seniority": "SÊNIOR",
-      "source": "Gupy",
-      "url": "https://clicksign.gupy.io/jobs/11415479?jobBoardSource=gupy_public_page",
-      "published": null,
-      "summary": "Página da Vaga | Analista de Customer Success (Vaga afirmativa para Pessoa com Deficiência - PCD) Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Analista de Customer Success (Vaga afirmativa para Pessoa com Deficiência - PCD) Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga O Time de Customer Success É responsável por guiar o client…",
-      "labs": [
-        {
-          "name": "Aulinha WAAP",
-          "url": "https://github.com/marianabsctba/Aulinha_WAAP"
-        }
-      ]
-    },
-    {
-      "id": "4521f8b16d366e39",
-      "title": "Desenvolvedor(a) Backend ou Frontend (Vaga afirmativa para Pessoa com Deficiência - PCD)",
-      "company": "Clicksign",
-      "location": "Brasil",
-      "remote": true,
-      "work_model": "REMOTO",
-      "track": "APPSEC",
-      "seniority": "SÊNIOR",
-      "source": "Gupy",
-      "url": "https://clicksign.gupy.io/jobs/11415452?jobBoardSource=gupy_public_page",
-      "published": null,
-      "summary": "Página da Vaga | Desenvolvedor(a) Backend ou Frontend (Vaga afirmativa para Pessoa com Deficiência - PCD) Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Desenvolvedor(a) Backend ou Frontend (Vaga afirmativa para Pessoa com Deficiência - PCD) Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga Sobre a Clicksign Somos uma empresa brasile…",
-      "labs": [
-        {
-          "name": "Aulinha WAAP",
-          "url": "https://github.com/marianabsctba/Aulinha_WAAP"
-        }
-      ]
-    },
-    {
       "id": "430be5671d5462bb",
       "title": "Banco de Talentos (Exclusiva para Pessoa com Deficiência - PcD)",
       "company": "Clicksign",
@@ -12445,28 +12669,8 @@
       ]
     },
     {
-      "id": "20b9dd120ceb7bf6",
-      "title": "Director of Technology",
-      "company": "Clicksign",
-      "location": "Brasil",
-      "remote": true,
-      "work_model": "REMOTO",
-      "track": "APPSEC",
-      "seniority": "SÊNIOR",
-      "source": "Gupy",
-      "url": "https://clicksign.gupy.io/jobs/11710856?jobBoardSource=gupy_public_page",
-      "published": null,
-      "summary": "Página da Vaga | Director of Technology Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Director of Technology Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga Sobre a Clicksign Somos uma empresa brasileira líder em assinaturas eletrônicas. Em essência, facilitamos relações entre pessoas e empresas no ambiente digital. Por trás da no…",
-      "labs": [
-        {
-          "name": "Aulinha WAAP",
-          "url": "https://github.com/marianabsctba/Aulinha_WAAP"
-        }
-      ]
-    },
-    {
-      "id": "ab6a6dadceb5ac00",
-      "title": "Estagiário(a) Financeiro(a)",
+      "id": "57a74927ac87abd5",
+      "title": "Estagiário - Produtos",
       "company": "Bib",
       "location": "Brasil",
       "remote": false,
@@ -12474,9 +12678,9 @@
       "track": "APPSEC",
       "seniority": "START",
       "source": "Gupy",
-      "url": "https://bib.gupy.io/jobs/12799580?jobBoardSource=gupy_public_page",
+      "url": "https://bib.gupy.io/jobs/12726157?jobBoardSource=gupy_public_page",
       "published": null,
-      "summary": "Página da Vaga | Estagiário(a) Financeiro(a) Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Estagiário(a) Financeiro(a) Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga Buscamos um(a) Estagiário(a) da área financeira para atuar no suporte às rotinas operacionais da área, proporcionando uma formação sólida em operações bancárias, sis…",
+      "summary": "Página da Vaga | Estagiário - Produtos Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Estagiário - Produtos Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga Venha fazer parte do nosso time de Produtos! Se você tem interesse em iniciar sua carreira em produtos e deseja aprender em um ambiente dinâmico, essa vaga é para você! Você atu…",
       "labs": [
         {
           "name": "Aulinha WAAP",
@@ -12505,46 +12709,6 @@
       ]
     },
     {
-      "id": "57a74927ac87abd5",
-      "title": "Estagiário - Produtos",
-      "company": "Bib",
-      "location": "Brasil",
-      "remote": false,
-      "work_model": "NÃO INFORMADO",
-      "track": "APPSEC",
-      "seniority": "START",
-      "source": "Gupy",
-      "url": "https://bib.gupy.io/jobs/12726157?jobBoardSource=gupy_public_page",
-      "published": null,
-      "summary": "Página da Vaga | Estagiário - Produtos Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Estagiário - Produtos Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga Venha fazer parte do nosso time de Produtos! Se você tem interesse em iniciar sua carreira em produtos e deseja aprender em um ambiente dinâmico, essa vaga é para você! Você atu…",
-      "labs": [
-        {
-          "name": "Aulinha WAAP",
-          "url": "https://github.com/marianabsctba/Aulinha_WAAP"
-        }
-      ]
-    },
-    {
-      "id": "4afd10e5cdd1503a",
-      "title": "Analista de Crédito Júnior",
-      "company": "Bib",
-      "location": "Brasil",
-      "remote": false,
-      "work_model": "NÃO INFORMADO",
-      "track": "APPSEC",
-      "seniority": "START",
-      "source": "Gupy",
-      "url": "https://bib.gupy.io/jobs/11268070?jobBoardSource=gupy_public_page",
-      "published": null,
-      "summary": "Página da Vaga | Analista de Crédito Júnior Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Analista de Crédito Júnior Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga Venha fazer parte da nossa Diretoria de Crédito ! O nosso modelo crédito envolve uma análise robusta que garante sua liquidez, o baixo nível de alavancagem e a constit…",
-      "labs": [
-        {
-          "name": "Aulinha WAAP",
-          "url": "https://github.com/marianabsctba/Aulinha_WAAP"
-        }
-      ]
-    },
-    {
       "id": "4c9415dba2c71243",
       "title": "Estagiário de Crédito",
       "company": "Bib",
@@ -12557,6 +12721,46 @@
       "url": "https://bib.gupy.io/jobs/12717641?jobBoardSource=gupy_public_page",
       "published": null,
       "summary": "Página da Vaga | Estagiário de Crédito Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Estagiário de Crédito Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga Venha fazer parte da nossa Diretoria Crédito! Se você tem interesse em iniciar sua carreira no crédito e deseja aprender em um ambiente dinâmico, essa vaga é para você! Buscamos…",
+      "labs": [
+        {
+          "name": "Aulinha WAAP",
+          "url": "https://github.com/marianabsctba/Aulinha_WAAP"
+        }
+      ]
+    },
+    {
+      "id": "8002898c51280b91",
+      "title": "Estagiário em Portfólio de Crédito",
+      "company": "Bib",
+      "location": "Brasil",
+      "remote": false,
+      "work_model": "NÃO INFORMADO",
+      "track": "APPSEC",
+      "seniority": "START",
+      "source": "Gupy",
+      "url": "https://bib.gupy.io/jobs/12804495?jobBoardSource=gupy_public_page",
+      "published": null,
+      "summary": "Página da Vaga | Estagiário em Portfólio de Crédito Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Estagiário em Portfólio de Crédito Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga Venha fazer parte da nossa área de Crédito ! Se você tem interesse em iniciar sua carreira em crédito e deseja aprender em um ambiente dinâmico e desaf…",
+      "labs": [
+        {
+          "name": "Aulinha WAAP",
+          "url": "https://github.com/marianabsctba/Aulinha_WAAP"
+        }
+      ]
+    },
+    {
+      "id": "f9e6e03b55c94347",
+      "title": "ANALISTA DE CRÉDITO PLENO",
+      "company": "Bib",
+      "location": "Brasil",
+      "remote": false,
+      "work_model": "NÃO INFORMADO",
+      "track": "APPSEC",
+      "seniority": "START",
+      "source": "Gupy",
+      "url": "https://bib.gupy.io/jobs/12958179?jobBoardSource=gupy_public_page",
+      "published": null,
+      "summary": "Página da Vaga | ANALISTA DE CRÉDITO PLENO Pular para o conteúdo principal Ir para a página da empresa Candidatar-se ANALISTA DE CRÉDITO PLENO Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga Analista de Crédito Pleno Sobre a área A área de Crédito é responsável pela análise, concessão e monitoramento de operações para clientes Corporate e Middle Market, asse…",
       "labs": [
         {
           "name": "Aulinha WAAP",
@@ -12589,26 +12793,6 @@
       ]
     },
     {
-      "id": "8002898c51280b91",
-      "title": "Estagiário em Portfólio de Crédito",
-      "company": "Bib",
-      "location": "Brasil",
-      "remote": false,
-      "work_model": "NÃO INFORMADO",
-      "track": "APPSEC",
-      "seniority": "START",
-      "source": "Gupy",
-      "url": "https://bib.gupy.io/jobs/12804495?jobBoardSource=gupy_public_page",
-      "published": null,
-      "summary": "Página da Vaga | Estagiário em Portfólio de Crédito Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Estagiário em Portfólio de Crédito Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga Venha fazer parte da nossa área de Crédito ! Se você tem interesse em iniciar sua carreira em crédito e deseja aprender em um ambiente dinâmico e desaf…",
-      "labs": [
-        {
-          "name": "Aulinha WAAP",
-          "url": "https://github.com/marianabsctba/Aulinha_WAAP"
-        }
-      ]
-    },
-    {
       "id": "b76f941ac1487162",
       "title": "Banco de Talentos - Vaga Afirmativa (PCD)",
       "company": "Bib",
@@ -12621,6 +12805,26 @@
       "url": "https://bib.gupy.io/jobs/9677247?jobBoardSource=gupy_public_page",
       "published": null,
       "summary": "Página da Vaga | Banco de Talentos - Vaga Afirmativa (PCD) Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Banco de Talentos - Vaga Afirmativa (PCD) Copiar link Essa inscrição no Banco de Talentos é para que a empresa te considere em futuras oportunidades. Entenda mais Compartilhar vaga Ir para candidatura Descrição da vaga Venha fazer parte do BIB ! V…",
+      "labs": [
+        {
+          "name": "Aulinha WAAP",
+          "url": "https://github.com/marianabsctba/Aulinha_WAAP"
+        }
+      ]
+    },
+    {
+      "id": "ab6a6dadceb5ac00",
+      "title": "Estagiário(a) Financeiro(a)",
+      "company": "Bib",
+      "location": "Brasil",
+      "remote": false,
+      "work_model": "NÃO INFORMADO",
+      "track": "APPSEC",
+      "seniority": "START",
+      "source": "Gupy",
+      "url": "https://bib.gupy.io/jobs/12799580?jobBoardSource=gupy_public_page",
+      "published": null,
+      "summary": "Página da Vaga | Estagiário(a) Financeiro(a) Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Estagiário(a) Financeiro(a) Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga Buscamos um(a) Estagiário(a) da área financeira para atuar no suporte às rotinas operacionais da área, proporcionando uma formação sólida em operações bancárias, sis…",
       "labs": [
         {
           "name": "Aulinha WAAP",
@@ -12649,26 +12853,6 @@
       ]
     },
     {
-      "id": "8cd6ec160af7138f",
-      "title": "Banco de Talentos - Venha revolucionar a educação com a gente",
-      "company": "Uoledtech",
-      "location": "Brasil",
-      "remote": false,
-      "work_model": "NÃO INFORMADO",
-      "track": "APPSEC",
-      "seniority": "SÊNIOR",
-      "source": "Gupy",
-      "url": "https://uoledtech.gupy.io/jobs/179547?jobBoardSource=gupy_public_page",
-      "published": null,
-      "summary": "Página da Vaga | Banco de Talentos - Venha revolucionar a educação com a gente Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Banco de Talentos - Venha revolucionar a educação com a gente Copiar link Essa inscrição no Banco de Talentos é para que a empresa te considere em futuras oportunidades. Entenda mais Compartilhar vaga Ir para candidatura Descri…",
-      "labs": [
-        {
-          "name": "Aulinha WAAP",
-          "url": "https://github.com/marianabsctba/Aulinha_WAAP"
-        }
-      ]
-    },
-    {
       "id": "709de69e54922b3c",
       "title": "Assistente de Relacionamento",
       "company": "Uoledtech",
@@ -12681,6 +12865,46 @@
       "url": "https://uoledtech.gupy.io/jobs/12724115?jobBoardSource=gupy_public_page",
       "published": null,
       "summary": "Página da Vaga | Assistente de Relacionamento Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Assistente de Relacionamento Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga Estamos em busca de pessoas apaixonadas por educação e tecnologia ! Queremos que você saiba atuar em um ambiente que exige a união de múltiplas competências e expe…",
+      "labs": [
+        {
+          "name": "Aulinha WAAP",
+          "url": "https://github.com/marianabsctba/Aulinha_WAAP"
+        }
+      ]
+    },
+    {
+      "id": "6ace74fb19f0b35e",
+      "title": "Banco de Talentos - Venha revolucionar a educação com a gente",
+      "company": "Uoledtech",
+      "location": "Brasil",
+      "remote": false,
+      "work_model": "NÃO INFORMADO",
+      "track": "IAM / PAM",
+      "seniority": "SÊNIOR",
+      "source": "Gupy",
+      "url": "https://uoledtech.gupy.io/jobs/10124521?jobBoardSource=gupy_public_page",
+      "published": null,
+      "summary": "Página da Vaga | Banco de Talentos - Venha revolucionar a educação com a gente Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Banco de Talentos - Venha revolucionar a educação com a gente Copiar link Essa inscrição no Banco de Talentos é para que a empresa te considere em futuras oportunidades. Entenda mais Compartilhar vaga Ir para candidatura Descri…",
+      "labs": [
+        {
+          "name": "Aulinha PAM",
+          "url": "https://github.com/marianabsctba/Aulinha_PAM"
+        }
+      ]
+    },
+    {
+      "id": "e2cded9e65472bde",
+      "title": "Engenheiro de Software Fullstack Sr.",
+      "company": "Uoledtech",
+      "location": "Brasil",
+      "remote": false,
+      "work_model": "NÃO INFORMADO",
+      "track": "APPSEC",
+      "seniority": "SÊNIOR",
+      "source": "Gupy",
+      "url": "https://uoledtech.gupy.io/jobs/12869760?jobBoardSource=gupy_public_page",
+      "published": null,
+      "summary": "Página da Vaga | Engenheiro de Software Fullstack Sr. Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Engenheiro de Software Fullstack Sr. Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga Estamos em busca de pessoas apaixonadas por educação e tecnologia ! Queremos que você saiba atuar em um ambiente que exige a união de múltiplas com…",
       "labs": [
         {
           "name": "Aulinha WAAP",
@@ -12709,18 +12933,18 @@
       ]
     },
     {
-      "id": "6021819c66054678",
-      "title": "Analista Administrativo de Contas Jr.",
+      "id": "5177df5209fe3de8",
+      "title": "Analista de Manutenção PL - Refrigeração",
       "company": "Gruposc",
       "location": "Brasil",
-      "remote": false,
-      "work_model": "NÃO INFORMADO",
+      "remote": true,
+      "work_model": "REMOTO",
       "track": "APPSEC",
-      "seniority": "START",
+      "seniority": "SÊNIOR",
       "source": "Gupy",
-      "url": "https://gruposc.gupy.io/jobs/12930893?jobBoardSource=gupy_public_page",
+      "url": "https://gruposc.gupy.io/jobs/12942209?jobBoardSource=gupy_public_page",
       "published": null,
-      "summary": "Página da Vaga | Analista Administrativo de Contas Jr. Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Analista Administrativo de Contas Jr. Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga Buscamos pessoas que nos ajudem a cumprir o nosso propósito de \" mais saúde para mais pessoas \". Se você é um profissional pró ativo, flexível a …",
+      "summary": "Página da Vaga | Analista de Manutenção PL - Refrigeração Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Analista de Manutenção PL - Refrigeração Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga Buscamos pessoas que nos ajudem a cumprir o nosso propósito de mais saúde para mais pessoas . Se você é um profissional pró ativo, flexível…",
       "labs": [
         {
           "name": "Aulinha WAAP",
@@ -12769,22 +12993,194 @@
       ]
     },
     {
-      "id": "5177df5209fe3de8",
-      "title": "Analista de Manutenção PL - Refrigeração",
+      "id": "6021819c66054678",
+      "title": "Analista Administrativo de Contas Jr.",
       "company": "Gruposc",
       "location": "Brasil",
-      "remote": true,
-      "work_model": "REMOTO",
+      "remote": false,
+      "work_model": "NÃO INFORMADO",
       "track": "APPSEC",
-      "seniority": "SÊNIOR",
+      "seniority": "START",
       "source": "Gupy",
-      "url": "https://gruposc.gupy.io/jobs/12942209?jobBoardSource=gupy_public_page",
+      "url": "https://gruposc.gupy.io/jobs/12930893?jobBoardSource=gupy_public_page",
       "published": null,
-      "summary": "Página da Vaga | Analista de Manutenção PL - Refrigeração Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Analista de Manutenção PL - Refrigeração Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga Buscamos pessoas que nos ajudem a cumprir o nosso propósito de mais saúde para mais pessoas . Se você é um profissional pró ativo, flexível…",
+      "summary": "Página da Vaga | Analista Administrativo de Contas Jr. Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Analista Administrativo de Contas Jr. Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga Buscamos pessoas que nos ajudem a cumprir o nosso propósito de \" mais saúde para mais pessoas \". Se você é um profissional pró ativo, flexível a …",
       "labs": [
         {
           "name": "Aulinha WAAP",
           "url": "https://github.com/marianabsctba/Aulinha_WAAP"
+        }
+      ]
+    },
+    {
+      "id": "6100e2f4ff266f14",
+      "title": "Analista de Planejamento e Demanda",
+      "company": "Gruposc",
+      "location": "Brasil",
+      "remote": false,
+      "work_model": "NÃO INFORMADO",
+      "track": "APPSEC",
+      "seniority": "SÊNIOR",
+      "source": "Gupy",
+      "url": "https://gruposc.gupy.io/jobs/12864383?jobBoardSource=gupy_public_page",
+      "published": null,
+      "summary": "Página da Vaga | Analista de Planejamento e Demanda Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Analista de Planejamento e Demanda Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga Buscamos pessoas que nos ajudem a cumprir o nosso propósito de levar mais saúde para mais pessoas . Se você é um profissional pró ativo, flexível a mud…",
+      "labs": [
+        {
+          "name": "Aulinha WAAP",
+          "url": "https://github.com/marianabsctba/Aulinha_WAAP"
+        }
+      ]
+    },
+    {
+      "id": "72767fd8bf6d40c6",
+      "title": "Analista de Segurança Sr.",
+      "company": "Digio",
+      "location": "Brasil",
+      "remote": false,
+      "work_model": "NÃO INFORMADO",
+      "track": "IAM / PAM",
+      "seniority": "SÊNIOR",
+      "source": "Gupy",
+      "url": "https://digio.gupy.io/jobs/12676626?jobBoardSource=gupy_public_page",
+      "published": null,
+      "summary": "Página da Vaga | Analista de Segurança Sr. Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Analista de Segurança Sr. Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga Buscamos profissional Sênior para atuar em Segurança da Informação, com foco em Gestão de Identidades e Acessos (IAM/IGA) , apoiando a evolução da governança de acessos …",
+      "labs": [
+        {
+          "name": "Aulinha PAM",
+          "url": "https://github.com/marianabsctba/Aulinha_PAM"
+        }
+      ]
+    },
+    {
+      "id": "ada3e7bcf5b5293b",
+      "title": "Trabalhe conosco",
+      "company": "Digio",
+      "location": "Brasil",
+      "remote": false,
+      "work_model": "NÃO INFORMADO",
+      "track": "APPSEC",
+      "seniority": "SÊNIOR",
+      "source": "Gupy",
+      "url": "https://digio.gupy.io/jobs/56591?jobBoardSource=gupy_public_page",
+      "published": null,
+      "summary": "Página da Vaga | Trabalhe conosco Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Trabalhe conosco Copiar link Essa inscrição no Banco de Talentos é para que a empresa te considere em futuras oportunidades. Entenda mais Compartilhar vaga Ir para candidatura Descrição da vaga Curte desafios, inovação e mudanças? Então vem com a gente!! Estamos crescendo…",
+      "labs": [
+        {
+          "name": "Aulinha WAAP",
+          "url": "https://github.com/marianabsctba/Aulinha_WAAP"
+        }
+      ]
+    },
+    {
+      "id": "79c6a838aa58e0f5",
+      "title": "Analista de Produtos Pleno",
+      "company": "Digio",
+      "location": "Brasil",
+      "remote": false,
+      "work_model": "NÃO INFORMADO",
+      "track": "APPSEC",
+      "seniority": "PLENO",
+      "source": "Gupy",
+      "url": "https://digio.gupy.io/jobs/12907729?jobBoardSource=gupy_public_page",
+      "published": null,
+      "summary": "Página da Vaga | Analista de Produtos Pleno Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Analista de Produtos Pleno Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga Nesta vaga, você atuará na construção e evolução de produtos e jornadas que simplificam a vida de milhões de brasileiros. Trabalhando em um ambiente dinâmico e colabor…",
+      "labs": [
+        {
+          "name": "Aulinha WAAP",
+          "url": "https://github.com/marianabsctba/Aulinha_WAAP"
+        }
+      ]
+    },
+    {
+      "id": "5f79dbbe9a6a9541",
+      "title": "Analista de Ouvidoria - JR",
+      "company": "Digio",
+      "location": "Brasil",
+      "remote": false,
+      "work_model": "NÃO INFORMADO",
+      "track": "GRC",
+      "seniority": "START",
+      "source": "Gupy",
+      "url": "https://digio.gupy.io/jobs/12763015?jobBoardSource=gupy_public_page",
+      "published": null,
+      "summary": "Página da Vaga | Analista de Ouvidoria - JR Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Analista de Ouvidoria - JR Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga Nosso time é dinâmico, pensa fora da caixa e está sempre buscando inovar, construir novos processos e assim proporcionar uma experiência diferenciada ao nosso cliente!…",
+      "labs": [
+        {
+          "name": "GRC Tour",
+          "url": "https://github.com/marianabsctba/GRC_Tour_Senhor_dos_Aneis"
+        },
+        {
+          "name": "Desafio GRC",
+          "url": "https://github.com/marianabsctba/Desafio_Pratico_GRC"
+        }
+      ]
+    },
+    {
+      "id": "f1dbc1efec1d72cb",
+      "title": "Analista de Canais e UX PL",
+      "company": "Digio",
+      "location": "Brasil",
+      "remote": false,
+      "work_model": "NÃO INFORMADO",
+      "track": "APPSEC",
+      "seniority": "SÊNIOR",
+      "source": "Gupy",
+      "url": "https://digio.gupy.io/jobs/12683459?jobBoardSource=gupy_public_page",
+      "published": null,
+      "summary": "Página da Vaga | Analista de Canais e UX PL Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Analista de Canais e UX PL Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga Nosso time de UX tem o desafio de transformar problemas complexos em soluções intuitivas, acessíveis e relevantes para milhões de clientes. Você fará parte de uma equi…",
+      "labs": [
+        {
+          "name": "Aulinha WAAP",
+          "url": "https://github.com/marianabsctba/Aulinha_WAAP"
+        }
+      ]
+    },
+    {
+      "id": "b5d50034e0267633",
+      "title": "Coordenador de governança de TI",
+      "company": "Digio",
+      "location": "Brasil",
+      "remote": false,
+      "work_model": "NÃO INFORMADO",
+      "track": "GRC",
+      "seniority": "SÊNIOR",
+      "source": "Gupy",
+      "url": "https://digio.gupy.io/jobs/12470143?jobBoardSource=gupy_public_page",
+      "published": null,
+      "summary": "Página da Vaga | Coordenador de governança de TI Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Coordenador de governança de TI Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga No Digio, tecnologia não é apenas suporte para o negócio. Ela é parte fundamental da estratégia de crescimento, inovação e experiência dos nossos clientes. B…",
+      "labs": [
+        {
+          "name": "GRC Tour",
+          "url": "https://github.com/marianabsctba/GRC_Tour_Senhor_dos_Aneis"
+        },
+        {
+          "name": "Desafio GRC",
+          "url": "https://github.com/marianabsctba/Desafio_Pratico_GRC"
+        }
+      ]
+    },
+    {
+      "id": "b5d353c291e34cb3",
+      "title": "Analista de Riscos (Capital e Perda Operacional) Júnior",
+      "company": "Digio",
+      "location": "Brasil",
+      "remote": false,
+      "work_model": "NÃO INFORMADO",
+      "track": "GRC",
+      "seniority": "START",
+      "source": "Gupy",
+      "url": "https://digio.gupy.io/jobs/12686066?jobBoardSource=gupy_public_page",
+      "published": null,
+      "summary": "Página da Vaga | Analista de Riscos (Capital e Perda Operacional) Júnior Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Analista de Riscos (Capital e Perda Operacional) Júnior Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga Buscamos uma pessoa para atuar na estrutura de Gestão de Riscos, no tema de Capital Regulatório e Perda Opera…",
+      "labs": [
+        {
+          "name": "GRC Tour",
+          "url": "https://github.com/marianabsctba/GRC_Tour_Senhor_dos_Aneis"
+        },
+        {
+          "name": "Desafio GRC",
+          "url": "https://github.com/marianabsctba/Desafio_Pratico_GRC"
         }
       ]
     },
@@ -12833,78 +13229,6 @@
       ]
     },
     {
-      "id": "b5d353c291e34cb3",
-      "title": "Analista de Riscos (Capital e Perda Operacional) Júnior",
-      "company": "Digio",
-      "location": "Brasil",
-      "remote": false,
-      "work_model": "NÃO INFORMADO",
-      "track": "GRC",
-      "seniority": "START",
-      "source": "Gupy",
-      "url": "https://digio.gupy.io/jobs/12686066?jobBoardSource=gupy_public_page",
-      "published": null,
-      "summary": "Página da Vaga | Analista de Riscos (Capital e Perda Operacional) Júnior Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Analista de Riscos (Capital e Perda Operacional) Júnior Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga Buscamos uma pessoa para atuar na estrutura de Gestão de Riscos, no tema de Capital Regulatório e Perda Opera…",
-      "labs": [
-        {
-          "name": "GRC Tour",
-          "url": "https://github.com/marianabsctba/GRC_Tour_Senhor_dos_Aneis"
-        },
-        {
-          "name": "Desafio GRC",
-          "url": "https://github.com/marianabsctba/Desafio_Pratico_GRC"
-        }
-      ]
-    },
-    {
-      "id": "5f79dbbe9a6a9541",
-      "title": "Analista de Ouvidoria - JR",
-      "company": "Digio",
-      "location": "Brasil",
-      "remote": false,
-      "work_model": "NÃO INFORMADO",
-      "track": "GRC",
-      "seniority": "START",
-      "source": "Gupy",
-      "url": "https://digio.gupy.io/jobs/12763015?jobBoardSource=gupy_public_page",
-      "published": null,
-      "summary": "Página da Vaga | Analista de Ouvidoria - JR Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Analista de Ouvidoria - JR Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga Nosso time é dinâmico, pensa fora da caixa e está sempre buscando inovar, construir novos processos e assim proporcionar uma experiência diferenciada ao nosso cliente!…",
-      "labs": [
-        {
-          "name": "GRC Tour",
-          "url": "https://github.com/marianabsctba/GRC_Tour_Senhor_dos_Aneis"
-        },
-        {
-          "name": "Desafio GRC",
-          "url": "https://github.com/marianabsctba/Desafio_Pratico_GRC"
-        }
-      ]
-    },
-    {
-      "id": "b5d50034e0267633",
-      "title": "Coordenador de governança de TI",
-      "company": "Digio",
-      "location": "Brasil",
-      "remote": false,
-      "work_model": "NÃO INFORMADO",
-      "track": "GRC",
-      "seniority": "SÊNIOR",
-      "source": "Gupy",
-      "url": "https://digio.gupy.io/jobs/12470143?jobBoardSource=gupy_public_page",
-      "published": null,
-      "summary": "Página da Vaga | Coordenador de governança de TI Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Coordenador de governança de TI Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga No Digio, tecnologia não é apenas suporte para o negócio. Ela é parte fundamental da estratégia de crescimento, inovação e experiência dos nossos clientes. B…",
-      "labs": [
-        {
-          "name": "GRC Tour",
-          "url": "https://github.com/marianabsctba/GRC_Tour_Senhor_dos_Aneis"
-        },
-        {
-          "name": "Desafio GRC",
-          "url": "https://github.com/marianabsctba/Desafio_Pratico_GRC"
-        }
-      ]
-    },
-    {
       "id": "ac36950c0167e65e",
       "title": "Analista de Segurança da Informação - SR",
       "company": "Digio",
@@ -12921,66 +13245,6 @@
         {
           "name": "Aulinha WAAP",
           "url": "https://github.com/marianabsctba/Aulinha_WAAP"
-        }
-      ]
-    },
-    {
-      "id": "79c6a838aa58e0f5",
-      "title": "Analista de Produtos Pleno",
-      "company": "Digio",
-      "location": "Brasil",
-      "remote": false,
-      "work_model": "NÃO INFORMADO",
-      "track": "APPSEC",
-      "seniority": "PLENO",
-      "source": "Gupy",
-      "url": "https://digio.gupy.io/jobs/12907729?jobBoardSource=gupy_public_page",
-      "published": null,
-      "summary": "Página da Vaga | Analista de Produtos Pleno Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Analista de Produtos Pleno Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga Nesta vaga, você atuará na construção e evolução de produtos e jornadas que simplificam a vida de milhões de brasileiros. Trabalhando em um ambiente dinâmico e colabor…",
-      "labs": [
-        {
-          "name": "Aulinha WAAP",
-          "url": "https://github.com/marianabsctba/Aulinha_WAAP"
-        }
-      ]
-    },
-    {
-      "id": "f1dbc1efec1d72cb",
-      "title": "Analista de Canais e UX PL",
-      "company": "Digio",
-      "location": "Brasil",
-      "remote": false,
-      "work_model": "NÃO INFORMADO",
-      "track": "APPSEC",
-      "seniority": "SÊNIOR",
-      "source": "Gupy",
-      "url": "https://digio.gupy.io/jobs/12683459?jobBoardSource=gupy_public_page",
-      "published": null,
-      "summary": "Página da Vaga | Analista de Canais e UX PL Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Analista de Canais e UX PL Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga Nosso time de UX tem o desafio de transformar problemas complexos em soluções intuitivas, acessíveis e relevantes para milhões de clientes. Você fará parte de uma equi…",
-      "labs": [
-        {
-          "name": "Aulinha WAAP",
-          "url": "https://github.com/marianabsctba/Aulinha_WAAP"
-        }
-      ]
-    },
-    {
-      "id": "72767fd8bf6d40c6",
-      "title": "Analista de Segurança Sr.",
-      "company": "Digio",
-      "location": "Brasil",
-      "remote": false,
-      "work_model": "NÃO INFORMADO",
-      "track": "IAM / PAM",
-      "seniority": "SÊNIOR",
-      "source": "Gupy",
-      "url": "https://digio.gupy.io/jobs/12676626?jobBoardSource=gupy_public_page",
-      "published": null,
-      "summary": "Página da Vaga | Analista de Segurança Sr. Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Analista de Segurança Sr. Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga Buscamos profissional Sênior para atuar em Segurança da Informação, com foco em Gestão de Identidades e Acessos (IAM/IGA) , apoiando a evolução da governança de acessos …",
-      "labs": [
-        {
-          "name": "Aulinha PAM",
-          "url": "https://github.com/marianabsctba/Aulinha_PAM"
         }
       ]
     },
@@ -13009,30 +13273,6 @@
       ]
     },
     {
-      "id": "d3db8abdc594c913",
-      "title": "Analista de Segurança da Informação Pleno - Zscaler",
-      "company": "Novaredbrasil",
-      "location": "Brasil",
-      "remote": true,
-      "work_model": "REMOTO",
-      "track": "SOC / BLUE TEAM",
-      "seniority": "START",
-      "source": "Gupy",
-      "url": "https://novaredbrasil.gupy.io/jobs/12881853?jobBoardSource=gupy_public_page",
-      "published": null,
-      "summary": "Página da Vaga | Analista de Segurança da Informação Pleno - Zscaler Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Analista de Segurança da Informação Pleno - Zscaler Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga A cibersegurança faz parte do dia a dia das pessoas e é somente com um time de profissionais altamente qualificados e…",
-      "labs": [
-        {
-          "name": "Curso SOC N1",
-          "url": "https://github.com/marianabsctba/Curso_SOC_N1"
-        },
-        {
-          "name": "SIEM Deploy Lab",
-          "url": "https://github.com/marianabsctba/SIEM_Deploy_Lab"
-        }
-      ]
-    },
-    {
       "id": "f6736684990d0f4e",
       "title": "Arquiteto de Soluções em Cibersegurança - RJ",
       "company": "Novaredbrasil",
@@ -13045,6 +13285,458 @@
       "url": "https://novaredbrasil.gupy.io/jobs/12919983?jobBoardSource=gupy_public_page",
       "published": null,
       "summary": "Página da Vaga | Arquiteto de Soluções em Cibersegurança - RJ Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Arquiteto de Soluções em Cibersegurança - RJ Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga A NovaRed está escrevendo o futuro da cibersegurança! Com 30 anos de experiência e escritórios na Argentina, Brasil, Chile e Espanh…",
+      "labs": [
+        {
+          "name": "Curso SOC N1",
+          "url": "https://github.com/marianabsctba/Curso_SOC_N1"
+        },
+        {
+          "name": "SIEM Deploy Lab",
+          "url": "https://github.com/marianabsctba/SIEM_Deploy_Lab"
+        }
+      ]
+    },
+    {
+      "id": "ceff9b322a019cc5",
+      "title": "Analista de Dados II- Foco em CRM",
+      "company": "Centralailos",
+      "location": "Brasil",
+      "remote": false,
+      "work_model": "NÃO INFORMADO",
+      "track": "APPSEC",
+      "seniority": "SÊNIOR",
+      "source": "Gupy",
+      "url": "https://centralailos.gupy.io/jobs/12903403?jobBoardSource=gupy_public_page",
+      "published": null,
+      "summary": "Página da Vaga | Analista de Dados II- Foco em CRM Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Analista de Dados II- Foco em CRM Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga Se você quer colocar seu talento em expansão, embarque com a gente nessa jornada de oportunidades, desenvolvimento e muita cooperação para mover você em …",
+      "labs": [
+        {
+          "name": "Aulinha WAAP",
+          "url": "https://github.com/marianabsctba/Aulinha_WAAP"
+        }
+      ]
+    },
+    {
+      "id": "8a34de909dc13aba",
+      "title": "Analista de Segurança da Informação III - Foco em Engenharia de Detecção e Automação",
+      "company": "Centralailos",
+      "location": "Brasil",
+      "remote": false,
+      "work_model": "NÃO INFORMADO",
+      "track": "SOC / BLUE TEAM",
+      "seniority": "SÊNIOR",
+      "source": "Gupy",
+      "url": "https://centralailos.gupy.io/jobs/12268488?jobBoardSource=gupy_public_page",
+      "published": null,
+      "summary": "Página da Vaga | Analista de Segurança da Informação III - Foco em Engenharia de Detecção e Automação Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Analista de Segurança da Informação III - Foco em Engenharia de Detecção e Automação Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga Se você quer colocar seu talento em expansão, embar…",
+      "labs": [
+        {
+          "name": "Curso SOC N1",
+          "url": "https://github.com/marianabsctba/Curso_SOC_N1"
+        },
+        {
+          "name": "SIEM Deploy Lab",
+          "url": "https://github.com/marianabsctba/SIEM_Deploy_Lab"
+        }
+      ]
+    },
+    {
+      "id": "8f1554f2b3a5901c",
+      "title": "Analista de Sistemas",
+      "company": "Centralailos",
+      "location": "Brasil",
+      "remote": false,
+      "work_model": "NÃO INFORMADO",
+      "track": "APPSEC",
+      "seniority": "SÊNIOR",
+      "source": "Gupy",
+      "url": "https://centralailos.gupy.io/jobs/12793137?jobBoardSource=gupy_public_page",
+      "published": null,
+      "summary": "Página da Vaga | Analista de Sistemas Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Analista de Sistemas Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga Se você quer colocar seu talento em expansão, embarque com a gente nessa jornada de oportunidades, desenvolvimento e muita cooperação para mover você em direção a um universo a se…",
+      "labs": [
+        {
+          "name": "Aulinha WAAP",
+          "url": "https://github.com/marianabsctba/Aulinha_WAAP"
+        }
+      ]
+    },
+    {
+      "id": "eea552e808d464a4",
+      "title": "Arquiteto de Segurança da Informação III",
+      "company": "Centralailos",
+      "location": "Brasil",
+      "remote": false,
+      "work_model": "NÃO INFORMADO",
+      "track": "APPSEC",
+      "seniority": "SÊNIOR",
+      "source": "Gupy",
+      "url": "https://centralailos.gupy.io/jobs/11545897?jobBoardSource=gupy_public_page",
+      "published": null,
+      "summary": "Página da Vaga | Arquiteto de Segurança da Informação III Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Arquiteto de Segurança da Informação III Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga Se você quer colocar seu talento em expansão, embarque com a gente nessa jornada de oportunidades, desenvolvimento e muita cooperação para …",
+      "labs": [
+        {
+          "name": "Aulinha WAAP",
+          "url": "https://github.com/marianabsctba/Aulinha_WAAP"
+        }
+      ]
+    },
+    {
+      "id": "e1491ce35c1c22c9",
+      "title": "Analista de Segurança da Informação III - Foco em Segurança Ofensiva",
+      "company": "Centralailos",
+      "location": "Brasil",
+      "remote": false,
+      "work_model": "NÃO INFORMADO",
+      "track": "APPSEC",
+      "seniority": "START",
+      "source": "Gupy",
+      "url": "https://centralailos.gupy.io/jobs/11545725?jobBoardSource=gupy_public_page",
+      "published": null,
+      "summary": "Página da Vaga | Analista de Segurança da Informação III - Foco em Segurança Ofensiva Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Analista de Segurança da Informação III - Foco em Segurança Ofensiva Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga Se você quer colocar seu talento em expansão, embarque com a gente nessa jornada de…",
+      "labs": [
+        {
+          "name": "Aulinha WAAP",
+          "url": "https://github.com/marianabsctba/Aulinha_WAAP"
+        }
+      ]
+    },
+    {
+      "id": "0ed611380989a997",
+      "title": "Assistente de Recrutamento e Seleção Jr. - Vaga Afirmativa para Pessoas com Deficiência (PCD)",
+      "company": "Fcamara",
+      "location": "Brasil",
+      "remote": false,
+      "work_model": "NÃO INFORMADO",
+      "track": "APPSEC",
+      "seniority": "START",
+      "source": "Gupy",
+      "url": "https://fcamara.gupy.io/jobs/12945057?jobBoardSource=gupy_public_page",
+      "published": null,
+      "summary": "Página da Vaga | Assistente de Recrutamento e Seleção Jr. - Vaga Afirmativa para Pessoas com Deficiência (PCD) Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Assistente de Recrutamento e Seleção Jr. - Vaga Afirmativa para Pessoas com Deficiência (PCD) Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga A FCamara está em busca de uma pe…",
+      "labs": [
+        {
+          "name": "Aulinha WAAP",
+          "url": "https://github.com/marianabsctba/Aulinha_WAAP"
+        }
+      ]
+    },
+    {
+      "id": "283022dcd898b9d0",
+      "title": "Banco de Talentos",
+      "company": "Fcamara",
+      "location": "Brasil",
+      "remote": false,
+      "work_model": "NÃO INFORMADO",
+      "track": "SOC / BLUE TEAM",
+      "seniority": "SÊNIOR",
+      "source": "Gupy",
+      "url": "https://fcamara.gupy.io/jobs/3647462?jobBoardSource=gupy_public_page",
+      "published": null,
+      "summary": "Página da Vaga | Banco de Talentos Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Banco de Talentos Copiar link Essa inscrição no Banco de Talentos é para que a empresa te considere em futuras oportunidades. Entenda mais Compartilhar vaga Ir para candidatura Descrição da vaga BANCO DE TALENTOS #SANGUE LARANJA Transformamos mundos sonhados em trajetóri…",
+      "labs": [
+        {
+          "name": "Curso SOC N1",
+          "url": "https://github.com/marianabsctba/Curso_SOC_N1"
+        },
+        {
+          "name": "SIEM Deploy Lab",
+          "url": "https://github.com/marianabsctba/SIEM_Deploy_Lab"
+        }
+      ]
+    },
+    {
+      "id": "02911b8e3fb7a7be",
+      "title": "Analista de Segurança da Informação - Sênior",
+      "company": "Fcamara",
+      "location": "Brasil",
+      "remote": false,
+      "work_model": "NÃO INFORMADO",
+      "track": "SOC / BLUE TEAM",
+      "seniority": "SÊNIOR",
+      "source": "Gupy",
+      "url": "https://fcamara.gupy.io/jobs/12942084?jobBoardSource=gupy_public_page",
+      "published": null,
+      "summary": "Página da Vaga | Analista de Segurança da Informação - Sênior Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Analista de Segurança da Informação - Sênior Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga A FCamara está em busca de um profissional resiliente, com forte perfil analítico, para atuar como referência técnica do CSIRT na i…",
+      "labs": [
+        {
+          "name": "Curso SOC N1",
+          "url": "https://github.com/marianabsctba/Curso_SOC_N1"
+        },
+        {
+          "name": "SIEM Deploy Lab",
+          "url": "https://github.com/marianabsctba/SIEM_Deploy_Lab"
+        }
+      ]
+    },
+    {
+      "id": "38afe25060359797",
+      "title": "12888211 - Desenvolvedor Full Stack Pleno",
+      "company": "Mtpbrasil",
+      "location": "Brasil",
+      "remote": false,
+      "work_model": "NÃO INFORMADO",
+      "track": "SOC / BLUE TEAM",
+      "seniority": "PLENO",
+      "source": "Gupy",
+      "url": "https://mtpbrasil.gupy.io/jobs/12888211?jobBoardSource=gupy_public_page",
+      "published": null,
+      "summary": "Página da Vaga | 12888211 - Desenvolvedor Full Stack Pleno Pular para o conteúdo principal Ir para a página da empresa Candidatar-se 12888211 - Desenvolvedor Full Stack Pleno Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga A MTP – Métodos e Tecnologia é uma multinacional espanhola com 28 anos de atuação, presente em mais de 21 países, com sedes no Brasil, Es…",
+      "labs": [
+        {
+          "name": "Curso SOC N1",
+          "url": "https://github.com/marianabsctba/Curso_SOC_N1"
+        },
+        {
+          "name": "SIEM Deploy Lab",
+          "url": "https://github.com/marianabsctba/SIEM_Deploy_Lab"
+        }
+      ]
+    },
+    {
+      "id": "768a98aa58530d49",
+      "title": "12732299 - Gerente de Pré-vendas",
+      "company": "Mtpbrasil",
+      "location": "Brasil",
+      "remote": false,
+      "work_model": "NÃO INFORMADO",
+      "track": "APPSEC",
+      "seniority": "SÊNIOR",
+      "source": "Gupy",
+      "url": "https://mtpbrasil.gupy.io/jobs/12732299?jobBoardSource=gupy_public_page",
+      "published": null,
+      "summary": "Página da Vaga | 12732299 - Gerente de Pré-vendas Pular para o conteúdo principal Ir para a página da empresa Candidatar-se 12732299 - Gerente de Pré-vendas Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga A MTP – Métodos e Tecnologia é uma multinacional espanhola com 28 anos de atuação, presente em mais de 21 países, com sedes no Brasil, Espanha e México. So…",
+      "labs": [
+        {
+          "name": "Aulinha WAAP",
+          "url": "https://github.com/marianabsctba/Aulinha_WAAP"
+        }
+      ]
+    },
+    {
+      "id": "3cbc7936790cc468",
+      "title": "HR Business Partner (Relações Trabalhistas)",
+      "company": "Vwbrasil",
+      "location": "Brasil",
+      "remote": false,
+      "work_model": "NÃO INFORMADO",
+      "track": "APPSEC",
+      "seniority": "START",
+      "source": "Gupy",
+      "url": "https://vwbrasil.gupy.io/jobs/12810362?jobBoardSource=gupy_public_page",
+      "published": null,
+      "summary": "Página da Vaga | HR Business Partner (Relações Trabalhistas) Pular para o conteúdo principal Ir para a página da empresa Candidatar-se HR Business Partner (Relações Trabalhistas) Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga A pessoa HR Business Partner, com foco em Relações Trabalhistas , atuará na gestão das relações trabalhistas da unidade, contribuindo…",
+      "labs": [
+        {
+          "name": "Aulinha WAAP",
+          "url": "https://github.com/marianabsctba/Aulinha_WAAP"
+        }
+      ]
+    },
+    {
+      "id": "ac8faa0f115e4c72",
+      "title": "BANCO DE TALENTOS",
+      "company": "Vwbrasil",
+      "location": "Brasil",
+      "remote": false,
+      "work_model": "NÃO INFORMADO",
+      "track": "APPSEC",
+      "seniority": "SÊNIOR",
+      "source": "Gupy",
+      "url": "https://vwbrasil.gupy.io/jobs/627578?jobBoardSource=gupy_public_page",
+      "published": null,
+      "summary": "Página da Vaga | BANCO DE TALENTOS Pular para o conteúdo principal Ir para a página da empresa Candidatar-se BANCO DE TALENTOS Copiar link Essa inscrição no Banco de Talentos é para que a empresa te considere em futuras oportunidades. Entenda mais Compartilhar vaga Ir para candidatura Descrição da vaga Olá, somos a Volkswagen do Brasil e adoraríamos te ter com a gente. Se você …",
+      "labs": [
+        {
+          "name": "Aulinha WAAP",
+          "url": "https://github.com/marianabsctba/Aulinha_WAAP"
+        }
+      ]
+    },
+    {
+      "id": "a8c3fa326e1400ed",
+      "title": "Banco de Talentos - Executivo de Vendas - Cibersegurança",
+      "company": "Netconn",
+      "location": "Brasil",
+      "remote": false,
+      "work_model": "NÃO INFORMADO",
+      "track": "SOC / BLUE TEAM",
+      "seniority": "SÊNIOR",
+      "source": "Gupy",
+      "url": "https://netconn.gupy.io/jobs/9632383?jobBoardSource=gupy_public_page",
+      "published": null,
+      "summary": "Página da Vaga | Banco de Talentos - Executivo de Vendas - Cibersegurança Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Banco de Talentos - Executivo de Vendas - Cibersegurança Copiar link Essa inscrição no Banco de Talentos é para que a empresa te considere em futuras oportunidades. Entenda mais Compartilhar vaga Ir para candidatura Descrição da vag…",
+      "labs": [
+        {
+          "name": "Curso SOC N1",
+          "url": "https://github.com/marianabsctba/Curso_SOC_N1"
+        },
+        {
+          "name": "SIEM Deploy Lab",
+          "url": "https://github.com/marianabsctba/SIEM_Deploy_Lab"
+        }
+      ]
+    },
+    {
+      "id": "97dc51f0a861d381",
+      "title": "Banco de Talentos - Tecnologia / Cibersegurança",
+      "company": "Netconn",
+      "location": "Brasil",
+      "remote": false,
+      "work_model": "NÃO INFORMADO",
+      "track": "GRC",
+      "seniority": "START",
+      "source": "Gupy",
+      "url": "https://netconn.gupy.io/jobs/9050705?jobBoardSource=gupy_public_page",
+      "published": null,
+      "summary": "Página da Vaga | Banco de Talentos - Tecnologia / Cibersegurança Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Banco de Talentos - Tecnologia / Cibersegurança Copiar link Essa inscrição no Banco de Talentos é para que a empresa te considere em futuras oportunidades. Entenda mais Compartilhar vaga Ir para candidatura Descrição da vaga Quem somos nós? …",
+      "labs": [
+        {
+          "name": "GRC Tour",
+          "url": "https://github.com/marianabsctba/GRC_Tour_Senhor_dos_Aneis"
+        },
+        {
+          "name": "Desafio GRC",
+          "url": "https://github.com/marianabsctba/Desafio_Pratico_GRC"
+        }
+      ]
+    },
+    {
+      "id": "c8e21a5314a577f1",
+      "title": "GERENTE DE RELACIONAMENTO CORPORATE AGRO III - RIBEIRÃO PRETO",
+      "company": "Abcbrasil",
+      "location": "Brasil",
+      "remote": false,
+      "work_model": "NÃO INFORMADO",
+      "track": "SOC / BLUE TEAM",
+      "seniority": "SÊNIOR",
+      "source": "Gupy",
+      "url": "https://abcbrasil.gupy.io/jobs/12668050?jobBoardSource=gupy_public_page",
+      "published": null,
+      "summary": "Página da Vaga | GERENTE DE RELACIONAMENTO CORPORATE AGRO III - RIBEIRÃO PRETO Pular para o conteúdo principal Ir para a página da empresa Candidatar-se GERENTE DE RELACIONAMENTO CORPORATE AGRO III - RIBEIRÃO PRETO Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga No Banco ABC Brasil, a gente acredita na autenticidade de cada um. Afinal, temos nosso jeito de f…",
+      "labs": [
+        {
+          "name": "Curso SOC N1",
+          "url": "https://github.com/marianabsctba/Curso_SOC_N1"
+        },
+        {
+          "name": "SIEM Deploy Lab",
+          "url": "https://github.com/marianabsctba/SIEM_Deploy_Lab"
+        }
+      ]
+    },
+    {
+      "id": "15c8eec9bb549a6f",
+      "title": "Analista Administrativo (Risco) | Cresol Mato Grosso - Nova Mutum/MT",
+      "company": "Cresolcarreiras",
+      "location": "Brasil",
+      "remote": false,
+      "work_model": "NÃO INFORMADO",
+      "track": "APPSEC",
+      "seniority": "SÊNIOR",
+      "source": "Gupy",
+      "url": "https://cresolcarreiras.gupy.io/jobs/12827527?jobBoardSource=gupy_public_page",
+      "published": null,
+      "summary": "Página da Vaga | Analista Administrativo (Risco) | Cresol Mato Grosso - Nova Mutum/MT Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Analista Administrativo (Risco) | Cresol Mato Grosso - Nova Mutum/MT Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga Venha fazer a diferença com a gente! 🧡 Estamos em busca de um(a) Analista Administr…",
+      "labs": [
+        {
+          "name": "Aulinha WAAP",
+          "url": "https://github.com/marianabsctba/Aulinha_WAAP"
+        }
+      ]
+    },
+    {
+      "id": "0bac632f889c092b",
+      "title": "Analista de Customer Success (Vaga afirmativa para Pessoa com Deficiência - PCD)",
+      "company": "Clicksign",
+      "location": "Brasil",
+      "remote": true,
+      "work_model": "REMOTO",
+      "track": "APPSEC",
+      "seniority": "SÊNIOR",
+      "source": "Gupy",
+      "url": "https://clicksign.gupy.io/jobs/11415479?jobBoardSource=gupy_public_page",
+      "published": null,
+      "summary": "Página da Vaga | Analista de Customer Success (Vaga afirmativa para Pessoa com Deficiência - PCD) Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Analista de Customer Success (Vaga afirmativa para Pessoa com Deficiência - PCD) Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga O Time de Customer Success É responsável por guiar o client…",
+      "labs": [
+        {
+          "name": "Aulinha WAAP",
+          "url": "https://github.com/marianabsctba/Aulinha_WAAP"
+        }
+      ]
+    },
+    {
+      "id": "4521f8b16d366e39",
+      "title": "Desenvolvedor(a) Backend ou Frontend (Vaga afirmativa para Pessoa com Deficiência - PCD)",
+      "company": "Clicksign",
+      "location": "Brasil",
+      "remote": true,
+      "work_model": "REMOTO",
+      "track": "APPSEC",
+      "seniority": "SÊNIOR",
+      "source": "Gupy",
+      "url": "https://clicksign.gupy.io/jobs/11415452?jobBoardSource=gupy_public_page",
+      "published": null,
+      "summary": "Página da Vaga | Desenvolvedor(a) Backend ou Frontend (Vaga afirmativa para Pessoa com Deficiência - PCD) Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Desenvolvedor(a) Backend ou Frontend (Vaga afirmativa para Pessoa com Deficiência - PCD) Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga Sobre a Clicksign Somos uma empresa brasile…",
+      "labs": [
+        {
+          "name": "Aulinha WAAP",
+          "url": "https://github.com/marianabsctba/Aulinha_WAAP"
+        }
+      ]
+    },
+    {
+      "id": "20b9dd120ceb7bf6",
+      "title": "Director of Technology",
+      "company": "Clicksign",
+      "location": "Brasil",
+      "remote": true,
+      "work_model": "REMOTO",
+      "track": "APPSEC",
+      "seniority": "SÊNIOR",
+      "source": "Gupy",
+      "url": "https://clicksign.gupy.io/jobs/11710856?jobBoardSource=gupy_public_page",
+      "published": null,
+      "summary": "Página da Vaga | Director of Technology Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Director of Technology Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga Sobre a Clicksign Somos uma empresa brasileira líder em assinaturas eletrônicas. Em essência, facilitamos relações entre pessoas e empresas no ambiente digital. Por trás da no…",
+      "labs": [
+        {
+          "name": "Aulinha WAAP",
+          "url": "https://github.com/marianabsctba/Aulinha_WAAP"
+        }
+      ]
+    },
+    {
+      "id": "4afd10e5cdd1503a",
+      "title": "Analista de Crédito Júnior",
+      "company": "Bib",
+      "location": "Brasil",
+      "remote": false,
+      "work_model": "NÃO INFORMADO",
+      "track": "APPSEC",
+      "seniority": "START",
+      "source": "Gupy",
+      "url": "https://bib.gupy.io/jobs/11268070?jobBoardSource=gupy_public_page",
+      "published": null,
+      "summary": "Página da Vaga | Analista de Crédito Júnior Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Analista de Crédito Júnior Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga Venha fazer parte da nossa Diretoria de Crédito ! O nosso modelo crédito envolve uma análise robusta que garante sua liquidez, o baixo nível de alavancagem e a constit…",
+      "labs": [
+        {
+          "name": "Aulinha WAAP",
+          "url": "https://github.com/marianabsctba/Aulinha_WAAP"
+        }
+      ]
+    },
+    {
+      "id": "d3db8abdc594c913",
+      "title": "Analista de Segurança da Informação Pleno - Zscaler",
+      "company": "Novaredbrasil",
+      "location": "Brasil",
+      "remote": true,
+      "work_model": "REMOTO",
+      "track": "SOC / BLUE TEAM",
+      "seniority": "START",
+      "source": "Gupy",
+      "url": "https://novaredbrasil.gupy.io/jobs/12881853?jobBoardSource=gupy_public_page",
+      "published": null,
+      "summary": "Página da Vaga | Analista de Segurança da Informação Pleno - Zscaler Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Analista de Segurança da Informação Pleno - Zscaler Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga A cibersegurança faz parte do dia a dia das pessoas e é somente com um time de profissionais altamente qualificados e…",
       "labs": [
         {
           "name": "Curso SOC N1",
@@ -13241,70 +13933,6 @@
       ]
     },
     {
-      "id": "ceff9b322a019cc5",
-      "title": "Analista de Dados II- Foco em CRM",
-      "company": "Centralailos",
-      "location": "Brasil",
-      "remote": false,
-      "work_model": "NÃO INFORMADO",
-      "track": "APPSEC",
-      "seniority": "SÊNIOR",
-      "source": "Gupy",
-      "url": "https://centralailos.gupy.io/jobs/12903403?jobBoardSource=gupy_public_page",
-      "published": null,
-      "summary": "Página da Vaga | Analista de Dados II- Foco em CRM Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Analista de Dados II- Foco em CRM Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga Se você quer colocar seu talento em expansão, embarque com a gente nessa jornada de oportunidades, desenvolvimento e muita cooperação para mover você em …",
-      "labs": [
-        {
-          "name": "Aulinha WAAP",
-          "url": "https://github.com/marianabsctba/Aulinha_WAAP"
-        }
-      ]
-    },
-    {
-      "id": "eea552e808d464a4",
-      "title": "Arquiteto de Segurança da Informação III",
-      "company": "Centralailos",
-      "location": "Brasil",
-      "remote": false,
-      "work_model": "NÃO INFORMADO",
-      "track": "APPSEC",
-      "seniority": "SÊNIOR",
-      "source": "Gupy",
-      "url": "https://centralailos.gupy.io/jobs/11545897?jobBoardSource=gupy_public_page",
-      "published": null,
-      "summary": "Página da Vaga | Arquiteto de Segurança da Informação III Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Arquiteto de Segurança da Informação III Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga Se você quer colocar seu talento em expansão, embarque com a gente nessa jornada de oportunidades, desenvolvimento e muita cooperação para …",
-      "labs": [
-        {
-          "name": "Aulinha WAAP",
-          "url": "https://github.com/marianabsctba/Aulinha_WAAP"
-        }
-      ]
-    },
-    {
-      "id": "a39c4240dd4ad210",
-      "title": "Analista de Segurança da Informação III - Foco em Segurança Ofensiva",
-      "company": "Centralailos",
-      "location": "Brasil",
-      "remote": false,
-      "work_model": "NÃO INFORMADO",
-      "track": "SOC / BLUE TEAM",
-      "seniority": "SÊNIOR",
-      "source": "Gupy",
-      "url": "https://centralailos.gupy.io/jobs/11545943?jobBoardSource=gupy_public_page",
-      "published": null,
-      "summary": "Página da Vaga | Analista de Segurança da Informação III - Foco em Segurança Ofensiva Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Analista de Segurança da Informação III - Foco em Segurança Ofensiva Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga Se você quer colocar seu talento em expansão, embarque com a gente nessa jornada de…",
-      "labs": [
-        {
-          "name": "Curso SOC N1",
-          "url": "https://github.com/marianabsctba/Curso_SOC_N1"
-        },
-        {
-          "name": "SIEM Deploy Lab",
-          "url": "https://github.com/marianabsctba/SIEM_Deploy_Lab"
-        }
-      ]
-    },
-    {
       "id": "3933d28885e69157",
       "title": "Analista de Crédito II -Foco em Precificação de Crédito PF e PJ",
       "company": "Centralailos",
@@ -13329,98 +13957,6 @@
       ]
     },
     {
-      "id": "8a34de909dc13aba",
-      "title": "Analista de Segurança da Informação III - Foco em Engenharia de Detecção e Automação",
-      "company": "Centralailos",
-      "location": "Brasil",
-      "remote": false,
-      "work_model": "NÃO INFORMADO",
-      "track": "SOC / BLUE TEAM",
-      "seniority": "SÊNIOR",
-      "source": "Gupy",
-      "url": "https://centralailos.gupy.io/jobs/12268488?jobBoardSource=gupy_public_page",
-      "published": null,
-      "summary": "Página da Vaga | Analista de Segurança da Informação III - Foco em Engenharia de Detecção e Automação Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Analista de Segurança da Informação III - Foco em Engenharia de Detecção e Automação Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga Se você quer colocar seu talento em expansão, embar…",
-      "labs": [
-        {
-          "name": "Curso SOC N1",
-          "url": "https://github.com/marianabsctba/Curso_SOC_N1"
-        },
-        {
-          "name": "SIEM Deploy Lab",
-          "url": "https://github.com/marianabsctba/SIEM_Deploy_Lab"
-        }
-      ]
-    },
-    {
-      "id": "02911b8e3fb7a7be",
-      "title": "Analista de Segurança da Informação - Sênior",
-      "company": "Fcamara",
-      "location": "Brasil",
-      "remote": false,
-      "work_model": "NÃO INFORMADO",
-      "track": "SOC / BLUE TEAM",
-      "seniority": "SÊNIOR",
-      "source": "Gupy",
-      "url": "https://fcamara.gupy.io/jobs/12942084?jobBoardSource=gupy_public_page",
-      "published": null,
-      "summary": "Página da Vaga | Analista de Segurança da Informação - Sênior Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Analista de Segurança da Informação - Sênior Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga A FCamara está em busca de um profissional resiliente, com forte perfil analítico, para atuar como referência técnica do CSIRT na i…",
-      "labs": [
-        {
-          "name": "Curso SOC N1",
-          "url": "https://github.com/marianabsctba/Curso_SOC_N1"
-        },
-        {
-          "name": "SIEM Deploy Lab",
-          "url": "https://github.com/marianabsctba/SIEM_Deploy_Lab"
-        }
-      ]
-    },
-    {
-      "id": "283022dcd898b9d0",
-      "title": "Banco de Talentos",
-      "company": "Fcamara",
-      "location": "Brasil",
-      "remote": false,
-      "work_model": "NÃO INFORMADO",
-      "track": "SOC / BLUE TEAM",
-      "seniority": "SÊNIOR",
-      "source": "Gupy",
-      "url": "https://fcamara.gupy.io/jobs/3647462?jobBoardSource=gupy_public_page",
-      "published": null,
-      "summary": "Página da Vaga | Banco de Talentos Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Banco de Talentos Copiar link Essa inscrição no Banco de Talentos é para que a empresa te considere em futuras oportunidades. Entenda mais Compartilhar vaga Ir para candidatura Descrição da vaga BANCO DE TALENTOS #SANGUE LARANJA Transformamos mundos sonhados em trajetóri…",
-      "labs": [
-        {
-          "name": "Curso SOC N1",
-          "url": "https://github.com/marianabsctba/Curso_SOC_N1"
-        },
-        {
-          "name": "SIEM Deploy Lab",
-          "url": "https://github.com/marianabsctba/SIEM_Deploy_Lab"
-        }
-      ]
-    },
-    {
-      "id": "0ed611380989a997",
-      "title": "Assistente de Recrutamento e Seleção Jr. - Vaga Afirmativa para Pessoas com Deficiência (PCD)",
-      "company": "Fcamara",
-      "location": "Brasil",
-      "remote": false,
-      "work_model": "NÃO INFORMADO",
-      "track": "APPSEC",
-      "seniority": "START",
-      "source": "Gupy",
-      "url": "https://fcamara.gupy.io/jobs/12945057?jobBoardSource=gupy_public_page",
-      "published": null,
-      "summary": "Página da Vaga | Assistente de Recrutamento e Seleção Jr. - Vaga Afirmativa para Pessoas com Deficiência (PCD) Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Assistente de Recrutamento e Seleção Jr. - Vaga Afirmativa para Pessoas com Deficiência (PCD) Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga A FCamara está em busca de uma pe…",
-      "labs": [
-        {
-          "name": "Aulinha WAAP",
-          "url": "https://github.com/marianabsctba/Aulinha_WAAP"
-        }
-      ]
-    },
-    {
       "id": "17b59eb8a9ffe399",
       "title": "Banco de Talentos | Desenvolvedor Backend Sênior (Java/Node)",
       "company": "Fcamara",
@@ -13441,138 +13977,6 @@
         {
           "name": "SIEM Deploy Lab",
           "url": "https://github.com/marianabsctba/SIEM_Deploy_Lab"
-        }
-      ]
-    },
-    {
-      "id": "768a98aa58530d49",
-      "title": "12732299 - Gerente de Pré-vendas",
-      "company": "Mtpbrasil",
-      "location": "Brasil",
-      "remote": false,
-      "work_model": "NÃO INFORMADO",
-      "track": "APPSEC",
-      "seniority": "SÊNIOR",
-      "source": "Gupy",
-      "url": "https://mtpbrasil.gupy.io/jobs/12732299?jobBoardSource=gupy_public_page",
-      "published": null,
-      "summary": "Página da Vaga | 12732299 - Gerente de Pré-vendas Pular para o conteúdo principal Ir para a página da empresa Candidatar-se 12732299 - Gerente de Pré-vendas Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga A MTP – Métodos e Tecnologia é uma multinacional espanhola com 28 anos de atuação, presente em mais de 21 países, com sedes no Brasil, Espanha e México. So…",
-      "labs": [
-        {
-          "name": "Aulinha WAAP",
-          "url": "https://github.com/marianabsctba/Aulinha_WAAP"
-        }
-      ]
-    },
-    {
-      "id": "38afe25060359797",
-      "title": "12888211 - Desenvolvedor Full Stack Pleno",
-      "company": "Mtpbrasil",
-      "location": "Brasil",
-      "remote": false,
-      "work_model": "NÃO INFORMADO",
-      "track": "SOC / BLUE TEAM",
-      "seniority": "PLENO",
-      "source": "Gupy",
-      "url": "https://mtpbrasil.gupy.io/jobs/12888211?jobBoardSource=gupy_public_page",
-      "published": null,
-      "summary": "Página da Vaga | 12888211 - Desenvolvedor Full Stack Pleno Pular para o conteúdo principal Ir para a página da empresa Candidatar-se 12888211 - Desenvolvedor Full Stack Pleno Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga A MTP – Métodos e Tecnologia é uma multinacional espanhola com 28 anos de atuação, presente em mais de 21 países, com sedes no Brasil, Es…",
-      "labs": [
-        {
-          "name": "Curso SOC N1",
-          "url": "https://github.com/marianabsctba/Curso_SOC_N1"
-        },
-        {
-          "name": "SIEM Deploy Lab",
-          "url": "https://github.com/marianabsctba/SIEM_Deploy_Lab"
-        }
-      ]
-    },
-    {
-      "id": "3cbc7936790cc468",
-      "title": "HR Business Partner (Relações Trabalhistas)",
-      "company": "Vwbrasil",
-      "location": "Brasil",
-      "remote": false,
-      "work_model": "NÃO INFORMADO",
-      "track": "APPSEC",
-      "seniority": "START",
-      "source": "Gupy",
-      "url": "https://vwbrasil.gupy.io/jobs/12810362?jobBoardSource=gupy_public_page",
-      "published": null,
-      "summary": "Página da Vaga | HR Business Partner (Relações Trabalhistas) Pular para o conteúdo principal Ir para a página da empresa Candidatar-se HR Business Partner (Relações Trabalhistas) Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga A pessoa HR Business Partner, com foco em Relações Trabalhistas , atuará na gestão das relações trabalhistas da unidade, contribuindo…",
-      "labs": [
-        {
-          "name": "Aulinha WAAP",
-          "url": "https://github.com/marianabsctba/Aulinha_WAAP"
-        }
-      ]
-    },
-    {
-      "id": "ac8faa0f115e4c72",
-      "title": "BANCO DE TALENTOS",
-      "company": "Vwbrasil",
-      "location": "Brasil",
-      "remote": false,
-      "work_model": "NÃO INFORMADO",
-      "track": "APPSEC",
-      "seniority": "SÊNIOR",
-      "source": "Gupy",
-      "url": "https://vwbrasil.gupy.io/jobs/627578?jobBoardSource=gupy_public_page",
-      "published": null,
-      "summary": "Página da Vaga | BANCO DE TALENTOS Pular para o conteúdo principal Ir para a página da empresa Candidatar-se BANCO DE TALENTOS Copiar link Essa inscrição no Banco de Talentos é para que a empresa te considere em futuras oportunidades. Entenda mais Compartilhar vaga Ir para candidatura Descrição da vaga Olá, somos a Volkswagen do Brasil e adoraríamos te ter com a gente. Se você …",
-      "labs": [
-        {
-          "name": "Aulinha WAAP",
-          "url": "https://github.com/marianabsctba/Aulinha_WAAP"
-        }
-      ]
-    },
-    {
-      "id": "a8c3fa326e1400ed",
-      "title": "Banco de Talentos - Executivo de Vendas - Cibersegurança",
-      "company": "Netconn",
-      "location": "Brasil",
-      "remote": false,
-      "work_model": "NÃO INFORMADO",
-      "track": "SOC / BLUE TEAM",
-      "seniority": "SÊNIOR",
-      "source": "Gupy",
-      "url": "https://netconn.gupy.io/jobs/9632383?jobBoardSource=gupy_public_page",
-      "published": null,
-      "summary": "Página da Vaga | Banco de Talentos - Executivo de Vendas - Cibersegurança Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Banco de Talentos - Executivo de Vendas - Cibersegurança Copiar link Essa inscrição no Banco de Talentos é para que a empresa te considere em futuras oportunidades. Entenda mais Compartilhar vaga Ir para candidatura Descrição da vag…",
-      "labs": [
-        {
-          "name": "Curso SOC N1",
-          "url": "https://github.com/marianabsctba/Curso_SOC_N1"
-        },
-        {
-          "name": "SIEM Deploy Lab",
-          "url": "https://github.com/marianabsctba/SIEM_Deploy_Lab"
-        }
-      ]
-    },
-    {
-      "id": "97dc51f0a861d381",
-      "title": "Banco de Talentos - Tecnologia / Cibersegurança",
-      "company": "Netconn",
-      "location": "Brasil",
-      "remote": false,
-      "work_model": "NÃO INFORMADO",
-      "track": "GRC",
-      "seniority": "START",
-      "source": "Gupy",
-      "url": "https://netconn.gupy.io/jobs/9050705?jobBoardSource=gupy_public_page",
-      "published": null,
-      "summary": "Página da Vaga | Banco de Talentos - Tecnologia / Cibersegurança Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Banco de Talentos - Tecnologia / Cibersegurança Copiar link Essa inscrição no Banco de Talentos é para que a empresa te considere em futuras oportunidades. Entenda mais Compartilhar vaga Ir para candidatura Descrição da vaga Quem somos nós? …",
-      "labs": [
-        {
-          "name": "GRC Tour",
-          "url": "https://github.com/marianabsctba/GRC_Tour_Senhor_dos_Aneis"
-        },
-        {
-          "name": "Desafio GRC",
-          "url": "https://github.com/marianabsctba/Desafio_Pratico_GRC"
         }
       ]
     },
@@ -13661,26 +14065,6 @@
       ]
     },
     {
-      "id": "e2cded9e65472bde",
-      "title": "Engenheiro de Software Fullstack Sr.",
-      "company": "Uoledtech",
-      "location": "Brasil",
-      "remote": false,
-      "work_model": "NÃO INFORMADO",
-      "track": "APPSEC",
-      "seniority": "SÊNIOR",
-      "source": "Gupy",
-      "url": "https://uoledtech.gupy.io/jobs/12869760?jobBoardSource=gupy_public_page",
-      "published": null,
-      "summary": "Página da Vaga | Engenheiro de Software Fullstack Sr. Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Engenheiro de Software Fullstack Sr. Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga Estamos em busca de pessoas apaixonadas por educação e tecnologia ! Queremos que você saiba atuar em um ambiente que exige a união de múltiplas com…",
-      "labs": [
-        {
-          "name": "Aulinha WAAP",
-          "url": "https://github.com/marianabsctba/Aulinha_WAAP"
-        }
-      ]
-    },
-    {
       "id": "f40b05192f98b5b4",
       "title": "Pessoa Analista Experiência Cliente",
       "company": "Vwbrasil",
@@ -13701,26 +14085,6 @@
         {
           "name": "SIEM Deploy Lab",
           "url": "https://github.com/marianabsctba/SIEM_Deploy_Lab"
-        }
-      ]
-    },
-    {
-      "id": "b2a392ff385516e4",
-      "title": "[Programa de Estágio] Corporate Rio de Janeiro",
-      "company": "Abcbrasil",
-      "location": "Brasil",
-      "remote": false,
-      "work_model": "NÃO INFORMADO",
-      "track": "APPSEC",
-      "seniority": "START",
-      "source": "Gupy",
-      "url": "https://abcbrasil.gupy.io/jobs/12917073?jobBoardSource=gupy_public_page",
-      "published": null,
-      "summary": "Página da Vaga | [Programa de Estágio] Corporate Rio de Janeiro Pular para o conteúdo principal Ir para a página da empresa Candidatar-se [Programa de Estágio] Corporate Rio de Janeiro Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga No banco ABC Brasil, a gente acredita na autenticidade de cada um. Afinal, temos nosso jeito de fazer as coisas, de se relacion…",
-      "labs": [
-        {
-          "name": "Aulinha WAAP",
-          "url": "https://github.com/marianabsctba/Aulinha_WAAP"
         }
       ]
     },
@@ -13805,30 +14169,6 @@
         {
           "name": "Aulinha WAAP",
           "url": "https://github.com/marianabsctba/Aulinha_WAAP"
-        }
-      ]
-    },
-    {
-      "id": "d8212db9aac50486",
-      "title": "Analista de Service Desk Junior",
-      "company": "Darede",
-      "location": "Brasil",
-      "remote": true,
-      "work_model": "REMOTO",
-      "track": "SOC / BLUE TEAM",
-      "seniority": "START",
-      "source": "Gupy",
-      "url": "https://darede.gupy.io/jobs/12740709?jobBoardSource=gupy_public_page",
-      "published": null,
-      "summary": "Página da Vaga | Analista de Service Desk Junior Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Analista de Service Desk Junior Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga A Darede tem o objetivo de continuar revolucionando os negócios em Cloud no Brasil e nos tornarmos a mais relevante consultoria do segmento afinal THE FUTURE…",
-      "labs": [
-        {
-          "name": "Curso SOC N1",
-          "url": "https://github.com/marianabsctba/Curso_SOC_N1"
-        },
-        {
-          "name": "SIEM Deploy Lab",
-          "url": "https://github.com/marianabsctba/SIEM_Deploy_Lab"
         }
       ]
     },
@@ -14397,26 +14737,6 @@
       ]
     },
     {
-      "id": "6a320182ef7ec9d5",
-      "title": "Jovem Aprendiz - Customer Success",
-      "company": "Clicksign",
-      "location": "Brasil",
-      "remote": true,
-      "work_model": "REMOTO",
-      "track": "APPSEC",
-      "seniority": "SÊNIOR",
-      "source": "Gupy",
-      "url": "https://clicksign.gupy.io/jobs/12871752?jobBoardSource=gupy_public_page",
-      "published": null,
-      "summary": "Página da Vaga | Jovem Aprendiz - Customer Success Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Jovem Aprendiz - Customer Success Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga Sobre a Clicksign Somos uma empresa brasileira líder em assinaturas eletrônicas. Em essência, facilitamos relações entre pessoas e empresas no ambiente d…",
-      "labs": [
-        {
-          "name": "Aulinha WAAP",
-          "url": "https://github.com/marianabsctba/Aulinha_WAAP"
-        }
-      ]
-    },
-    {
       "id": "1061bf16d4d79a5d",
       "title": "Analista de Logística Pleno",
       "company": "Gruposc",
@@ -14429,26 +14749,6 @@
       "url": "https://gruposc.gupy.io/jobs/12583620?jobBoardSource=gupy_public_page",
       "published": null,
       "summary": "Página da Vaga | Analista de Logística Pleno Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Analista de Logística Pleno Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga Buscamos pessoas que nos ajudem a cumprir o nosso propósito de levar mais saúde para mais pessoas . Se você é um profissional pró ativo, flexível a mudanças e dispos…",
-      "labs": [
-        {
-          "name": "Aulinha WAAP",
-          "url": "https://github.com/marianabsctba/Aulinha_WAAP"
-        }
-      ]
-    },
-    {
-      "id": "8f1554f2b3a5901c",
-      "title": "Analista de Sistemas",
-      "company": "Centralailos",
-      "location": "Brasil",
-      "remote": false,
-      "work_model": "NÃO INFORMADO",
-      "track": "APPSEC",
-      "seniority": "SÊNIOR",
-      "source": "Gupy",
-      "url": "https://centralailos.gupy.io/jobs/12793137?jobBoardSource=gupy_public_page",
-      "published": null,
-      "summary": "Página da Vaga | Analista de Sistemas Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Analista de Sistemas Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga Se você quer colocar seu talento em expansão, embarque com a gente nessa jornada de oportunidades, desenvolvimento e muita cooperação para mover você em direção a um universo a se…",
       "labs": [
         {
           "name": "Aulinha WAAP",
@@ -14917,26 +15217,6 @@
       ]
     },
     {
-      "id": "ada3e7bcf5b5293b",
-      "title": "Trabalhe conosco",
-      "company": "Digio",
-      "location": "Brasil",
-      "remote": false,
-      "work_model": "NÃO INFORMADO",
-      "track": "APPSEC",
-      "seniority": "SÊNIOR",
-      "source": "Gupy",
-      "url": "https://digio.gupy.io/jobs/56591?jobBoardSource=gupy_public_page",
-      "published": null,
-      "summary": "Página da Vaga | Trabalhe conosco Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Trabalhe conosco Copiar link Essa inscrição no Banco de Talentos é para que a empresa te considere em futuras oportunidades. Entenda mais Compartilhar vaga Ir para candidatura Descrição da vaga Curte desafios, inovação e mudanças? Então vem com a gente!! Estamos crescendo…",
-      "labs": [
-        {
-          "name": "Aulinha WAAP",
-          "url": "https://github.com/marianabsctba/Aulinha_WAAP"
-        }
-      ]
-    },
-    {
       "id": "89b80f93ca15b262",
       "title": "Analista de Segurança da Informação III - Foco em AppSec",
       "company": "Centralailos",
@@ -15117,26 +15397,6 @@
       "url": "https://compass.gupy.io/jobs/12816473?jobBoardSource=gupy_public_page",
       "published": null,
       "summary": "Página da Vaga | Analista de Mídia Online e Offline | (Híbrido - SP) (temporário - 3 meses) Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Analista de Mídia Online e Offline | (Híbrido - SP) (temporário - 3 meses) Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga . Responsabilidades e atribuições Planejar a mídia online e offline, de…",
-      "labs": [
-        {
-          "name": "Aulinha WAAP",
-          "url": "https://github.com/marianabsctba/Aulinha_WAAP"
-        }
-      ]
-    },
-    {
-      "id": "e3dcef5e7a5ce74e",
-      "title": "Analista de Crédito Pleno",
-      "company": "Bib",
-      "location": "Brasil",
-      "remote": false,
-      "work_model": "NÃO INFORMADO",
-      "track": "APPSEC",
-      "seniority": "START",
-      "source": "Gupy",
-      "url": "https://bib.gupy.io/jobs/12671866?jobBoardSource=gupy_public_page",
-      "published": null,
-      "summary": "Página da Vaga | Analista de Crédito Pleno Pular para o conteúdo principal Ir para a página da empresa Candidatar-se Analista de Crédito Pleno Copiar link Compartilhar vaga Ir para candidatura Descrição da vaga Sobre a área A área de Crédito é responsável pela análise, concessão e monitoramento de operações para clientes Corporate e Middle Market , assegurando a qualidade da ca…",
       "labs": [
         {
           "name": "Aulinha WAAP",
@@ -25705,6 +25965,142 @@
       ]
     },
     {
+      "id": "7682c3c742ef1763",
+      "title": "Senior Data Scientist - Research EU/UK (m/f/x)",
+      "company": "Makersite GmbH",
+      "location": "Remote job",
+      "remote": true,
+      "work_model": "REMOTO",
+      "track": "APPSEC",
+      "seniority": "SÊNIOR",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-data-scientist-research-eu-uk-berlin-495921",
+      "published": null,
+      "summary": "Senior Data Scientist - Research (m/f/x) Location: EU (Remote) Who You’ll Work For : At Makersite, we're pioneering the future of sustainable product development and digital collaboration. As a leading platform for product lifecycle management (PLM), we empower companies to make smarter, more sustainable decisions across their entire supply chain. Our cutting-edge software enab…",
+      "labs": [
+        {
+          "name": "Aulinha WAAP",
+          "url": "https://github.com/marianabsctba/Aulinha_WAAP"
+        }
+      ]
+    },
+    {
+      "id": "0a1cedce5a10be98",
+      "title": "Senior Paid Social Manager",
+      "company": "Spread Group",
+      "location": "Remote job",
+      "remote": true,
+      "work_model": "REMOTO",
+      "track": "SOC / BLUE TEAM",
+      "seniority": "SÊNIOR",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/spread-group/remote-senior-paid-social-manager-berlin-292790",
+      "published": null,
+      "summary": "Who We Are Spread Group is a renowned global provider of customized apparel and lifestyle products, distinguished by our commitment to made-to-order technology. Our core business model revolves around producing precisely what our customers desire, precisely when they desire it. As pioneers in this space, we combine sustainability with on-demand personalization, enabling individ…",
+      "labs": [
+        {
+          "name": "Curso SOC N1",
+          "url": "https://github.com/marianabsctba/Curso_SOC_N1"
+        },
+        {
+          "name": "SIEM Deploy Lab",
+          "url": "https://github.com/marianabsctba/SIEM_Deploy_Lab"
+        }
+      ]
+    },
+    {
+      "id": "2e95833dc11f0921",
+      "title": "RTL Verification Engineer",
+      "company": "Vertical Compute",
+      "location": "Remote job",
+      "remote": true,
+      "work_model": "REMOTO",
+      "track": "SOC / BLUE TEAM",
+      "seniority": "SÊNIOR",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.fr/jobs/companies/vertical-compute/remote-rtl-verification-engineer-grenoble-126940",
+      "published": null,
+      "summary": "About Us : AI compute is hitting a hard physical wall, and memory bottlenecks are throttling the entire industry. Founded in October 2024 and backed by €57M in funding, Vertical Compute is solving this with proprietary Vertical Integrated Memory (VIM™) chiplets, making AI hardware faster, greener, and vastly more scalable. We are an interdisciplinary team transforming breakthro…",
+      "labs": [
+        {
+          "name": "Curso SOC N1",
+          "url": "https://github.com/marianabsctba/Curso_SOC_N1"
+        },
+        {
+          "name": "SIEM Deploy Lab",
+          "url": "https://github.com/marianabsctba/SIEM_Deploy_Lab"
+        }
+      ]
+    },
+    {
+      "id": "5e5955ea2c0b8834",
+      "title": "Front End RTL Designer / SoC integration",
+      "company": "Vertical Compute",
+      "location": "Remote job",
+      "remote": true,
+      "work_model": "REMOTO",
+      "track": "SOC / BLUE TEAM",
+      "seniority": "NÃO INFORMADO",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.fr/jobs/companies/vertical-compute/remote-front-end-rtl-designer-soc-integration-grenoble-44855",
+      "published": null,
+      "summary": "About Us : AI compute is hitting a hard physical wall, and memory bottlenecks are throttling the entire industry. Founded in October 2024 and backed by €57M in funding, Vertical Compute is solving this with proprietary Vertical Integrated Memory (VIM™) chiplets, making AI hardware faster, greener, and vastly more scalable. We are an interdisciplinary team transforming breakthro…",
+      "labs": [
+        {
+          "name": "Curso SOC N1",
+          "url": "https://github.com/marianabsctba/Curso_SOC_N1"
+        },
+        {
+          "name": "SIEM Deploy Lab",
+          "url": "https://github.com/marianabsctba/SIEM_Deploy_Lab"
+        }
+      ]
+    },
+    {
+      "id": "af6c13163c96381d",
+      "title": "Solutions Engineer- Networking background is a must",
+      "company": "Sonicwall",
+      "location": "Remote",
+      "remote": true,
+      "work_model": "REMOTO",
+      "track": "SOC / BLUE TEAM",
+      "seniority": "NÃO INFORMADO",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.nl/jobs/companies/sonicwall/remote-solutions-engineer-networking-background-is-a-must-261619",
+      "published": null,
+      "summary": "For more than 30 years, SonicWall &nbsp;has delivered a partner-first unified cybersecurity portfolio that helps SMBs, MSPs, and IT teams consolidate network security, endpoint security, security service edge (SSE), and threat response across hybrid environments. By bringing connected technology, real-time threat intelligence, automation, and expert services together, SonicWall…",
+      "labs": [
+        {
+          "name": "Curso SOC N1",
+          "url": "https://github.com/marianabsctba/Curso_SOC_N1"
+        },
+        {
+          "name": "SIEM Deploy Lab",
+          "url": "https://github.com/marianabsctba/SIEM_Deploy_Lab"
+        }
+      ]
+    },
+    {
+      "id": "48726e0c1e64421d",
+      "title": "Senior Automotive Modeller",
+      "company": "INDG",
+      "location": "Remote job",
+      "remote": true,
+      "work_model": "REMOTO",
+      "track": "APPSEC",
+      "seniority": "SÊNIOR",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.nl/jobs/companies/indg/remote-senior-automotive-modeller-amsterdam-221",
+      "published": null,
+      "summary": "At INDG, we bring automotive products to life through high-end CGI, combining visual craftsmanship with technology to produce photorealistic content for global automotive brands. As a Senior Automotive Modeller , you will play a key role in our Automotive team's production pipeline, taking ownership of a diverse range of modelling tasks. From complex organic shapes and intricat…",
+      "labs": [
+        {
+          "name": "Aulinha WAAP",
+          "url": "https://github.com/marianabsctba/Aulinha_WAAP"
+        }
+      ]
+    },
+    {
       "id": "b2d9310a46b4a8fa",
       "title": "Senior Python Backend Engineer (m/f/x)",
       "company": "Makersite GmbH",
@@ -25793,18 +26189,18 @@
       ]
     },
     {
-      "id": "c2035dfdf35382a1",
-      "title": "Digital Account Executive, Technology - Axicom",
-      "company": "Axicom",
-      "location": "London",
-      "remote": false,
-      "work_model": "NÃO INFORMADO",
+      "id": "847045fbf54ece9d",
+      "title": "Systems and Digital Solutions Intern",
+      "company": "Global Survivors Fund",
+      "location": "Remote job",
+      "remote": true,
+      "work_model": "REMOTO",
       "track": "SOC / BLUE TEAM",
-      "seniority": "SÊNIOR",
+      "seniority": "START",
       "source": "Arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/axicom/digital-account-executive-technology-axicom-london-340361",
+      "url": "https://www.arbeitnow.ch/jobs/companies/global-survivors-fund/remote-systems-and-digital-solutions-intern-geneva-98201",
       "published": null,
-      "summary": "Who we are: We are Axicom, part of WPP, an award-winning global communications agency for tech-driven brands. We bring together a diverse team of PR professionals passionate about integrated communications and telling the transformative stories of technology. With offices in the Netherlands, United States, United Kingdom, Spain, Italy, Germany, France, Sweden, Brazil, and Mexic…",
+      "summary": "Title: Systems and Digital Solutions Intern Type of contract: Paid internship Contract duration: 6 months Work time: Full-time (40 hours per week) or part-time Reporting to: Systems and Digital Solutions Coordinator Technical guidance: BI and Systems Officer Location: Remote (home-based outside Switzerland) Start date: January 2027 Application deadline: 10/12/2026 Background Th…",
       "labs": [
         {
           "name": "Curso SOC N1",
@@ -25813,26 +26209,6 @@
         {
           "name": "SIEM Deploy Lab",
           "url": "https://github.com/marianabsctba/SIEM_Deploy_Lab"
-        }
-      ]
-    },
-    {
-      "id": "cb153fbf0bed2438",
-      "title": "Founding Account Executive, Benelux — Advertising (Brands, Agencies, Platforms)",
-      "company": "Higgsfield",
-      "location": "Remote",
-      "remote": true,
-      "work_model": "REMOTO",
-      "track": "APPSEC",
-      "seniority": "NÃO INFORMADO",
-      "source": "Arbeitnow",
-      "url": "https://www.arbeitnow.nl/jobs/companies/higgsfield/founding-account-executive-benelux-advertising-brands-agencies-platforms-amsterdam-143578",
-      "published": null,
-      "summary": "Why work at Higgsfield AI? We're the fastest-scaling generative AI company in history, hitting $1B in annual revenue run rate, 30M+ users worldwide, and powering 390 of Fortune 500 brands. We're building at the absolute frontier of AI-powered video creation and next-generation creative tools. Joining Higgsfield means becoming part of a high-impact team shaping the future of AI-…",
-      "labs": [
-        {
-          "name": "Aulinha WAAP",
-          "url": "https://github.com/marianabsctba/Aulinha_WAAP"
         }
       ]
     },
@@ -25885,18 +26261,18 @@
       ]
     },
     {
-      "id": "847045fbf54ece9d",
-      "title": "Systems and Digital Solutions Intern",
-      "company": "Global Survivors Fund",
-      "location": "Remote job",
-      "remote": true,
-      "work_model": "REMOTO",
+      "id": "c2035dfdf35382a1",
+      "title": "Digital Account Executive, Technology - Axicom",
+      "company": "Axicom",
+      "location": "London",
+      "remote": false,
+      "work_model": "NÃO INFORMADO",
       "track": "SOC / BLUE TEAM",
-      "seniority": "START",
+      "seniority": "SÊNIOR",
       "source": "Arbeitnow",
-      "url": "https://www.arbeitnow.ch/jobs/companies/global-survivors-fund/remote-systems-and-digital-solutions-intern-geneva-98201",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/axicom/digital-account-executive-technology-axicom-london-340361",
       "published": null,
-      "summary": "Title: Systems and Digital Solutions Intern Type of contract: Paid internship Contract duration: 6 months Work time: Full-time (40 hours per week) or part-time Reporting to: Systems and Digital Solutions Coordinator Technical guidance: BI and Systems Officer Location: Remote (home-based outside Switzerland) Start date: January 2027 Application deadline: 10/12/2026 Background Th…",
+      "summary": "Who we are: We are Axicom, part of WPP, an award-winning global communications agency for tech-driven brands. We bring together a diverse team of PR professionals passionate about integrated communications and telling the transformative stories of technology. With offices in the Netherlands, United States, United Kingdom, Spain, Italy, Germany, France, Sweden, Brazil, and Mexic…",
       "labs": [
         {
           "name": "Curso SOC N1",
@@ -25905,6 +26281,50 @@
         {
           "name": "SIEM Deploy Lab",
           "url": "https://github.com/marianabsctba/SIEM_Deploy_Lab"
+        }
+      ]
+    },
+    {
+      "id": "ebf85fb1da4febd6",
+      "title": "Internal Audit Senior Specialist",
+      "company": "Nubank",
+      "location": "Zurich",
+      "remote": false,
+      "work_model": "NÃO INFORMADO",
+      "track": "GRC",
+      "seniority": "START",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.ch/jobs/companies/nubank/internal-audit-senior-specialist-zurich-106479",
+      "published": null,
+      "summary": "About Nu Nu serves more than 143 million customers, guided by a mission to fight complexity and empower people. The company has been leading an industry transformation through innovative products and human-centered services. Proprietary technology and data at scale power Nu’s digital platform, built to promote financial access, advancement, and transparency. Its business model …",
+      "labs": [
+        {
+          "name": "GRC Tour",
+          "url": "https://github.com/marianabsctba/GRC_Tour_Senhor_dos_Aneis"
+        },
+        {
+          "name": "Desafio GRC",
+          "url": "https://github.com/marianabsctba/Desafio_Pratico_GRC"
+        }
+      ]
+    },
+    {
+      "id": "cb153fbf0bed2438",
+      "title": "Founding Account Executive, Benelux — Advertising (Brands, Agencies, Platforms)",
+      "company": "Higgsfield",
+      "location": "Remote",
+      "remote": true,
+      "work_model": "REMOTO",
+      "track": "APPSEC",
+      "seniority": "NÃO INFORMADO",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.nl/jobs/companies/higgsfield/founding-account-executive-benelux-advertising-brands-agencies-platforms-amsterdam-143578",
+      "published": null,
+      "summary": "Why work at Higgsfield AI? We're the fastest-scaling generative AI company in history, hitting $1B in annual revenue run rate, 30M+ users worldwide, and powering 390 of Fortune 500 brands. We're building at the absolute frontier of AI-powered video creation and next-generation creative tools. Joining Higgsfield means becoming part of a high-impact team shaping the future of AI-…",
+      "labs": [
+        {
+          "name": "Aulinha WAAP",
+          "url": "https://github.com/marianabsctba/Aulinha_WAAP"
         }
       ]
     },
@@ -26041,30 +26461,6 @@
         {
           "name": "SIEM Deploy Lab",
           "url": "https://github.com/marianabsctba/SIEM_Deploy_Lab"
-        }
-      ]
-    },
-    {
-      "id": "ebf85fb1da4febd6",
-      "title": "Internal Audit Senior Specialist",
-      "company": "Nubank",
-      "location": "Zurich",
-      "remote": false,
-      "work_model": "NÃO INFORMADO",
-      "track": "GRC",
-      "seniority": "START",
-      "source": "Arbeitnow",
-      "url": "https://www.arbeitnow.ch/jobs/companies/nubank/internal-audit-senior-specialist-zurich-106479",
-      "published": null,
-      "summary": "About Nu Nu serves more than 143 million customers, guided by a mission to fight complexity and empower people. The company has been leading an industry transformation through innovative products and human-centered services. Proprietary technology and data at scale power Nu’s digital platform, built to promote financial access, advancement, and transparency. Its business model …",
-      "labs": [
-        {
-          "name": "GRC Tour",
-          "url": "https://github.com/marianabsctba/GRC_Tour_Senhor_dos_Aneis"
-        },
-        {
-          "name": "Desafio GRC",
-          "url": "https://github.com/marianabsctba/Desafio_Pratico_GRC"
         }
       ]
     },
@@ -26252,26 +26648,6 @@
       "url": "https://www.arbeitnow.com/jobs/companies/gismart/remote-growth-rd-lead-fitme-137268",
       "published": null,
       "summary": "About Us Gismart is a value-driven mobile app developer with a strong presence in the Health & Wellness, Utilities, and Music app markets. We have recently achieved a significant milestone of over 1 billion downloads worldwide, taking a step toward our mission of cultivating the well-being of people worldwide. With headquarters in London, UK, Gismart is a dynamic global company…",
-      "labs": [
-        {
-          "name": "Aulinha WAAP",
-          "url": "https://github.com/marianabsctba/Aulinha_WAAP"
-        }
-      ]
-    },
-    {
-      "id": "d2667753168758f6",
-      "title": "Senior Data Scientist - Research EU/UK (m/f/x)",
-      "company": "Makersite GmbH",
-      "location": "Remote job",
-      "remote": true,
-      "work_model": "REMOTO",
-      "track": "APPSEC",
-      "seniority": "SÊNIOR",
-      "source": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-data-scientist-research-eu-uk-berlin-247671",
-      "published": null,
-      "summary": "Senior Data Scientist - Research (m/f/x) Location: EU (Remote) Who You’ll Work For : At Makersite, we're pioneering the future of sustainable product development and digital collaboration. As a leading platform for product lifecycle management (PLM), we empower companies to make smarter, more sustainable decisions across their entire supply chain. Our cutting-edge software enab…",
       "labs": [
         {
           "name": "Aulinha WAAP",
