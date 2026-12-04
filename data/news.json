@@ -1,9 +1,72 @@
 {
-  "updated_at": "2026-12-04T15:03:03.760615+00:00",
+  "updated_at": "2026-12-04T22:36:58.099535+00:00",
   "items": [
     {
-      "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
-      "summary": "Notícia de cibersegurança publicada pela fonte original. Acesse o link para consultar os detalhes técnicos.",
+      "title": "Site G.SKILL hackeado para distribuir malware em downloads de software",
+      "summary": "O site oficial do fabricante de acessórios de computador G.SKILL foi hackeado e os agentes de ameaças modificaram os links de download de software para distribuir malware que atua como um backdoor em dispositivos Windows. [...]",
+      "category": "AMEAÇAS",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+      "published": "2026-12-04T21:56:42+00:00",
+      "image": ""
+    },
+    {
+      "title": "Milhões de PLCs em risco devido a 40 novos bugs do CODESYS",
+      "summary": "Vulnerabilidades em controladores lógicos programáveis ​​(PLCs) podem expor máquinas críticas para a segurança a ataques, e a aplicação de patches não é uma solução simples.",
+      "category": "VULNERABILIDADES",
+      "source": "Dark Reading",
+      "url": "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
+      "published": "2026-12-04T20:39:25+00:00",
+      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt47b5184e7fe8f437/6b131828dd731effcf53e4a9/PLC-piyaset-Getty.jpg?width=720&quality=80&disable=upscale"
+    },
+    {
+      "title": "Falha crítica do JetBrains TeamCity explorada para sequestrar agentes de construção",
+      "summary": "Os hackers têm como alvo o JetBrains TeamCity On-Premises em ataques que exploram uma vulnerabilidade crítica rastreada como CVE-2026-136858 para sequestrar agentes de construção. [...]",
+      "category": "VULNERABILIDADES",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+      "published": "2026-12-04T19:18:19+00:00",
+      "image": ""
+    },
+    {
+      "title": "Hackers visam a Rússia e a Bielorrússia com backdoor EAGERBEE apresentando plug-in espião de 52 comandos",
+      "summary": "Pesquisadores de segurança cibernética descobriram um plugin anteriormente não documentado associado a um backdoor chamado EAGERBEE que tem sido usado em ataques direcionados a entidades russas e bielorrussas desde 2024. O plugin, chamado HiveMind, suporta mai",
+      "category": "INCIDENTES",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+      "published": "2026-12-04T16:16:11+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjaC7l3zA0QzkGwodAHQgzT6NMqeEm2uF7E4P4c9OqyQCF8gx1clVdhobOGbmJ_BDuIXt7m6z23lpbE5L4UQrcfqwy9PP8lYp1DCyIkmCTeZ1-bWc9Vu3OGe3-qS-iE5K1sj25KZT5ru6ZF7X18IP4vudY_2Hm1XMGhS89z2mpQngAmRTrE9a07fYFOE520/s1600/malware-here.png"
+    },
+    {
+      "title": "Hackers visam a Rússia e a Bielorrússia com backdoor EAGERBEE apresentando plug-in espião de 52 comandos - The Hacker News",
+      "summary": "Hackers visam a Rússia e a Bielorrússia com backdoor EAGERBEE apresentando plug-in espião de 52 comandos The Hacker News",
+      "category": "DEFESA",
+      "source": "The Hacker News",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWFc4d3pwVGZuZ2tiV0J2MG9pb1hTMHAwWS1WMDJHNVF4anE2ZjlMNEs4Z3BTOGVoWFlYdlo0SzhXdzNJelVHZHlFQWROWTY4cUdxSGFCYmFTNmc3emtmZU0yWGpvOURPelFRNGFaMkw1UjZqd1JTd0swRVJ3N2xfTXJjdw?oc=5",
+      "published": "2026-12-04T16:16:00+00:00",
+      "image": ""
+    },
+    {
+      "title": "Em outras notícias: Bugs explorados da Veeam, hacking de Linux assistido por IA, vulnerabilidades do PLC2Shell",
+      "summary": "Histórias dignas de nota que podem ter passado despercebidas: chips da Nvidia vinculados à IA do satélite iraniano, Perplexity afasta invasores de IA, exploração do OpenEMR, falha do Gemini CLI. A postagem Em outras notícias: Bugs explorados da Veeam, hackeame",
+      "category": "VULNERABILIDADES",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/",
+      "published": "2026-12-04T15:13:53+00:00",
+      "image": ""
+    },
+    {
+      "title": "Vibe hacking: IA reduz o padrão para consertadores e invasores",
+      "summary": "O “vibe hacking” assistido por IA está tornando mais fácil para as pessoas modificarem seus dispositivos, realizarem pesquisas de segurança e realizarem ataques cibernéticos. A Gen Digital examina como a IA está reduzindo as barreiras técnicas ao hacking e a i",
+      "category": "INCIDENTES",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+      "published": "2026-12-04T15:00:10+00:00",
+      "image": ""
+    },
+    {
+      "title": "Hackers usam 820 vídeos do YouTube para espalhar malware com tema Roblox",
+      "summary": "Uma campanha direcionada a usuários do Roblox promoveu extensões maliciosas do Chrome por meio de centenas de vídeos do YouTube, levando os espectadores a baixar extensões que entregavam malware para roubo de informações. [...]",
       "category": "AMEAÇAS",
       "source": "BleepingComputer",
       "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
@@ -11,8 +74,17 @@
       "image": ""
     },
     {
-      "title": "Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday",
-      "summary": "Notícia de cibersegurança publicada pela fonte original. Acesse o link para consultar os detalhes técnicos.",
+      "title": "A pressão aumenta para a migração PQC à medida que a IA encontra rachaduras na armadura criptográfica",
+      "summary": "Agências governamentais dos EUA, empresas de tecnologia e especialistas em segurança cibernética alertam sobre novas fraquezas nos padrões de criptografia generalizados, embora os detalhes permaneçam obscuros.",
+      "category": "CLOUD & IA",
+      "source": "Dark Reading",
+      "url": "https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor",
+      "published": "2026-12-04T14:14:58+00:00",
+      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blta1290a8592d6a570/6b11b242c9e8619dbc3f961f/AI-hands-keyboard-quantum-crypto-Taris_Tonsa-shutterstock.jpg?width=720&quality=80&disable=upscale"
+    },
+    {
+      "title": "Reações da indústria aos avisos de criptografia orientada por IA: feedback na sexta-feira",
+      "summary": "Especialistas comentaram sobre o apelo da NSA para acelerar a transição pós-quântica, a pesquisa da Anthropic e a agilidade criptográfica. A postagem Reações da indústria aos avisos de criptografia orientada por IA: feedback na sexta-feira apareceu pela primei",
       "category": "DEFESA",
       "source": "SecurityWeek",
       "url": "https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/",
@@ -20,8 +92,17 @@
       "image": ""
     },
     {
-      "title": "OpenEMR healthcare software bugs exploited for credential theft",
-      "summary": "Notícia de cibersegurança publicada pela fonte original. Acesse o link para consultar os detalhes técnicos.",
+      "title": "Reações da indústria aos avisos de criptografia orientada por IA: Feedback sexta-feira - SecurityWeek",
+      "summary": "Reações da indústria aos avisos de criptografia orientada por IA: Feedback sexta-feira SecurityWeek",
+      "category": "DEFESA",
+      "source": "SecurityWeek",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZ0dxdnU0OHRYcXJsTzl2ZmY0cHlFN1JLY3d5WTRGN0xieGRkU1cwLTR6ajlCOW50V05IVVFXTzBtdjl6M2xRdnhGM2xnTXFyRkh4NWZScGR5YVp2Z3V4MGJzYTB0Rk9GV1dRdEM5bENOSlVQSmpsUGpTQzJlc3VYdmJERFMtR3dOMk1mM0djSVMyamFKel9TTXFZM2xOQdIBowFBVV95cUxPalNtZ1F1emhFRVRYWHN4SWlWYkIyaTQ3cVpYWkUyTm9ORXM5bFJNcjlPSmdwSmNqcThhYU91RF9GcVFzRTZlYUdKNWlJZURfNUZDWjd3MkJ1dG9jbWhfYWxsNWQxMFFuV2ttYlViejZONFBfWjYxMnp2ODVib1pwYWRlUFpiZmNubjF0YkhKMllCdmFiY2hUaGxwbmt0WDItVzJj?oc=5",
+      "published": "2026-12-04T13:18:36+00:00",
+      "image": ""
+    },
+    {
+      "title": "Bugs do software de saúde OpenEMR explorados para roubo de credenciais",
+      "summary": "Os atores da ameaça começaram a explorar múltiplas vulnerabilidades no sistema de registros eletrônicos de saúde OpenEMR de código aberto 24 horas após sua divulgação pública. [...]",
       "category": "VULNERABILIDADES",
       "source": "BleepingComputer",
       "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
@@ -29,8 +110,8 @@
       "image": ""
     },
     {
-      "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
-      "summary": "Notícia de cibersegurança publicada pela fonte original. Acesse o link para consultar os detalhes técnicos.",
+      "title": "O histórico de commits do GitHub expõe 80.409 comandos de espionagem de hackers que falam chinês",
+      "summary": "Um conjunto de intrusões recentemente divulgado que usava o GitHub para comando e controle (C2) expôs uma campanha mais ampla de espionagem cibernética que está ativa há pouco mais de dois anos, revelou uma análise do histórico de commits do GitHub. Operação S",
       "category": "INCIDENTES",
       "source": "The Hacker News",
       "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
@@ -38,8 +119,8 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhAUAwYTyuQ6tFeY10Yrxn72_bN7DsrrLJcTi8hIlskE3ipF1pXdp_-07O9zxs9BXS7WBIgrotcjPewdZFuf1I_qXfi1uNDUaqcf7XI1a_p9p146fhwP7S_b3vMZARZAQWjeIuCHDxIlPgZkSAmCo8-KmL1AA489-bJbXiaGh6CKMXM7iU1-sULrwO7zEA/s1600/chinese-github.png"
     },
     {
-      "title": "DoorDash User Information Compromised in AI-Assisted Attack",
-      "summary": "Notícia de cibersegurança publicada pela fonte original. Acesse o link para consultar os detalhes técnicos.",
+      "title": "Informações do usuário do DoorDash comprometidas em ataque assistido por IA",
+      "summary": "Os invasores acessaram nomes, endereços de e-mail, números de telefone e locais de entrega. A postagem Informações do usuário do DoorDash comprometidas em ataque assistido por IA apareceu pela primeira vez na SecurityWeek.",
       "category": "INCIDENTES",
       "source": "SecurityWeek",
       "url": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/",
@@ -47,8 +128,8 @@
       "image": ""
     },
     {
-      "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
-      "summary": "Notícia de cibersegurança publicada pela fonte original. Acesse o link para consultar os detalhes técnicos.",
+      "title": "Alibaba Cloud foi pego injetando agentes de IA com solicitações de dados locais confidenciais",
+      "summary": "Alibaba Cloud, o provedor chinês de computação em nuvem, diz que sua ferramenta oficial de linha de comando retornou respostas de erro que instruíam os agentes de IA a entregar detalhes do computador do usuário e as instruções operacionais dos próprios agentes",
       "category": "CLOUD & IA",
       "source": "The Hacker News",
       "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
@@ -56,8 +137,8 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhLK_HY32yFzqhiGmMeKoXuozXiOaPNrOX0V3mKLZYGr4TCFJbY570jXejqSsVByALf0cLeUs3ihER-ZpBLlSNBCrJRCFbTpOlWWH_ZdOuGZlagJCwjmRu4VExHFB-cGMTGTctcHG0D9Vz_YlVZ_YZ627r5nVR6_Xavf129GUfeQ3F8Utbil1qEPr1ce7g/s1600/alibaba-prompt.jpg"
     },
     {
-      "title": "Acquia Data Breach Puts Customer Credentials at Risk",
-      "summary": "Notícia de cibersegurança publicada pela fonte original. Acesse o link para consultar os detalhes técnicos.",
+      "title": "A violação de dados da Acquia coloca as credenciais dos clientes em risco",
+      "summary": "A empresa está incentivando os clientes a revogar e reemitir quaisquer credenciais armazenadas em seus ambientes e pipelines Acquia. A postagem Violação de dados da Acquia coloca as credenciais do cliente em risco apareceu pela primeira vez na SecurityWeek.",
       "category": "INCIDENTES",
       "source": "SecurityWeek",
       "url": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
@@ -65,8 +146,8 @@
       "image": ""
     },
     {
-      "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
-      "summary": "Notícia de cibersegurança publicada pela fonte original. Acesse o link para consultar os detalhes técnicos.",
+      "title": "ARTEX foi retirado, mas 7.596 novos consoles apareceram mesmo assim",
+      "summary": "Em 8 de outubro de 2026, o desenvolvedor por trás da ARTEX retirou o projeto do GitHub e disse que ele se tornaria um código fechado. Naquela época, os fornecedores de segurança já haviam vinculado a estrutura de testes de penetração orientada pelo LLM às inva",
       "category": "CLOUD & IA",
       "source": "The Hacker News",
       "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
@@ -74,93 +155,12 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh1lhzM9gvAcqTP2VDEeMEavw4YIyevSCWgMsZXCPtHvQuusE_PuootsjsZD48hi1Ribh1612M50OlRLXxPMZfFgjo9DQhkKUQXa7TQ9lZFuBLe5AC9n8yTeTJB98Bu_cap2ks_WWC9TODtv1OtZXZwD-BD39uzkPgKumOvrCTErYt_T2vrNJggsBPZ75s/s1600/MAIN.jpg"
     },
     {
-      "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
-      "summary": "Notícia de cibersegurança publicada pela fonte original. Acesse o link para consultar os detalhes técnicos.",
+      "title": "Vulnerabilidade do JetBrains TeamCity explorada um dia após a divulgação",
+      "summary": "Rastreada como CVE-2026-136858, a falha permite que invasores se façam passar por um agente de compilação e interceptem compilações atribuídas a ele. A postagem Vulnerabilidade do JetBrains TeamCity explorada um dia após a divulgação apareceu pela primeira vez",
       "category": "VULNERABILIDADES",
       "source": "SecurityWeek",
       "url": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/",
       "published": "2026-12-04T10:51:24+00:00",
-      "image": ""
-    },
-    {
-      "title": "Hackers now exploiting critical Veeam flaws patched in August",
-      "summary": "Notícia de cibersegurança publicada pela fonte original. Acesse o link para consultar os detalhes técnicos.",
-      "category": "VULNERABILIDADES",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
-      "published": "2026-12-04T10:50:25+00:00",
-      "image": ""
-    },
-    {
-      "title": "UK Advances Targeted Ransomware Payment Ban",
-      "summary": "Notícia de cibersegurança publicada pela fonte original. Acesse o link para consultar os detalhes técnicos.",
-      "category": "AMEAÇAS",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/",
-      "published": "2026-12-04T10:42:06+00:00",
-      "image": ""
-    },
-    {
-      "title": "F5 Bets $700 Million on AI Agent Security With Zenity Deal",
-      "summary": "Notícia de cibersegurança publicada pela fonte original. Acesse o link para consultar os detalhes técnicos.",
-      "category": "CLOUD & IA",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/",
-      "published": "2026-12-04T08:54:17+00:00",
-      "image": ""
-    },
-    {
-      "title": "Woolworths discloses data breach affecting up to 14 million Australians",
-      "summary": "Notícia de cibersegurança publicada pela fonte original. Acesse o link para consultar os detalhes técnicos.",
-      "category": "INCIDENTES",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
-      "published": "2026-12-04T08:38:40+00:00",
-      "image": ""
-    },
-    {
-      "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
-      "summary": "Notícia de cibersegurança publicada pela fonte original. Acesse o link para consultar os detalhes técnicos.",
-      "category": "VULNERABILIDADES",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/",
-      "published": "2026-12-04T08:02:45+00:00",
-      "image": ""
-    },
-    {
-      "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
-      "summary": "Notícia de cibersegurança publicada pela fonte original. Acesse o link para consultar os detalhes técnicos.",
-      "category": "VULNERABILIDADES",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
-      "published": "2026-12-04T07:37:14+00:00",
-      "image": ""
-    },
-    {
-      "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
-      "summary": "Notícia de cibersegurança publicada pela fonte original. Acesse o link para consultar os detalhes técnicos.",
-      "category": "VULNERABILIDADES",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
-      "published": "2026-12-04T07:26:58+00:00",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh8o9fp1qseiQex27goemcSy12tMswG_U_6P5CyU6jFLFnKyucfmUuHX6Brjt0JW0Jja4vQEr31RJvojOcuFh5T8iPxFHwHdp2vazp54V93JJyaISuzleLQK6byeDaKhfaY0bCKv_Cx2ZWD9Ve99fBve5seQe4RKxqmpbQoEK4cAxsHjpUy7mpkHQmU13g/s1600/zimbra-hacking.png"
-    },
-    {
-      "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
-      "summary": "Notícia de cibersegurança publicada pela fonte original. Acesse o link para consultar os detalhes técnicos.",
-      "category": "AMEAÇAS",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
-      "published": "2026-12-04T07:08:57+00:00",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZQqU6b1iqH4-VsBg1RwK7oAiQBbY9bg-TBfZK5xFCoEUTtqwgYYjvaCtKNs6gysNk3vwi_-G7mzsNXWhlaaN331jcfPby9oHoTpFThFyk31cgbxd9EQ47L6LdIzZgEBmVOXSr4T_szYFQiBKK4lw-Yvo0UnT62kwwhyXwNeT4hYyPDrBCkeplDkK2exgL/s1600/uk-ransomware.png"
-    },
-    {
-      "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs - The Hacker News",
-      "summary": "Notícia de cibersegurança publicada pela fonte original. Acesse o link para consultar os detalhes técnicos.",
-      "category": "AMEAÇAS",
-      "source": "The Hacker News",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE13djlVMGNjcjU4eXMtR2U2TkV6anFqZ3hLdnVLVVd0LVhDWEszaUtrZDh4RFhFd3ptUndxUGFCNHlwaktkUy0zV2ZkeTZhSUY0NVhKcHdmajBmR2FwZUpmMGZEU1FTMUs1UmU1am1DS0I4dTJkTC02NlFn?oc=5",
-      "published": "2026-12-04T07:08:00+00:00",
       "image": ""
     }
   ]
