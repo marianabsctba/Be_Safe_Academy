@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-04T22:36:58.099535+00:00",
+  "updated_at": "2026-12-05T08:01:23.816258+00:00",
   "items": [
+    {
+      "title": "CISA alerta sobre três falhas críticas de PingIDM e gerenciamento de API do Azure sob exploração ativa",
+      "summary": "A Agência de Segurança Cibernética e de Infraestrutura dos EUA (CISA) adicionou na sexta-feira três falhas que afetam o Ping Identity PingIDM (anteriormente ForgeRock Identity Management) e o Microsoft Azure API Management ao seu catálogo de Vulnerabilidades E",
+      "category": "VULNERABILIDADES",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+      "published": "2026-12-05T05:51:09+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgJHtrZ34R5gZH2s3YhEhnJjtm0f-ReoFEdQyikh2JamXW-nbW_HBSFfBiiqXWZZxnF0gVLOxCmr-21hv21UCpYaP_Vq8F1ORrHmnZka5rmvJU8kqVySq9-fYtKNBZKRDmfqdHQY8YGzWicMyRSon0zqoGVYuvLVW8oNNaiy-3jL4OCPv5sStpq7JRGu2rs/s1600/cisaa.png"
+    },
     {
       "title": "Site G.SKILL hackeado para distribuir malware em downloads de software",
       "summary": "O site oficial do fabricante de acessórios de computador G.SKILL foi hackeado e os agentes de ameaças modificaram os links de download de software para distribuir malware que atua como um backdoor em dispositivos Windows. [...]",
@@ -153,15 +162,6 @@
       "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
       "published": "2026-12-04T11:01:47+00:00",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh1lhzM9gvAcqTP2VDEeMEavw4YIyevSCWgMsZXCPtHvQuusE_PuootsjsZD48hi1Ribh1612M50OlRLXxPMZfFgjo9DQhkKUQXa7TQ9lZFuBLe5AC9n8yTeTJB98Bu_cap2ks_WWC9TODtv1OtZXZwD-BD39uzkPgKumOvrCTErYt_T2vrNJggsBPZ75s/s1600/MAIN.jpg"
-    },
-    {
-      "title": "Vulnerabilidade do JetBrains TeamCity explorada um dia após a divulgação",
-      "summary": "Rastreada como CVE-2026-136858, a falha permite que invasores se façam passar por um agente de compilação e interceptem compilações atribuídas a ele. A postagem Vulnerabilidade do JetBrains TeamCity explorada um dia após a divulgação apareceu pela primeira vez",
-      "category": "VULNERABILIDADES",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/",
-      "published": "2026-12-04T10:51:24+00:00",
-      "image": ""
     }
   ]
 }
