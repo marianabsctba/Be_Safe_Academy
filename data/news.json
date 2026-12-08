@@ -1,167 +1,167 @@
 {
-  "updated_at": "2026-12-07T13:49:16.123308+00:00",
+  "updated_at": "2026-12-08T04:29:37.894160+00:00",
   "items": [
     {
-      "title": "DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards",
-      "summary": "Notícia de cibersegurança publicada pela fonte original. Acesse o link para consultar os detalhes técnicos.",
+      "title": "AARP coloca sistemas off-line devido a questões de segurança relacionadas à IA",
+      "summary": "A AARP retirou alguns dos seus sistemas online offline para reforçar as salvaguardas de segurança no meio do que descreve como mudanças rápidas na inteligência artificial, interrompendo o acesso às contas e serviços dos membros. [...]",
+      "category": "CLOUD & IA",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
+      "published": "2026-12-08T01:25:53+00:00",
+      "image": ""
+    },
+    {
+      "title": "CISA adiciona falha crítica da API do Azure ao catálogo KEV",
+      "summary": "A Microsoft já havia emitido uma correção da plataforma para a vulnerabilidade em novembro, mas os principais detalhes permanecem indisponíveis.",
+      "category": "VULNERABILIDADES",
+      "source": "Dark Reading",
+      "url": "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog",
+      "published": "2026-12-07T22:53:21+00:00",
+      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blta56d91b2f01dea3e/6b1720d4ac89dcacd6a2ca30/apicyber_Who_is_Danny_shutterstock.jpg?width=720&quality=80&disable=upscale"
+    },
+    {
+      "title": "Hackers inundam o GitHub com aplicativos falsos do Windows para espalhar ladrões de informações",
+      "summary": "Os agentes de ameaças estão inundando o GitHub com centenas de repositórios falsos que se fazem passar por aplicativos populares do Windows para distribuir malware que rouba informações em ataques ClickFix. [...]",
+      "category": "AMEAÇAS",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+      "published": "2026-12-07T22:32:02+00:00",
+      "image": ""
+    },
+    {
+      "title": "Hackers exploram falhas de driver da NVIDIA em violação do hipervisor NHN Cloud",
+      "summary": "A empresa de computação em nuvem NHN Cloud confirmou que hackers comprometeram sua infraestrutura explorando vulnerabilidades em drivers de GPU NVIDIA. [...]",
+      "category": "VULNERABILIDADES",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+      "published": "2026-12-07T22:15:18+00:00",
+      "image": ""
+    },
+    {
+      "title": "Atacantes exploram falha crítica de dia zero do Microsoft Exchange – Dark Reading",
+      "summary": "Atacantes exploram falha crítica de dia zero do Microsoft Exchange Dark Reading",
+      "category": "VULNERABILIDADES",
+      "source": "Dark Reading",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNWg1QzFFN1RnaXkxc3FySHlfZ3ZCbF81OW1paTJGS2luY09POTh6U1BqYjhsRGc3REpJTGZ2Yl9VT3ZhWTBPZ18zWTFfUVBJeW9qWHRrZ3VKWlUxaVFSVkd0YlBORENzcWxub1Jicno0QS1XRzZQUWNfLWRPNnZOOV9RdXhPU2V3SXY3cDk0Mm1BbUl4UzFSTHB2cl9mZjg?oc=5",
+      "published": "2026-12-07T22:05:28+00:00",
+      "image": ""
+    },
+    {
+      "title": "FBI: Artex não esperará por medidas de contenção de velocidade humana",
+      "summary": "Um novo comunicado do FBI sobre o abuso da Artex argumenta que a revogação automatizada de credenciais e o isolamento do sistema podem ser a única maneira de acompanhar os ataques à velocidade da máquina.",
+      "category": "INCIDENTES",
+      "source": "Dark Reading",
+      "url": "https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures",
+      "published": "2026-12-07T21:35:47+00:00",
+      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt978ef5e900651212/6b1716307f661730c30337c8/Blue_glowing_clock_ticking-BOTCookie-GettyImages-1410072132.jpg?width=720&quality=80&disable=upscale"
+    },
+    {
+      "title": "Ataque cibernético da LG Energy Solution interrompe a produção global",
+      "summary": "A LG Energy Solution Co. suspendeu a produção em todas as suas instalações globais como precaução após detectar um ataque cibernético no fim de semana. [...]",
+      "category": "INCIDENTES",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
+      "published": "2026-12-07T20:30:40+00:00",
+      "image": ""
+    },
+    {
+      "title": "A violação do HashiCorp GitHub expõe chaves usadas para publicar software",
+      "summary": "Os hackers comprometeram duas contas de bot HashiCorp para executar fluxos de trabalho de roubo de credenciais em 12 repositórios, incluindo o Vault e os principais provedores do Terraform, provavelmente roubando credenciais de assinatura de versão. [...]",
+      "category": "INCIDENTES",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+      "published": "2026-12-07T18:25:28+00:00",
+      "image": ""
+    },
+    {
+      "title": "Hacker assistido por IA viola servidores Apereo CAS e rouba cerca de 9.000 segredos de MFA",
+      "summary": "Foi observado um ator de ameaça desconhecido aproveitando um fluxo de trabalho assistido por modelo de linguagem grande (LLM) para atingir três entidades diferentes, com cada ataque “mais rápido e tecnicamente mais complexo que o anterior”. De acordo com Crowd",
+      "category": "AMEAÇAS",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+      "published": "2026-12-07T17:50:04+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgewxcrVW-hJrpw0hkl5c2F27rB6feo2_iN77ObcXHTCZQakmzUwsh6BZ4pc4s6Myt9AnAHtgPISIFLdK_QJ-wczfGZh-zcA9543OX1x8d1sqCTZiu_HOJwKtqUCcO_vxP4jS4JRGEJQ-OUCZXssE3k2YBIDldrh4lE72B1XJB5sp1fl720uZIrI_XKTR6W/s1600/apereo.png"
+    },
+    {
+      "title": "Hacker assistido por IA viola servidores Apereo CAS e rouba cerca de 9.000 segredos de MFA - The Hacker News",
+      "summary": "Hacker assistido por IA viola servidores Apereo CAS e rouba cerca de 9.000 segredos de MFA The Hacker News",
+      "category": "INCIDENTES",
+      "source": "The Hacker News",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcTdvYWdBVGMyYXNEUGJRYUFOX1BEYjE4ODBOVXBXVGVzSlJKeDdtQjVEZFdaUUhhQ1M2bkdDeWJBYm5rODVCWV9KRGRpMVM1SElFNDJCeW5CM19qeDU3LUtQTzFKb2hPU0NOTHVqQmhud0xQRy1nNUhkRmNkSjJCdlQwZw?oc=5",
+      "published": "2026-12-07T17:50:00+00:00",
+      "image": ""
+    },
+    {
+      "title": "⚡ Recapitulação: Exchange 0-Day, kits de exploração de iPhone, ataques com tecnologia de IA, servidores MCP falsos e muito mais",
+      "summary": "Quanto pode dar errado enquanto você faz tudo o que deveria? Ler seu e-mail comercial, instalar uma ferramenta com boas críticas, visitar um site conhecido ou pagar a assinatura de um jornal. Todas atividades bastante chatas. Todos aparecem nas notícias de seg",
+      "category": "VULNERABILIDADES",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+      "published": "2026-12-07T16:12:42+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh242AdwWgCyamvgzeWG8k3Zhyphenhyphen7HU2BurN41I7C9TJiPyMLqlZFIo86vy-zNkYl_pFmctSaVnYrTKRmDCFFabXIIzcT3ViYU08YIrn_kySpatDIw9vF5bTwtXx48ziLoOsi-YOAN53p3EXGxNAZB7M26mlyvucQ3ye_3DpXhUniLh2UfeQ-owQ4w91DaazP/s1600/cyberrecap.jpg"
+    },
+    {
+      "title": "Atacantes exploram falha crítica de dia zero do Microsoft Exchange",
+      "summary": "Uma vulnerabilidade não corrigida nas versões locais do Exchange Server SE permite que invasores não autenticados sequestrem as sessões do Outlook Web Access dos usuários.",
+      "category": "VULNERABILIDADES",
+      "source": "Dark Reading",
+      "url": "https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day",
+      "published": "2026-12-07T15:55:18+00:00",
+      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt93702e2124ff952d/6a2b02be878b01264829203a/vulnerability-gorodenkoff-Getty-817486068.jpg?width=720&quality=80&disable=upscale"
+    },
+    {
+      "title": "Grand Theft Access: Como GTA VI se tornou uma isca em um ecossistema de crimes cibernéticos",
+      "summary": "Os cibercriminosos estão explorando o interesse no GTA VI para distribuir infostealers, roubar informações de pagamento e implantar malware de acesso remoto. Flare examina o ecossistema do crime cibernético em torno do lançamento do jogo e como PCs de jogos co",
+      "category": "VULNERABILIDADES",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
+      "published": "2026-12-07T15:00:10+00:00",
+      "image": ""
+    },
+    {
+      "title": "O hack do DoorDash supostamente expôs 274 milhões de endereços de e-mail",
+      "summary": "O serviço de notificação de violação Have I Been Pwned (HIBP) recebeu 274 milhões de endereços de e-mail exclusivos, supostamente obtidos no hack do DoorDash divulgado na semana passada. [...]",
+      "category": "INCIDENTES",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
+      "published": "2026-12-07T14:51:42+00:00",
+      "image": ""
+    },
+    {
+      "title": "Method Security atinge avaliação de US$ 1,4 bilhão com US$ 140 milhões da Série B",
+      "summary": "A empresa expandirá suas equipes de engenharia e implantação para alcançar mais organizações financeiras e de segurança nacional nos EUA. A postagem Segurança do método atinge avaliação de US$ 1,4 bilhão com US$ 140 milhões da Série B apareceu pela primeira ve",
+      "category": "DEFESA",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/method-security-hits-1-4-billion-valuation-with-140-million-series-b/",
+      "published": "2026-12-07T14:26:42+00:00",
+      "image": ""
+    },
+    {
+      "title": "A lacuna de detecção que os invasores orientados por IA estão explorando – e como fechá-la",
+      "summary": "Os invasores que usam IA só precisam mudar uma coisa para vencer uma detecção de estágio único. Um AI SOC é tão eficaz quanto as detecções que o alimentam. Quando essas detecções se concentram em indicadores isolados, os invasores podem mudar de tática no meio",
+      "category": "VULNERABILIDADES",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
+      "published": "2026-12-07T13:44:30+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh0PyV8CzHCdsTgltTbFWUYy01XEdrjljyPdYeJQG8BVv2ZnEBkn85mWzNSj3eOiq0drLMAa7mn_saamUunocuEqTAhtDZJf8T1MTDHz2XRno3WZDXUk4n7QiMU3fKb8Sseuimm9sPIEw0nT1Qpidicy0zBCjuNb0Z90PESxgXpal7WLoqehyajexZsQps/s1600/core.jpg"
+    },
+    {
+      "title": "A lacuna de detecção que os invasores orientados por IA estão explorando - e como fechá-la - The Hacker News",
+      "summary": "A lacuna de detecção que os invasores orientados por IA estão explorando – e como fechá-la The Hacker News",
+      "category": "VULNERABILIDADES",
+      "source": "The Hacker News",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQY3VRZkRUbDhhOWRCbXJzMC1IaE9NN2RlSFNIZ2RfcVFqSi1VVzBITVcyZWNLRjlsbFJtRnBPMDVteno2SHlQNDA1N0VpYkN1M21vWk9NZzkxSmpBWmVLOHIxeWYxX1djSEhWclZFLWtuVndwRlh6ZU9yQkViZVFqU25n?oc=5",
+      "published": "2026-12-07T13:44:00+00:00",
+      "image": ""
+    },
+    {
+      "title": "DOJ descreve como os promotores avaliarão as salvaguardas corporativas de IA",
+      "summary": "Os promotores avaliarão os controles de acesso de IA, riscos de terceiros, retenção de registros e testes de segurança ao julgar os programas de conformidade. A postagem DOJ descreve como os promotores avaliarão as salvaguardas corporativas de IA apareceu pela",
       "category": "CLOUD & IA",
       "source": "SecurityWeek",
       "url": "https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/",
       "published": "2026-12-07T13:25:47+00:00",
       "image": ""
-    },
-    {
-      "title": "US Power Giant NRG Reveals Customer Data Theft",
-      "summary": "Notícia de cibersegurança publicada pela fonte original. Acesse o link para consultar os detalhes técnicos.",
-      "category": "AMEAÇAS",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/",
-      "published": "2026-12-07T12:49:10+00:00",
-      "image": ""
-    },
-    {
-      "title": "TeamViewer urges customers to patch max severity RCE chain",
-      "summary": "Notícia de cibersegurança publicada pela fonte original. Acesse o link para consultar os detalhes técnicos.",
-      "category": "VULNERABILIDADES",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
-      "published": "2026-12-07T12:21:42+00:00",
-      "image": ""
-    },
-    {
-      "title": "Mixpanel Resets Credentials in Response to Cyberattack",
-      "summary": "Notícia de cibersegurança publicada pela fonte original. Acesse o link para consultar os detalhes técnicos.",
-      "category": "VULNERABILIDADES",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/",
-      "published": "2026-12-07T12:00:38+00:00",
-      "image": ""
-    },
-    {
-      "title": "NRG Energy discloses data breach exposing customer information",
-      "summary": "Notícia de cibersegurança publicada pela fonte original. Acesse o link para consultar os detalhes técnicos.",
-      "category": "INCIDENTES",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
-      "published": "2026-12-07T11:18:27+00:00",
-      "image": ""
-    },
-    {
-      "title": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
-      "summary": "Notícia de cibersegurança publicada pela fonte original. Acesse o link para consultar os detalhes técnicos.",
-      "category": "VULNERABILIDADES",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/",
-      "published": "2026-12-07T11:03:36+00:00",
-      "image": ""
-    },
-    {
-      "title": "Critical PingIDM Vulnerabilities Exploited in Attacks",
-      "summary": "Notícia de cibersegurança publicada pela fonte original. Acesse o link para consultar os detalhes técnicos.",
-      "category": "VULNERABILIDADES",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/",
-      "published": "2026-12-07T10:49:47+00:00",
-      "image": ""
-    },
-    {
-      "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
-      "summary": "Notícia de cibersegurança publicada pela fonte original. Acesse o link para consultar os detalhes técnicos.",
-      "category": "CLOUD & IA",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/",
-      "published": "2026-12-07T09:35:00+00:00",
-      "image": ""
-    },
-    {
-      "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256 - SecurityWeek",
-      "summary": "Notícia de cibersegurança publicada pela fonte original. Acesse o link para consultar os detalhes técnicos.",
-      "category": "DEFESA",
-      "source": "SecurityWeek",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZHJkS2k4YmlQZDhZUDRfZnItYjJxNk1nNEduTEtxTnB4ekJaTER5Z2dhVmdQVGtTb09Ja0ZfZVZ2dGVKTXpZREV1cVUtY2JOZHpnaGp4NFVlZHJIaVFJa3RHOWlTX2JkdHRPdnFJV2Z3NWh3VTZXSnhDbGxqaHJ4QmRfSHE5cU02MHhuRkVHOGNBYmotTUMzd0xkb1NLLWw4SkJJeDIxSzZ2Y0HSAbABQVVfeXFMTVpMNDhKV1hCOWNLdnZyQ3EzVU16UG9HRi1VSGVSblotY3llY3ptOEN5NWJIcy0wQjBuU0hIMS1OU0hXSllQR2JBXzZXVXpBWHpFdnhNbXRjRVlyQ2p6b0MxcTcwdGUtaTNMaXRwRlNSQ09ZMk1rNjhIZzhrZHRfZ0VxR3FRdmhScmdobUtOdnJVSVJ3anROMF9JTnpxOHE1ajBFZDVGQlN2YlozOUZXOVY?oc=5",
-      "published": "2026-12-07T09:35:00+00:00",
-      "image": ""
-    },
-    {
-      "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
-      "summary": "Notícia de cibersegurança publicada pela fonte original. Acesse o link para consultar os detalhes técnicos.",
-      "category": "VULNERABILIDADES",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
-      "published": "2026-12-07T09:34:17+00:00",
-      "image": ""
-    },
-    {
-      "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
-      "summary": "Notícia de cibersegurança publicada pela fonte original. Acesse o link para consultar os detalhes técnicos.",
-      "category": "VULNERABILIDADES",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
-      "published": "2026-12-07T08:30:41+00:00",
-      "image": ""
-    },
-    {
-      "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
-      "summary": "Notícia de cibersegurança publicada pela fonte original. Acesse o link para consultar os detalhes técnicos.",
-      "category": "VULNERABILIDADES",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
-      "published": "2026-12-07T08:28:10+00:00",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghuJ3_xcf3JYVrqvVeZqgForrAV6X3qySPWBEL3Co1WYf1WlVqkqjddhLZGiao2QJxMgHVtKyoRpckZfXDGB2Yo3j8u0PXmJ5eKQ71CnGbmW7L0UA5E_wq6o06ByIbAHkU0ikGZIJSCWsSnTQ8O8xUNxR7DJw6_uTJ0DXtp1Mm4MfoGC-b9e5sW_EJbhBm/s1600/badnews.png"
-    },
-    {
-      "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor - The Hacker News",
-      "summary": "Notícia de cibersegurança publicada pela fonte original. Acesse o link para consultar os detalhes técnicos.",
-      "category": "VULNERABILIDADES",
-      "source": "The Hacker News",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5yOGt6VE9JbGF1Sm80eVNJcXZfX0hwY0wza2hUV0VSMmRaMG1ub21sWXI5bzBleWQyWTcyZjMyZGdMalV4akMzX1JMYkQydm9zQVFub0lNaW1BbnpOMWktdFdsbTlZVFVSUHJrc2dKT2gtc0xsUmc?oc=5",
-      "published": "2026-12-07T08:28:00+00:00",
-      "image": ""
-    },
-    {
-      "title": "Microsoft Warns of Exploited Exchange Zero-Day",
-      "summary": "Notícia de cibersegurança publicada pela fonte original. Acesse o link para consultar os detalhes técnicos.",
-      "category": "VULNERABILIDADES",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
-      "published": "2026-12-07T07:48:45+00:00",
-      "image": ""
-    },
-    {
-      "title": "Microsoft Warns of Exploited Exchange Zero-Day - SecurityWeek",
-      "summary": "Notícia de cibersegurança publicada pela fonte original. Acesse o link para consultar os detalhes técnicos.",
-      "category": "VULNERABILIDADES",
-      "source": "SecurityWeek",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQ3Z0QWxWcTJIOHhDZlc2NmhjN2o1SFAwMDc0WVpiWnJCNmdCQkZid0RrTlVjSmR6VkFHcExPZ29iTUI5aVhBWEx1cjNPeU83WVU1TkREZGh6OGx5Q1pjaTdvaXpuZ0NMQlN3TUoycTdKSW01d19UYVBWTkhJV214S29n0gGHAUFVX3lxTE5EOFNPMkZpeGFuT3Zqc2xlMUk3Nko0T0hxR0VKQmI1ZTdIVXdvaXdlRzBobkh4QjFKWUNlaVp0cWVzLXZCdlVoWnBweUhlTzVWQkZVejZWUlA5dl9fWnBscHQxRFhZODRxN21yWUplb1lOdVo5cWV5ZldNYS1Sc0plMWJQVTU0NA?oc=5",
-      "published": "2026-12-07T07:48:45+00:00",
-      "image": ""
-    },
-    {
-      "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
-      "summary": "Notícia de cibersegurança publicada pela fonte original. Acesse o link para consultar os detalhes técnicos.",
-      "category": "VULNERABILIDADES",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
-      "published": "2026-12-07T06:16:21+00:00",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg_Eq9Ew2YqiEzlAQzBjw3HO7SngSnxPAorkq_1QmyCzeZ3hMCAQ-OLRPRfkEBQ2nInb_IBXk58jNLTlW5Pf9r0APVnU2YOMQQcAf9RfGzntBrvf0aNw7fzsH1gSQxgpe41-bjtN1dcrSCugj9iFVICrl5PiGpsgYW0LH7kEyTjIisL9fPxy5IwrsLUjiE/s1600/ms-0day.jpg"
-    },
-    {
-      "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available - The Hacker News",
-      "summary": "Notícia de cibersegurança publicada pela fonte original. Acesse o link para consultar os detalhes técnicos.",
-      "category": "VULNERABILIDADES",
-      "source": "The Hacker News",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5yZDc5VjVwZXlWaTQ2MGNnck1OQXVnZ1paNldFa0EwQjdLM0w3UFB6Yng2Y0pJX0FLQ1pGZTVCc21OMW41VmU2b0pZNF8xSmY5elAzQnZsYXNNN09pUlAya19BenlZVlRSZUhFUzA0Qk5aRWYzcG1VQnJPM1diYlk?oc=5",
-      "published": "2026-12-07T06:16:00+00:00",
-      "image": ""
-    },
-    {
-      "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
-      "summary": "Notícia de cibersegurança publicada pela fonte original. Acesse o link para consultar os detalhes técnicos.",
-      "category": "VULNERABILIDADES",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
-      "published": "2026-12-07T05:42:14+00:00",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhEOYtA9hgpCmluUuNpVZ1BvJGwDA-6RvMxtB9yUlKuFOVFkESHPVODpLSzMc0fGdKn8jO_xLj9s2xEesqlboju6QJoEohooEYPa-XUMLxYKCc11cAcF7NI19mtmIgjvGvwZiKT632uTbWMoDAOS14dYWjyMR_f20yawooClO456GvIuxYFSKZphr3pfIiH/s1600/apache-submarine.png"
     }
   ]
 }
