@@ -1,166 +1,166 @@
 {
-  "updated_at": "2026-12-09T05:56:12.061628+00:00",
+  "updated_at": "2026-12-09T21:20:26.667355+00:00",
   "items": [
     {
-      "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
-      "summary": "Notícia de cibersegurança publicada pela fonte original. Acesse o link para consultar os detalhes técnicos.",
+      "title": "A violação do host bare metal Latitude.sh levou a hacks no servidor do cliente",
+      "summary": "O provedor de infraestrutura em nuvem Latitude.sh foi atingido por um ataque cibernético que causou interrupção do serviço na plataforma de gerenciamento e nas máquinas virtuais. [...]",
       "category": "INCIDENTES",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
+      "published": "2026-12-09T20:57:15+00:00",
+      "image": ""
+    },
+    {
+      "title": "Código aberto da nova habilidade de auditoria de segurança: construída a partir dos bugs que encontramos e daqueles que perdemos",
+      "summary": "Nossa habilidade de auditoria de segurança de código aberto tem uma nova versão. Ele encontra bugs que outras ferramentas de código aberto não percebem, é executado em qualquer modelo de fronteira moderno e é construído a partir de tudo o que aprendemos para e",
+      "category": "DEFESA",
+      "source": "Cloudflare Security",
+      "url": "https://blog.cloudflare.com/new-security-audit-skill/",
+      "published": "2026-12-09T20:27:24+00:00",
+      "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9E1GHQPFS2YHCMV16098QJY.png"
+    },
+    {
+      "title": "Ataques ClickFix instalam agente OpenCode AI para roubar dados da vítima",
+      "summary": "Uma campanha ClickFix direcionada a usuários de criptomoedas abusa do aplicativo OpenCode legítimo para fornecer instruções maliciosas a agentes de IA por meio de scripts instalados em sistemas Windows comprometidos. [...]",
+      "category": "INCIDENTES",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
+      "published": "2026-12-09T20:11:08+00:00",
+      "image": ""
+    },
+    {
+      "title": "Hackers Caspian Raven ligados à Rússia visam 36 entidades em campanha de espionagem cibernética",
+      "summary": "Pesquisadores de segurança cibernética divulgaram detalhes de uma campanha de espionagem cibernética visando organizações de energia, defesa, governo e aviação em toda a Ásia Central e no Cáucaso. A atividade, monitorizada pela Check Point Research (CPR) sob o",
+      "category": "DEFESA",
       "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
-      "published": "2026-12-09T04:52:38+00:00",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg7px50tsNerWBUgmLDiw8AP4DtPWXFoeoYqtSe50GO7I7pmrlV5vC5NXyf63OLq4aXX1O9jjzV5hcTw-ID6L7xAfJRijOQAQfEscd0NUL8ZSaeu_Gl3CLS36kMQz21ju8ewE8DBy0-AyCiOjyTNyToPfiWX4AjtsIwEnnBZcHmQY3nh5EOhYnK3bvlG3U/s1600/claude-ai.png"
+      "url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
+      "published": "2026-12-09T17:28:54+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjmoXesenWihUnB8-2Psb66QUlnuKoaTj6aSZcdRZ7EmioPPSGqW5drJl3JLRbM1jU5j1y1AfS71DZA4xwlcHP84fD7xatyL5U0E_VO1UMF4hR5wV_kvxwxKhQFGdAwfl5ngcuKfGw5PjizO6DU5bHkr8kpGjjfAocTw70EUhJ1Pt5sLccIXOWODvVPwpru/s1600/raven.jpg"
     },
     {
-      "title": "South Korea, Singapore, Hong Kong Scramble Following Financial Breaches",
-      "summary": "Notícia de cibersegurança publicada pela fonte original. Acesse o link para consultar os detalhes técnicos.",
+      "title": "Hackers Caspian Raven ligados à Rússia visam 36 entidades em campanha de espionagem cibernética - The Hacker News",
+      "summary": "Hackers Caspian Raven ligados à Rússia visam 36 entidades em campanha de espionagem cibernética The Hacker News",
+      "category": "DEFESA",
+      "source": "The Hacker News",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8tQ195bm1IRFY3YllIeksycTBtR1c0MVl3dGpxNElLSEtkejdIa29wbFRBZ2gxZXpRR3hsSTZ0TER4VGF6RVZkTThOWC1LMDJTcy1OX1Z2NlFlWWd1ZGxBRDJqX2VsdG4xampjS3FtV1J4cU5Sb3NNN1AwVWpFLTg?oc=5",
+      "published": "2026-12-09T17:28:00+00:00",
+      "image": ""
+    },
+    {
+      "title": "Ataque de IA ‘Dolos’ esconde instruções maliciosas em imagens",
+      "summary": "O vetor de ameaça esteganográfico representa a próxima fase ofuscada de ataques do tipo injeção imediata que podem inviabilizar os agentes de IA.",
       "category": "AMEAÇAS",
       "source": "Dark Reading",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches",
-      "published": "2026-12-09T02:00:00+00:00",
-      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf9a31e03506d8e24/682cf11744afb6bd8a3b90a5/asia-night-lights-kmls-shutterstock.jpg?width=720&quality=80&disable=upscale"
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images",
+      "published": "2026-12-09T16:58:35+00:00",
+      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltef09da4381758fc0/6b1959446aff0b4affc02b37/rogue_AO_bot_Chris_Light_Alamy.png?width=720&quality=80&disable=upscale"
     },
     {
-      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
-      "summary": "Notícia de cibersegurança publicada pela fonte original. Acesse o link para consultar os detalhes técnicos.",
+      "title": "A falha IIS2Bleed do Windows permite que hackers roubem chaves ASP.NET e obtenham RCE",
+      "summary": "Uma nova vulnerabilidade chamada IIS2Bleed (CVE-2026-145705) no Microsoft Windows permite que invasores remotos não autenticados leiam a memória do servidor e roubem dados confidenciais, levando potencialmente à execução remota de código (RCE) sob certas confi",
       "category": "VULNERABILIDADES",
-      "source": "KrebsOnSecurity",
-      "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
-      "published": "2026-12-09T00:42:14+00:00",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
+      "published": "2026-12-09T15:52:58+00:00",
       "image": ""
     },
     {
-      "title": "Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes",
-      "summary": "Notícia de cibersegurança publicada pela fonte original. Acesse o link para consultar os detalhes técnicos.",
-      "category": "VULNERABILIDADES",
+      "title": "Bug do Linux permite escape do Sandbox em Claude Cowork",
+      "summary": "Seu agente de IA pode ser tão útil para um invasor quanto para você, permitindo que ele execute códigos silenciosamente em sua máquina enquanto você não está olhando.",
+      "category": "INCIDENTES",
       "source": "Dark Reading",
-      "url": "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes",
-      "published": "2026-12-08T22:35:06+00:00",
-      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt09633e78c3468188/6b18793b03909e1724e67e09/bugs_TSViPhoto_shutterstock.jpg?width=720&quality=80&disable=upscale"
+      "url": "https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork",
+      "published": "2026-12-09T15:41:45+00:00",
+      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt17f350586c47015e/6b08dd2ca1bdf122378f3672/Sandbox_escape-Paha_L-Getty.jpg?width=720&quality=80&disable=upscale"
     },
     {
-      "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
-      "summary": "Notícia de cibersegurança publicada pela fonte original. Acesse o link para consultar os detalhes técnicos.",
-      "category": "AMEAÇAS",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
-      "published": "2026-12-08T22:26:09+00:00",
-      "image": ""
-    },
-    {
-      "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
-      "summary": "Notícia de cibersegurança publicada pela fonte original. Acesse o link para consultar os detalhes técnicos.",
+      "title": "O que os ataques de engenharia social em 2026 nos ensinaram sobre segurança de identidade",
+      "summary": "Os ataques de engenharia social em 2026 expuseram fraquezas na verificação da identidade dos funcionários, desde a falsificação de identidade do suporte de TI até ao recrutamento fraudulento. A Specops Software examina as lições desses ataques e como as organi",
       "category": "INCIDENTES",
       "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
-      "published": "2026-12-08T21:55:55+00:00",
+      "url": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
+      "published": "2026-12-09T15:01:11+00:00",
       "image": ""
     },
     {
-      "title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "summary": "Notícia de cibersegurança publicada pela fonte original. Acesse o link para consultar os detalhes técnicos.",
+      "title": "Falha na glibc de 26 anos pode permitir que invasores locais aumentem privilégios no Ubuntu e no Debian",
+      "summary": "Uma falha na Biblioteca GNU C (glibc) que existe desde novembro de 2000 poderia permitir que um invasor local ganhasse privilégios elevados através de programas setuid, divulgaram ontem os mantenedores da biblioteca. A glibc vem com as principais distribuições",
       "category": "VULNERABILIDADES",
-      "source": "Cisco Talos",
-      "url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "published": "2026-12-08T21:47:53+00:00",
-      "image": "https://storage.ghost.io/c/af/a0/afa04ee3-414f-4481-8d23-7e7c146f192e/content/images/2026/12/patch_tuesday.png"
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+      "published": "2026-12-09T14:54:01+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiJAhYLzBQVYDWFr8f2uJpzJcTiruzZ3BmpluViBYqkJESxSsMtOVTPiJURZ9YIMVctlztWFsd_RkoSJrmsnrkZHjuG4H7BBBKCfXyFSrC31fl_nqkNxhadRQK2Ss082peYqDiQ_7t4yDTOQhutZZ69gX7SwdCksTPjlPssqVIW4txMDEHChYDx8H-WLabN/s1600/ubuntu-bug.jpg"
     },
     {
-      "title": "Insecure, Vibe-Coded MCP Servers Are Jeopardizing the AI Ecosystem",
-      "summary": "Notícia de cibersegurança publicada pela fonte original. Acesse o link para consultar os detalhes técnicos.",
+      "title": "Novo malware TURNTAG altera configurações de alarme e segurança em PLCs Rockwell expostos à Internet",
+      "summary": "Pesquisadores de segurança cibernética divulgaram detalhes do décimo malware focado em Sistemas de Controle Industrial (ICS) que foi usado para atingir controladores lógicos programáveis ​​(PLCs) da Rockwell Automation expostos à Internet em locais de água, ág",
       "category": "AMEAÇAS",
-      "source": "Dark Reading",
-      "url": "https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem",
-      "published": "2026-12-08T21:38:32+00:00",
-      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt1de639cb6b7e8ba2/6b185e3725d1960360cfa7b2/mcp-Narong_Rammanee-Getty-2300887422.jpg?width=720&quality=80&disable=upscale"
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
+      "published": "2026-12-09T14:27:04+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhUG_xek8cCnr0nRLa3qwv5EKQmanyB_EOG4_RJjR_3pI_E41GcX2bvJT7pa-kXmVKoKzqqNFJMSJwFKQnOWGVjecff5PEM9B155SILVVCYoYClQSY9EIWrQCOogLExIIIUDKzo88jeFyQopzxdp_8y7WrcHqK2Kd9uOzojphhLZ4Mkqg5zO7SCaxuQ_nVN/s1600/rockwell.jpg"
     },
     {
-      "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
-      "summary": "Notícia de cibersegurança publicada pela fonte original. Acesse o link para consultar os detalhes técnicos.",
-      "category": "INCIDENTES",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
-      "published": "2026-12-08T20:55:48+00:00",
-      "image": ""
-    },
-    {
-      "title": "Microsoft releases Windows 10 KB5134642 extended security update",
-      "summary": "Notícia de cibersegurança publicada pela fonte original. Acesse o link para consultar os detalhes técnicos.",
-      "category": "VULNERABILIDADES",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",
-      "published": "2026-12-08T19:55:16+00:00",
-      "image": ""
-    },
-    {
-      "title": "Texas Workforce Commission down for days amid account hijack reports",
-      "summary": "Notícia de cibersegurança publicada pela fonte original. Acesse o link para consultar os detalhes técnicos.",
-      "category": "INCIDENTES",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
-      "published": "2026-12-08T19:34:56+00:00",
-      "image": ""
-    },
-    {
-      "title": "ClickFix campaign targets crypto users with AI coding agent",
-      "summary": "Notícia de cibersegurança publicada pela fonte original. Acesse o link para consultar os detalhes técnicos.",
+      "title": "Novo malware TURNTAG altera configurações de alarme e segurança em PLCs Rockwell expostos à Internet - The Hacker News",
+      "summary": "Novo malware TURNTAG altera configurações de alarme e segurança em PLCs Rockwell expostos à Internet The Hacker News",
       "category": "AMEAÇAS",
-      "source": "Microsoft Security",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
-      "published": "2026-12-08T19:31:32+00:00",
+      "source": "The Hacker News",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSDZabFAyNk9RbmN5LXZuZ3FiQmlvV2pjU0V1aFh6WXJwY2xpYkVNZGdLMEotV2NMaUxEclY0bXExVE5sZzZUQmZmT25GakdRamtCOENjNDY0a3VRb2RPdFFSWXBjZjlCWlh1N05qaHZZZkxuVjgyWEpQcmlGSFZSTg?oc=5",
+      "published": "2026-12-09T14:27:00+00:00",
       "image": ""
     },
     {
-      "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
-      "summary": "Notícia de cibersegurança publicada pela fonte original. Acesse o link para consultar os detalhes técnicos.",
-      "category": "VULNERABILIDADES",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
-      "published": "2026-12-08T19:03:53+00:00",
-      "image": ""
-    },
-    {
-      "title": "Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day",
-      "summary": "Notícia de cibersegurança publicada pela fonte original. Acesse o link para consultar os detalhes técnicos.",
+      "title": "Hackers têm como alvo o Ivanti ITSM um dia depois que a falha de gravidade máxima vem à tona",
+      "summary": "Um honeypot capturou uma tentativa de exploração do Ivanti ITSM um dia após a divulgação de uma falha no CVSS 10, mas o bug alvo ainda não está claro. A postagem Hackers visam o Ivanti ITSM um dia depois que uma falha de gravidade máxima vem à tona apareceu pe",
       "category": "VULNERABILIDADES",
       "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/",
-      "published": "2026-12-08T18:58:50+00:00",
+      "url": "https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/",
+      "published": "2026-12-09T14:23:45+00:00",
       "image": ""
     },
     {
-      "title": "New macOS malware hides remote access behind virtual display",
-      "summary": "Notícia de cibersegurança publicada pela fonte original. Acesse o link para consultar os detalhes técnicos.",
-      "category": "AMEAÇAS",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
-      "published": "2026-12-08T18:55:03+00:00",
+      "title": "Austrália após violação de dados impacta 5,3 milhões de pessoas",
+      "summary": "Os hackers acessaram informações pessoais, de contato e de emprego, mas nenhum detalhe bancário ou de cartão de crédito. A postagem A violação de dados pós-Austrália impacta 5,3 milhões de pessoas apareceu pela primeira vez na SecurityWeek.",
+      "category": "INCIDENTES",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/",
+      "published": "2026-12-09T13:59:31+00:00",
       "image": ""
     },
     {
-      "title": "Windows 11 KB5135566 & KB5131087 cumulative updates released",
-      "summary": "Notícia de cibersegurança publicada pela fonte original. Acesse o link para consultar os detalhes técnicos.",
+      "title": "ICS Patch Tuesday: Siemens e Schneider encerram o ano",
+      "summary": "A Siemens e a Schneider Electric publicaram mais de uma dúzia de comunicados no Patch Tuesday de dezembro, com algumas falhas da Siemens ainda não corrigidas. O post Patch ICS terça-feira: Siemens e Schneider fecham o ano apareceu pela primeira vez na Security",
+      "category": "VULNERABILIDADES",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/ics-patch-tuesday-siemens-schneider-close-out-the-year/",
+      "published": "2026-12-09T13:39:14+00:00",
+      "image": ""
+    },
+    {
+      "title": "Licenças do Cobalt Strike revogadas após misterioso incidente de segurança do Fortra",
+      "summary": "O incidente, que Fortra descreve como impulsionado pela IA, também o forçou a colocar offline os serviços de segurança de e-mail e proteção de marca. A postagem Licenças do Cobalt Strike revogadas após o misterioso incidente de segurança do Fortra apareceu pel",
+      "category": "INCIDENTES",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/cobalt-strike-licenses-revoked-after-mysterious-fortra-security-incident/",
+      "published": "2026-12-09T12:41:11+00:00",
+      "image": ""
+    },
+    {
+      "title": "Pesquisadores encadeiam quatro falhas do gVisor para escapar da sandbox do contêiner e obter raiz do host",
+      "summary": "Quatro vulnerabilidades no gVisor, a sandbox de código aberto criada pelo Google para executar código não confiável, permitem que uma imagem de contêiner maliciosa se espalhe e execute código como root na máquina host, disseram ontem pesquisadores da plataform",
+      "category": "VULNERABILIDADES",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
+      "published": "2026-12-09T12:40:00+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjEIDqDM_F-ixzp2nhqoBKHKpT8rg5ZQKWtKlPoswDRnKRHj-TX4RC8sWSjQwSSowonNJ6M_G8hqFAxLxjrA2tQXC8-SJjEM7whzfT5GJSYGganDy7yX_KB6rg4GA6ccn1YFq1G2V-06rebTE3_aZZ0ky64GzP0aTXsW7z44nzTFER5xNGfTEDlMS0eZ8Y/s1600/gvisor.jpg"
+    },
+    {
+      "title": "Microsoft resolve problemas do SQL Server causados ​​por atualizações do Windows",
+      "summary": "A Microsoft corrigiu um problema conhecido que desencadeia problemas de desempenho e estabilidade do SQL Server após a instalação de atualizações do Windows lançadas desde o Patch Tuesday de outubro de 2026. [...]",
       "category": "VULNERABILIDADES",
       "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/",
-      "published": "2026-12-08T18:41:02+00:00",
-      "image": ""
-    },
-    {
-      "title": "Ready, Set, Remediate! Lessons From the Outlook Outage & Beyond",
-      "summary": "Notícia de cibersegurança publicada pela fonte original. Acesse o link para consultar os detalhes técnicos.",
-      "category": "DEFESA",
-      "source": "Dark Reading",
-      "url": "https://www.darkreading.com/cybersecurity-operations/lessons-outlook-outage-remediate-fast",
-      "published": "2026-12-08T18:37:33+00:00",
-      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt060c97e18423cbde/6b107a17ec3e300b721ec923/GettyImages-2302605313.jpg?width=720&quality=80&disable=upscale"
-    },
-    {
-      "title": "Nestlé investigates cyberattack claimed by two hacking groups",
-      "summary": "Notícia de cibersegurança publicada pela fonte original. Acesse o link para consultar os detalhes técnicos.",
-      "category": "INCIDENTES",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
-      "published": "2026-12-08T16:41:24+00:00",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/",
+      "published": "2026-12-09T11:56:28+00:00",
       "image": ""
     }
   ]
