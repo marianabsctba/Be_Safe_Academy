@@ -1,6 +1,105 @@
 {
-  "updated_at": "2026-12-12T02:36:41.624475+00:00",
+  "updated_at": "2026-12-12T18:32:29.257740+00:00",
   "items": [
+    {
+      "title": "A violação de dados do EVE Online expõe as identidades reais dos jogadores",
+      "summary": "A desenvolvedora islandesa de videogame Fenris Creations alerta que sofreu uma violação de dados que afetou os jogadores do EVE Online, permitindo que um agente de ameaça vincule seus personagens do jogo às suas identidades do mundo real. [...]",
+      "category": "AMEAÇAS",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+      "published": "2026-12-12T17:50:56+00:00",
+      "image": ""
+    },
+    {
+      "title": "Ataques cibernéticos alimentados por IA podem ser interrompidos por Tetris, Breakout",
+      "summary": "Os agentes de IA que conduziam avaliações de segurança de um ambiente AWS foram desviados pelos videogames, gastando tempo e recursos significativos com eles em um experimento que tentava determinar se tais distrações poderiam retardar os ataques cibernéticos ",
+      "category": "INCIDENTES",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+      "published": "2026-12-12T15:16:54+00:00",
+      "image": ""
+    },
+    {
+      "title": "Os aplicativos móveis estão na linha de frente do crime cibernético financeiro",
+      "summary": "A IA está ajudando os cibercriminosos a fazer engenharia reversa de aplicativos móveis em grande escala para descobrir credenciais, endpoints de API e oportunidades de fraude. Digital.ai examina a crescente ameaça às aplicações de serviços financeiros e por qu",
+      "category": "AMEAÇAS",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+      "published": "2026-12-12T14:10:19+00:00",
+      "image": ""
+    },
+    {
+      "title": "Ledger incentiva os usuários afetados a movimentar fundos, pois a assinatura de chaves privadas apresenta riscos de falhas em 8 aplicativos criptográficos",
+      "summary": "Uma falha nos dispositivos Ledger pode permitir que um invasor obtenha uma chave privada, uma vez que essa chave tenha assinado transações suficientes, disse ontem o fabricante da carteira de hardware. Afeta contas Taproot que enviaram bitcoin usando um aplica",
+      "category": "INCIDENTES",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+      "published": "2026-12-12T11:48:35+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhB0c1n3jza7Gj12G5r3LvSPBre5oa2CVFKTGzkEe7tDQuS7UsL5MNZgBqtm8NO4sOHS2X7QEF-Qm7SxsLS3rnVnHaMKzKS48C5kWrVzbWetJiVyBmlIFJayWiK_VeaZphL7jfJ7UOKjRq3yg3WCiSqNaO8SZpqlAQZx9je-q9eD2BvfVhroKo8i7t3DB3o/s1600/leger.png"
+    },
+    {
+      "title": "HashiCorp confirma clientes afetados pela violação do HCP Terraform, pois o serviço permanece off-line",
+      "summary": "Uma violação do serviço HCP Terraform da HashiCorp afetou alguns clientes, disse ontem a empresa de propriedade da IBM. Ele os chamou de “pequeno subconjunto” e disse que lhes contou diretamente. HCP Terraform é o serviço Terraform hospedado pela empresa. Ele ",
+      "category": "INCIDENTES",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+      "published": "2026-12-12T10:53:27+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjIWHRolW6VYP-ASE7_1pX5zTQyBV2aJUtmoYZudzBBODqG1Y9Bk53Z23jiwKmXiP9UN_Ax_Lj6Ip1268nELmrbKNtWurMzW-TDS97NdfVciOVgIMYvqeRBZM7h_WwUT-37iZr1d5Ewozw7zQqvUeGQUTKvfbZwmqPopbnog7m-RzCtJHLFVpQ2K-i-T3Y/s1600/hash-corp.jpg"
+    },
+    {
+      "title": "Hackers NemesIIS usam ARTEX AI para procurar chaves ASP.NET que possam preservar o acesso pós-patch",
+      "summary": "Os invasores que usaram a estrutura ARTEX AI procuraram chaves de máquina, credenciais de banco de dados e outros segredos em servidores que haviam invadido por meio da falha NemesIIS no ASP.NET clássico, disse a Microsoft na sexta-feira. Em um servidor, o pri",
+      "category": "VULNERABILIDADES",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+      "published": "2026-12-12T10:10:06+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiAszTB_IqzyfMVgHSOlR9ygU44T0cVQF1FfTxlisII3cdR5HBN9_Z5QY9FpRA5ZWKotKLXSbv4ewWiXE94ImiI6sTtQEfjCRtplDfMU8vNymWidJHN5xhD3lJe_DYQaDfd6i3PWbZNrAWr1AP128T_7aBoQNK8DuKN_MjgfQbsmdqKDlTjNGZc-VDEqGM/s1600/artex-iis.jpg"
+    },
+    {
+      "title": "A caça assistida por IA eleva os pagamentos de recompensas por bugs do GitHub para perto de US$ 1 milhão",
+      "summary": "A plataforma de hospedagem de código pagou mais de US$ 967.000 em recompensas por bugs desde o início do ano. A postagem Caça assistida por IA empurra pagamentos de recompensas por bugs do GitHub para perto de US$ 1 milhão apareceu pela primeira vez em Securit",
+      "category": "DEFESA",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
+      "published": "2026-12-12T10:06:50+00:00",
+      "image": ""
+    },
+    {
+      "title": "Microsoft detalha ShadowWraith Windows Backdoor que compila e executa C# na memória",
+      "summary": "Atacantes suspeitos de pertencer ao grupo de espionagem russo Turla estão usando um backdoor do Windows chamado ShadowWraith, que compila e executa código-fonte C# enviado por seus operadores na memória de uma máquina infectada, disse a Microsoft ontem. Como o",
+      "category": "AMEAÇAS",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+      "published": "2026-12-12T09:44:28+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPT7k8yS5OMgvCluVBPZJyngig97R_Z7IQBp7TV4i8pq1LoHTn9Sst6xjhFaZ8lqbCwiy8Ah3qoGB6RgSa-x1-clzr2LQXrRvuyBncnhVIGZ0d7aS0-oGKa3IVGI2zo4astoLdbOk1Zx7yaiwvm0gNmrZ7zG_ufNNT1HyhwNvRzAKBI29Y8UBOmruDiJA/s1600/windows-csharp.jpg"
+    },
+    {
+      "title": "Microsoft detalha ShadowWraith Windows Backdoor que compila e executa C# na memória – The Hacker News",
+      "summary": "Microsoft detalha ShadowWraith Windows Backdoor que compila e executa C# na memória The Hacker News",
+      "category": "DEFESA",
+      "source": "The Hacker News",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYzNUdlpmV3RBUVFpYUVkV1ZXTWlOaGt4ZG1QR3BGcXpVby1fejdfeVVoNXFXSndNV01rRjBPcnZ6OWJjc21zb0JJY0tYalUzVHlUakFoQ2hVMGpNdjBBd3lYVUloeS02Q0lBRnVhc1pVWW1FZWNwaS1DOWh4LWxMU3Nfaw?oc=5",
+      "published": "2026-12-12T09:44:00+00:00",
+      "image": ""
+    },
+    {
+      "title": "Além dos patches: protegendo sua empresa contra ataques habilitados por IA, como o ARTEX",
+      "summary": "Os invasores agora estão abusando de estruturas de testes de penetração baseadas em IA para acelerar ataques cibernéticos. ARTEX, uma estrutura de código aberto usada tanto por atores estatais quanto por cibercriminosos, pertence a uma categoria crescente cham",
+      "category": "VULNERABILIDADES",
+      "source": "Microsoft Security",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
+      "published": "2026-12-12T03:20:24+00:00",
+      "image": ""
+    },
+    {
+      "title": "Falha crítica do ‘NemesIIS’ da Microsoft sob exploração ativa – Dark Reading",
+      "summary": "Falha crítica do 'NemesIIS' da Microsoft sob exploração ativa Dark Reading",
+      "category": "VULNERABILIDADES",
+      "source": "Dark Reading",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNUc3Q0tUdzQxT2t2NVUtaHZLU3AzbXFFVVRQT1dSZWZKVG1samJJSm1zalA0Z3k2Y2p1bzdiT20taDlNZDlLOFRCMGc4MXhLQmI3WHNVSGhnREl3MXRqeWV2YVNoVDhnTDNsaGhzY0NYOTRrVHVWUGJVRk0xTklweGhhQ0psWW9uNGNIMFp2a190U2sxX2VBOGRhd1p4MXp6eS0zeF9rbw?oc=5",
+      "published": "2026-12-11T22:48:14+00:00",
+      "image": ""
+    },
     {
       "title": "Vulnerabilidades críticas do ASP.NET e IIS: exploração, mitigação e orientação da Microsoft",
       "summary": "A Microsoft está rastreando a exploração ativa de CVE-2026-142748 (ASP.NET no .NET Framework) e CVE-2026-105519 (IIS). Saiba como funcionam os ataques e como corrigi-los, investigá-los e detectá-los com o Microsoft Defender. A postagem Vulnerabilidades crítica",
@@ -62,105 +161,6 @@
       "source": "BleepingComputer",
       "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
       "published": "2026-12-11T18:20:25+00:00",
-      "image": ""
-    },
-    {
-      "title": "Falhas críticas não corrigidas da biblioteca orjson Python permitem a execução de código",
-      "summary": "Várias vulnerabilidades críticas no orjson, uma biblioteca Python popular para processamento de dados JSON, permanecem sem correção e os invasores podem explorá-las para aumentar privilégios, acessar informações confidenciais e executar código arbitrário. [...",
-      "category": "VULNERABILIDADES",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
-      "published": "2026-12-11T17:48:35+00:00",
-      "image": ""
-    },
-    {
-      "title": "FL Studio diz aos usuários ‘atualizem’ para corrigir falha de execução de código",
-      "summary": "A Image-Line está enviando um e-mail aos usuários do FL Studio para instalar uma atualização de segurança ‘importante’, corrigindo uma falha de execução de código em todas as versões do FruityLoops 2.7 até 2026.1. Abrir um arquivo de projeto .flp criado pode e",
-      "category": "DEFESA",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
-      "published": "2026-12-11T17:30:58+00:00",
-      "image": ""
-    },
-    {
-      "title": "Polícia apreende sites de ransomware Chaos, confirma link para BlackSuit",
-      "summary": "Em um comunicado de imprensa conjunto de 8 de dezembro, o Ministério Público de Oldenburg e o Departamento de Polícia Criminal do Estado da Baixa Saxônia (LKA) disseram que os investigadores continuaram monitorando a gangue de ransomware após a remoção do Blac",
-      "category": "AMEAÇAS",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
-      "published": "2026-12-11T17:09:20+00:00",
-      "image": ""
-    },
-    {
-      "title": "ShadowWraith e FrostyMorph: engenharia reversa do arsenal .NET da Secret Blizzard",
-      "summary": "Para apoiar o seu objectivo de obter acesso a longo prazo a sistemas-alvo para recolha de informações, o actor estatal russo Secret Blizzard utiliza extensivamente estruturas de espionagem personalizadas sofisticadas baseadas em .NET que incorporam arquitectur",
-      "category": "DEFESA",
-      "source": "Microsoft Security",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/",
-      "published": "2026-12-11T17:00:00+00:00",
-      "image": ""
-    },
-    {
-      "title": "Hackers exploram falha crítica do Vite para implantar Havoc via Shellcode oculto em dados químicos da bateria",
-      "summary": "Foram observados agentes de ameaças explorando uma falha crítica de segurança no Vite, uma ferramenta de construção de front-end e servidor de desenvolvimento, para fornecer um carregador de shellcode baseado em Rust projetado para implantar a estrutura de com",
-      "category": "VULNERABILIDADES",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
-      "published": "2026-12-11T16:41:37+00:00",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjHzLccaeMiFEydMi0zcLp1kFH1LYL2oJzw_RRfkejoztyiwIV68HPOBY46o3ixtGhyphenhyphenp3EUWGt8JJmFX4HZlfkBBWuIasCil4J_X7IVVSPVGx2qApUlLtgPuaVIu3wy2SMVibz_FBY_c2O_iclrSlTG7i-QHIYECES9LfpKP9mm3t2QcDnNiQEKBfYGxVzF/s1600/vite.jpg"
-    },
-    {
-      "title": "Hackers exploram falha crítica do Vite para implantar Havoc via Shellcode oculto em dados químicos da bateria - The Hacker News",
-      "summary": "Hackers exploram falha crítica do Vite para implantar Havoc via Shellcode oculto em dados químicos da bateria The Hacker News",
-      "category": "VULNERABILIDADES",
-      "source": "The Hacker News",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZDZYX2dZVVphanNvSUx1cFVWVlJGV3diMWIxVGdlNDk5QlJYbFF5OWxnWlktank3eUc1eHRUVUZmMTZITlNObTRSM2ZPcERzUGdEYVVBa3pYR1hCSXhWZUw2My01MmZjdTQzUmkwaDFpQUdEY2o1ZC1nYlEzYzRKampB?oc=5",
-      "published": "2026-12-11T16:41:00+00:00",
-      "image": ""
-    },
-    {
-      "title": "Antes do prazo: como a Cloudflare está atualizando a criptografia do seu domínio",
-      "summary": "As fraquezas criptográficas recentemente divulgadas estão impulsionando uma migração urgente para a criptografia pós-quântica, e os navegadores começarão a rejeitar chaves CA P-256 a partir de março de 2027. Veja como a Cloudflare está protegendo seus domínios",
-      "category": "CLOUD & IA",
-      "source": "Cloudflare Security",
-      "url": "https://blog.cloudflare.com/pq-your-domain/",
-      "published": "2026-12-11T15:59:41+00:00",
-      "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9GSDSWYS5EDW5H21G0WXNAJ.png"
-    },
-    {
-      "title": "Em outras notícias: Cyber ​​Command Hack, passaportes de celebridades expostos, proibição de carros chineses",
-      "summary": "Histórias dignas de nota que podem ter passado despercebidas: 3,8 milhões de pessoas apanhadas em hacks de sites de namoro cristãos, intrusão no aeroporto de Changi atinge 1,7 milhões de viajantes, malware LawfulRAT Mac. A postagem Em outras notícias: hack de ",
-      "category": "AMEAÇAS",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban/",
-      "published": "2026-12-11T15:25:18+00:00",
-      "image": ""
-    },
-    {
-      "title": "Telecom é um sistema de produção: fechando o ponto cego da segurança empresarial",
-      "summary": "As empresas investem pesadamente na segurança de endpoints, infraestrutura em nuvem e sistemas de identidade, mas as redes móveis continuam sendo um ponto cego de segurança significativo. Saiba por que as empresas precisam tratar a conectividade móvel como uma",
-      "category": "AMEAÇAS",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
-      "published": "2026-12-11T15:01:11+00:00",
-      "image": ""
-    },
-    {
-      "title": "Seu conselho conhece o orçamento de segurança cibernética. Ele conhece o tempo de recuperação?",
-      "summary": "A prevenção de ataques cibernéticos é importante. Mas os conselhos também precisam de saber o que acontece quando as defesas falham – e se a empresa pode continuar a operar enquanto os sistemas críticos recuperam. A postagem Seu conselho conhece o orçamento de",
-      "category": "INCIDENTES",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/your-board-knows-the-cybersecurity-budget-does-it-know-the-recovery-time/",
-      "published": "2026-12-11T14:15:00+00:00",
-      "image": ""
-    },
-    {
-      "title": "IBM visa negócios quânticos de US$ 30 bilhões à medida que aumenta a pressão para modernizar a criptografia",
-      "summary": "A Big Blue está expandindo suas ofertas de segurança cibernética pós-quântica à medida que os avanços na IA e na computação quântica pressionam as organizações a reformularem sua infraestrutura criptográfica. A postagem IBM visa negócios quânticos de US$ 30 bi",
-      "category": "CLOUD & IA",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption/",
-      "published": "2026-12-11T14:00:00+00:00",
       "image": ""
     }
   ]
