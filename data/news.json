@@ -1,166 +1,166 @@
 {
-  "updated_at": "2026-12-14T19:38:13.852895+00:00",
+  "updated_at": "2026-12-15T15:30:36.688597+00:00",
   "items": [
     {
-      "title": "Falha crítica do fastcore do Python não corrigida 5 meses após divulgação",
-      "summary": "Uma vulnerabilidade crítica na biblioteca Python fastcore, amplamente usada, permanece sem correção meses depois de ter sido divulgada de forma responsável ao mantenedor e o código de exploração de prova de conceito ter sido disponibilizado. [...]",
-      "category": "VULNERABILIDADES",
+      "title": "Segurança na nuvem: as credenciais podem ser alternadas, mas a confiança não",
+      "summary": "O incidente de segurança do HCP Terraform destaca os riscos de ambientes em nuvem que confiam em plataformas externas de CI/CD para emitir credenciais. A Token Security explica por que a rotação de credenciais por si só é insuficiente e como as organizações po",
+      "category": "INCIDENTES",
       "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
-      "published": "2026-12-14T19:32:22+00:00",
+      "url": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
+      "published": "2026-12-15T15:01:11+00:00",
       "image": ""
     },
     {
-      "title": "Estrutura ofensiva agente usada em ataques à cadeia de suprimentos de software que afetam centenas",
-      "summary": "Sinais de operação do agente de IA surgem no Stealer, um ladrão de credenciais fornecido por meio de um atualizador de software de diagnóstico confiável. Saiba como os padrões de nomenclatura de agente aparecem na cadeia de ataque e como detectar, conter e rec",
-      "category": "INCIDENTES",
-      "source": "Microsoft Security",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
-      "published": "2026-12-14T18:45:07+00:00",
-      "image": ""
-    },
-    {
-      "title": "Construindo para a próxima era: atualizações na política de privacidade e nos contratos de assinatura da Cloudflare",
-      "summary": "Os ataques conduzidos por IA agora ocorrem em minutos. Atualizamos nossos acordos, inclusive para esclarecer como potencializamos as defesas em tempo real e, ao mesmo tempo, mantemos intactos os compromissos de privacidade dos nossos clientes.",
-      "category": "INCIDENTES",
-      "source": "Cloudflare Security",
-      "url": "https://blog.cloudflare.com/terms-and-privacy-policy-update/",
-      "published": "2026-12-14T17:16:25+00:00",
-      "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9KZBZND6Z7KGMQ6ZZ4FAYXF.png"
-    },
-    {
-      "title": "Falha do Microsoft 365 permite que invasores falsifiquem mais de 100 marcas e ignorem a autenticação de e-mail",
-      "summary": "Os invasores se passaram por mais de 100 marcas confiáveis, incluindo GitHub, Cisco, Accenture, Hilton, American Airlines e UBS, em uma campanha maliciosa ativa que abusou do Microsoft 365 para contornar as verificações de autenticação de e-mail e chegar às ca",
+      "title": "Apple iOS 27.3 traz de volta bug de retransmissão privada do iCloud expondo endereços IP reais",
+      "summary": "A Apple reintroduziu o bug de vazamento de endereço IP do iCloud Private Relay com a versão mais recente do iOS. O fabricante do iPhone, na segunda-feira, lançou o iOS 27.3 com inúmeras correções de segurança, junto com uma Siri AI aprimorada, um aplicativo de",
       "category": "INCIDENTES",
       "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
-      "published": "2026-12-14T17:01:55+00:00",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPHNN-yaPi2Su1tbICIkeq-ommC1Gx_Uz1PVNmZYOGfx9Nrj4T1_rsxZM-klq1WFgSifWSkhSWvwGQnq3GOBGLW1bO-_yVQDothWn8QtiTdeCjqLgFEXpxBryv6jnizQ6KpWSwJNq8joN4ycnfDDTCSfPKdd5AdDaV6Dd3HyENN30xX_1xWnnz-gThMu04/s1600/gmail-spoof.jpg"
+      "url": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
+      "published": "2026-12-15T14:27:17+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiN4tkekO8jaS3jwHrsY-hNnexOc4ue0Ow8k5Na_smjVcf4yDMwdirS_EDFfX-MxwKIQDB_MmFWM7_dK-RuA4djeLOe7KWHkI2I-f8fDz70cLxwdPM0soO4t1f_RXJYdAJtzaifq186n9wJFlfGimey1BRttpNWlVAu1tcXRgzpG5Xmx8jAJdtMgaMMZiCT/s1600/apple-ips.jpg"
     },
     {
-      "title": "Falha do Microsoft 365 permite que invasores falsifiquem mais de 100 marcas e ignorem a autenticação de e-mail - The Hacker News",
-      "summary": "Falha do Microsoft 365 permite que invasores falsifiquem mais de 100 marcas e ignorem a autenticação de e-mail The Hacker News",
-      "category": "INCIDENTES",
-      "source": "The Hacker News",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdmpfZ2VGY21HLURuUFdTTUJnMG42c3c5REZEOF9NNlJtZ0JmVFAyRVZXSWxSdC1jMHZmUkhJWEF3MkVTR2YzV0kzSmNSUmFuV0tacjJsSFBqUlhJclZqcjM5MkUwYU9KWGlTYVQzeUM1SHkzcmJ2S1NUM3AwRWNYLUVGSQ?oc=5",
-      "published": "2026-12-14T17:01:00+00:00",
-      "image": ""
-    },
-    {
-      "title": "Polícia apreende mais de 300 servidores e domínios, € 3 milhões na remoção do Akira Ransomware",
-      "summary": "Uma operação internacional de aplicação da lei chamada Distopia anunciou a desmontagem da infraestrutura operada por Akira, um notório grupo de ransomware responsável por centenas de vítimas em todo o mundo e centenas de milhões de dólares em fundos extorquido",
-      "category": "AMEAÇAS",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
-      "published": "2026-12-14T16:52:05+00:00",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiy_UtJkTQoPHdqy_QF2QOaxd3BLlDIL1kEphyphenhyphenBVQUbbV_4STdFN_ThIwL47nQtkWGdYcP3mk7XIMizIJQcfiRsPu_7TUFeiY2DhSVHBNBuJZGro5zh3cbsCD7mUoISUCaJ25K2DZUQLMOUyhvtcop6XxVhg1k-Q1Z6YaHrQPrWOpQ7iV7oocgMEMBQL6Uq/s1600/akira-ransomware.jpg"
-    },
-    {
-      "title": "Polícia apreende mais de 300 servidores e domínios, € 3 milhões na remoção do Akira Ransomware - The Hacker News",
-      "summary": "Polícia apreende mais de 300 servidores e domínios, € 3 milhões na remoção do Akira Ransomware The Hacker News",
-      "category": "AMEAÇAS",
-      "source": "The Hacker News",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5VZXdLbWJ6cEc1ZlM1QjdqVFREM0RXVmhnd3BibkRhbHFsWkw4R2R3cUljbXN4S2ZZZXYyM0ZkRXc2Tkh1c3ZWdDNsal9Ed0xTQlIzMHVQYnVOdzVhSS00LUNTUWl5Mk4wR25Wc1dLR1RVc2hza3pYR2JZc2w?oc=5",
-      "published": "2026-12-14T16:52:00+00:00",
-      "image": ""
-    },
-    {
-      "title": "Akira ransomware interrompido na remoção global de 300 servidores e domínios",
-      "summary": "Uma operação internacional de aplicação da lei visando a gangue de ransomware Akira levou à prisão de um suposto membro na Romênia, à apreensão ou interrupção de mais de 300 servidores e domínios e à apreensão de mais de 3 milhões de euros em criptomoedas e mo",
-      "category": "AMEAÇAS",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
-      "published": "2026-12-14T16:36:17+00:00",
-      "image": ""
-    },
-    {
-      "title": "⚡ Recapitulação: Microsoft IIS 0-Day, spyware para iPhone, implantes de carteira criptografada, ferramentas falsas de IA e muito mais",
-      "summary": "Muitos conselhos de segurança se resumem a verificar quem lhe enviou algo. Esta semana, isso não teria ajudado muito. Os invasores usaram o quadro de avisos do próprio plug-in para espalhar código malicioso. Um serviço em nuvem solicitou a um assistente de IA ",
-      "category": "INCIDENTES",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
-      "published": "2026-12-14T15:37:39+00:00",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhkvNFKEm3jNommpAtd-LGHp60A-ZRAYYlgOHphF7h_L3PHaItWwN0x8XvybQWGewOVW0fi6qZtGkOgtOuzqsLspk8jspZfjBxfskNPJUET4dG95Y4SqAJ7IdFpRoJ4RpWvROWqNk90XfdYAt7fIAroU6sRwALdOQy3PXcCmiNsyPO_MdSQ0oSId0KkFOhr/s1600/recap-monday.jpg"
-    },
-    {
-      "title": "O backup agora é um controle de segurança: construindo a pilha MSP 2027",
-      "summary": "Os invasores de ransomware têm como alvo a infraestrutura de backup para destruir as opções de recuperação antes de criptografar os sistemas. Kaseya explica por que os MSPs devem tratar os backups como um controle de segurança central e como a integração de pr",
-      "category": "AMEAÇAS",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
-      "published": "2026-12-14T15:01:11+00:00",
-      "image": ""
-    },
-    {
-      "title": "Suspeito de operador de ransomware Kazu preso no Marrocos",
-      "summary": "Ativa desde meados de 2025, a gangue atingiu pelo menos 42 organizações em vários setores, incluindo saúde e governo. O post Suspeito de operador de ransomware Kazu preso no Marrocos apareceu pela primeira vez em SecurityWeek.",
+      "title": "Ataque cibernético deixa prateleiras vazias e interrompe compras on-line nas mercearias Woolworths da Austrália",
+      "summary": "A violação chamou a atenção em toda a Austrália e na vizinha Nova Zelândia porque ameaçava algo básico: alimentos nas prateleiras dos supermercados. A postagem Ataque cibernético deixa as prateleiras vazias e interrompe as compras on-line nas mercearias Woolwo",
       "category": "AMEAÇAS",
       "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/",
-      "published": "2026-12-14T14:27:10+00:00",
+      "url": "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/",
+      "published": "2026-12-15T13:24:51+00:00",
       "image": ""
     },
     {
-      "title": "RadNet, gigante de imagens médicas, divulga vários incidentes de segurança cibernética",
-      "summary": "A empresa observou um aumento nas tentativas de intrusão assistidas por IA, mas não atribuiu especificamente os incidentes à IA. A postagem RadNet, gigante de imagens médicas, divulga vários incidentes de segurança cibernética apareceu pela primeira vez em Sec",
+      "title": "UE sanciona hackers iranianos por ataques a refrigeradores em supermercados",
+      "summary": "A União sancionou três indivíduos e uma unidade cibernética do IRGC do Irão por ataques cibernéticos realizados em território da UE. A postagem UE sanciona hackers iranianos por ataques a geladeiras em supermercados apareceu pela primeira vez na SecurityWeek.",
       "category": "INCIDENTES",
       "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/medical-imaging-giant-radnet-discloses-multiple-cybersecurity-incidents/",
-      "published": "2026-12-14T14:20:20+00:00",
+      "url": "https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/",
+      "published": "2026-12-15T13:19:29+00:00",
       "image": ""
     },
     {
-      "title": "A falha do Microsoft 365 permitiu que hackers falsificassem mais de 100 marcas em e-mails de phishing",
-      "summary": "Os invasores enviaram mais de 10 milhões de e-mails de phishing se passando por marcas conhecidas que passaram nas verificações de autenticação de e-mail do Microsoft 365, explorando uma falha no serviço chamada SoftSeal. [...]",
-      "category": "VULNERABILIDADES",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
-      "published": "2026-12-14T14:04:56+00:00",
-      "image": ""
-    },
-    {
-      "title": "Vulnerabilidade crítica do Vite explorada antes da publicação do CVE",
-      "summary": "Rastreada como CVE-2026-140097, a falha permite que invasores não autenticados realizem a execução remota de código. A postagem Vulnerabilidade crítica do Vite explorada antes da publicação do CVE apareceu pela primeira vez na SecurityWeek.",
-      "category": "VULNERABILIDADES",
+      "title": "Ataque à cadeia de suprimentos contra fabricantes de motores impacta centenas de organizações",
+      "summary": "Usando uma estrutura ofensiva de agente, um agente de ameaça invadiu o serviço de hospedagem que a empresa usa para atualizações do SerDia. O posto Ataque à cadeia de suprimentos em fabricantes de motores impacta centenas de organizações apareceu pela primeira",
+      "category": "AMEAÇAS",
       "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/",
-      "published": "2026-12-14T13:30:05+00:00",
+      "url": "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/",
+      "published": "2026-12-15T12:54:33+00:00",
       "image": ""
     },
     {
-      "title": "Vulnerabilidade crítica do Vite explorada antes da publicação do CVE - SecurityWeek",
-      "summary": "Vulnerabilidade crítica do Vite explorada antes da publicação CVE SecurityWeek",
-      "category": "VULNERABILIDADES",
-      "source": "SecurityWeek",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYTE2TFNMTld4M2VBZEhXTDBLYW1BMFBMU3BYTldyTmEtcVNNSWxjTWVHX0phRGc5Z3NjTHlydmNTSnlPckJ5ZFJYQmdpcUk5bTh3ckstNlgyR2pfQW9mR0doRDZGQzBlNjU1b1pfcWU3ZEVEY29fZWEwVVVFSmhscWFaakw3Z1ZqcVlOaXMxdjM2RV9K0gGaAUFVX3lxTE1HcE5ic1RqZVRkQ0NSXy05d3R3VXh6OGFFMS1PZEN4dEVqSlY4N3BiSm51WUxXOUpockN3RnVYSEpkdENNVkFJMWVsR0xWNWR6MXNsYzFsZFFaU2lsUHNjN0tVSWhKY09FS0gzMEZKbl9NQVhuTVRrUEVHdGlzOUhlWWk5WFYtb3ZqQzFfbTBIWnhOcDdQYVdnTXc?oc=5",
-      "published": "2026-12-14T13:30:05+00:00",
-      "image": ""
-    },
-    {
-      "title": "Pesquisadores identificam Kryptos Logic como fornecedor de zero-days usado em ataques de spyware Predator",
-      "summary": "Kryptos Logic, uma empresa de segurança dos EUA, forneceu as explorações de dia zero que o spyware Predator da Intellexa usou para invadir telefones de pelo menos 2021 a 2024, relataram hoje o Laboratório de Segurança da Amnistia Internacional e a redação inve",
-      "category": "VULNERABILIDADES",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
-      "published": "2026-12-14T13:16:33+00:00",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgS7yDrgXqeIu1V0SougaXbCEu7-4F2Qo0QGXsQNiUETWg-uBrfQoaGGdhHYBi6UMwTmryk6w-IyUIm3G31LWMSJrE-oWSFF4uzNAecFL_6ismQlrMNLm3qmJkgJET_8xzVJyKg68xhLySfhApCKcWGJvdJd4XqY6-aC1KawAri1JJhGfW5as3_KKZOqI8/s1600/iphone-hacking.jpg"
-    },
-    {
-      "title": "Lançamento oficial do servidor Zotero MCP sequestrado para entregar malware para Windows e macOS",
-      "summary": "Os atores da ameaça comprometeram o “zotero-mcp-server”, um pacote Python usado para conectar assistentes de inteligência artificial (IA) ao Zotero, para fornecer um carregador de malware direcionado aos sistemas Windows e macOS. \"Zotero-mcp-server\" é um pacot",
+      "title": "Tendências de ameaças cibernéticas para 2026 que nenhum SOC pode se dar ao luxo de ignorar em 2027",
+      "summary": "No quarto trimestre de 2026, EvilTokens e Forg365 representavam 38,8% das detecções de phishing rastreadas nos dados do ANY.RUN. Os carregadores também ultrapassaram os infostealers nas classificações mais amplas de 2026. Para as equipes do SOC, ambas as mudan",
       "category": "AMEAÇAS",
       "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
-      "published": "2026-12-14T13:16:08+00:00",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgUQzeLXjj09vZGu-27pFPB8Epa2JaIeplYofMSTlQqVFEmmkC7h_KjMmqOIrl6rLF-qw-TEwKL__K-0eJJX79r3OyaiStqP3yecVlIeYbWDrhTVbcuWBt6VwFoTETmDhFF4jk1_tvKysEal9pSlKwjVhYnQjJMbStzV-BkyBvZSe_EJp1sd40ydiVmN8vi/s1600/zzz.jpg"
+      "url": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
+      "published": "2026-12-15T12:40:00+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDFqNC9Kdl3QdJ3v8gLFVxv9OKWRMFMqyrHuogsQ2r5QfsyalSu3QncWBPVoJDC9KZ4pFJ10KtSl99sfHkMHRIKVt0BjGbWMijAB69yox0RKzGiBEf6QQOcOQoIBEFk1fXdjOiT1EckBXuP9P7YU8qLk4yG1ovAR1uv7lLS1ycI4svNTjUKy1zo0Slhus/s1600/anyrun-cover.jpg"
     },
     {
-      "title": "Pesquisadores identificam a Kryptos Logic como fornecedora de dia zero usado em ataques de spyware Predator - The Hacker News",
-      "summary": "Pesquisadores identificam Kryptos Logic como fornecedor de zero-days usado em ataques de spyware Predator The Hacker News",
+      "title": "Suspeito de agente de IA explora falha crítica do Citrix NetScaler e rouba configurações em ataque de seis horas",
+      "summary": "Um ator de ameaça agente está explorando uma falha crítica de segurança recém-corrigida que afeta a máquina virtual de serviço (SVM) Citrix NetScaler, de acordo com a Defused Cyber. A vulnerabilidade em questão é CVE-2026-141110 (pontuação CVSS: 9,4), que perm",
       "category": "VULNERABILIDADES",
       "source": "The Hacker News",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNLVZlQ3dLYy1jYTAzRURPM1pvUUpJVXBEcUN5MTBvdXR4TTlLNDFYMGlGR3dFQTltcjJxNFFJd3FkTF9ITGNoMll4TzA5am1Fc2U5VnVmb0hkREhGUk1jX3FUVkMtWGQwamN4WHpXS2kzbXlFZjNVLUs0cjZTVjVBZUxn?oc=5",
-      "published": "2026-12-14T13:16:00+00:00",
+      "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+      "published": "2026-12-15T12:35:00+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhIkQ_05yHpWh5q61W-FsDFPB-Zk9uZzLz0EV8uSCAHygUdsdcNq0N9XYh0Ub9gg-ogcR-G5OdHKmf2Hm1HCsq7zSUS4ELZXwnpEep_i2qBfnrk0s_AC0DdYHjLlxab3bYSz34gtKHM0gWB53vPj_KJ6cx2QP6vhD5-mweSHlB5bWycb8m8622bQsa2Ns1d/s1600/citrix-ai-agents.jpg"
+    },
+    {
+      "title": "Suspeito de agente de IA explora falha crítica do Citrix NetScaler e rouba configurações em ataque de seis horas - The Hacker News",
+      "summary": "Suspeito de agente de IA explora falha crítica do Citrix NetScaler e rouba configurações em ataque de seis horas The Hacker News",
+      "category": "VULNERABILIDADES",
+      "source": "The Hacker News",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQURBdTVqMzhOVXJ3ZFZjQ1lNUjNlTUhVSXp0NWRBaEJYZUFvMWY1bGk0VThoN0tlQl84b2ZVUDhUWVhoUld0Wi16elZHcXQ0djhtVWRMdXlUc3RJM3puUGhwVG40M0x6ekpUR1g1YkZnZm5Ybzd6bFBwdXJlOU0wTw?oc=5",
+      "published": "2026-12-15T12:35:00+00:00",
+      "image": ""
+    },
+    {
+      "title": "Vulnerabilidade explorada no Chrome entre 347 corrigidas pela Apple",
+      "summary": "A maioria das falhas afeta o macOS, incluindo bugs que podem levar à execução remota de código, acesso root e desvios do Gatekeeper. O post Vulnerabilidade explorada no Chrome entre 347 corrigidas pela Apple apareceu pela primeira vez em SecurityWeek.",
+      "category": "VULNERABILIDADES",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/",
+      "published": "2026-12-15T12:28:46+00:00",
+      "image": ""
+    },
+    {
+      "title": "Webinar hoje: Testando e verificando agentes de IA",
+      "summary": "Da política à prova: por dentro do exame SOC 2 + AIUC-1 da Legora O post Webinar hoje: testando e verificando agentes de IA apareceu pela primeira vez na SecurityWeek.",
+      "category": "CLOUD & IA",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/webinar-today-testing-and-verifying-ai-agents/",
+      "published": "2026-12-15T12:00:00+00:00",
+      "image": ""
+    },
+    {
+      "title": "Empresa de segurança dos EUA acusada de armar o Predator Spyware Maker com Zero-Days",
+      "summary": "A Kryptos Logic supostamente continuou fornecendo exploits para a Intellexa mesmo depois que o fabricante de spyware foi colocado na lista negra do governo dos EUA. A postagem Empresa de segurança dos EUA acusada de armar o Predator Spyware Maker com Zero-Days",
+      "category": "VULNERABILIDADES",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/",
+      "published": "2026-12-15T11:37:57+00:00",
+      "image": ""
+    },
+    {
+      "title": "Akira Ransomware interrompido, provedor de hospedagem à prova de balas preso",
+      "summary": "Os investigadores prenderam um suspeito na Roménia, apreenderam ou interromperam mais de 300 servidores e domínios e apreenderam mais de 3,2 milhões de dólares. O posto Akira Ransomware interrompido, provedor de hospedagem à prova de balas preso apareceu pela ",
+      "category": "AMEAÇAS",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/",
+      "published": "2026-12-15T11:29:22+00:00",
+      "image": ""
+    },
+    {
+      "title": "Woolworths relata perda de vendas de US$ 180 milhões após ataques cibernéticos",
+      "summary": "A gigante varejista australiana Woolworths relatou perdas de vendas de US$ 180 milhões depois que um ataque cibernético a forçou a encerrar as compras online na semana passada. [...]",
+      "category": "INCIDENTES",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
+      "published": "2026-12-15T11:14:19+00:00",
+      "image": ""
+    },
+    {
+      "title": "Segurança do desenvolvedor cidadão: por que todo desenvolvedor precisa de proteções à medida que a camada de credenciais se expande",
+      "summary": "TL;DR: O incidente com credenciais mais baratas nunca acontece: a rotação é lenta e arriscada porque ninguém tem certeza do que quebra. Capturar uma credencial conforme ela é digitada ou colada leva segundos e poupa a limpeza de todos. Seus novos desenvolvedor",
+      "category": "INCIDENTES",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
+      "published": "2026-12-15T11:00:00+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnsKgact25qvh_zA6qdji1mLMTu7wKiP2yUXgC3MATsQVa3xOo-zF2Ar1NJIuIAhu3m2mDcloGRJhyphenhyphenaSELL8rKMfYwkDyFSi44b6gKCBDpuPAnwpyymCcZiQRUgNV_n-5SQhEioyjM8nzt0ns_DEU0DtzlY2SI7GB3bqUyU0Tb8drDYfErUfoI9AuN-h4/s1600/git-main.gif"
+    },
+    {
+      "title": "Microsoft alerta sobre congelamentos e problemas de desempenho em PCs sem TPM",
+      "summary": "A Microsoft alertou os clientes na segunda-feira que os sistemas sem Trusted Platform Module (TPM) 2.0 podem enfrentar problemas de desempenho e travamentos após a instalação das atualizações de segurança de novembro de 2026. [...]",
+      "category": "DEFESA",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
+      "published": "2026-12-15T09:54:27+00:00",
+      "image": ""
+    },
+    {
+      "title": "Worm autopropagável explora falha crítica do ASP.NET RCE para infectar servidores Microsoft IIS",
+      "summary": "Pesquisadores de segurança cibernética divulgaram detalhes de um worm que se espalha automaticamente e que explora a falha crítica do Microsoft ASP.NET recém-corrigida para violar servidores vulneráveis. O worm, de acordo com a ESET, explora o CVE-2026-142748 ",
+      "category": "VULNERABILIDADES",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+      "published": "2026-12-15T09:27:30+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgOqN_QNpuJV7P9AQ-8X2mRVg0I6BYKE4PKRk8-MsE7F0Fi6Lu01hT3ivBRA5ZJpnn3q986l0qVLImEKAVLxFDVbnb3ym_soBo7tQwj5WkWGhN1kRZKBCVVYZYes1S1G0lVNxggsIqMzyWvS8u22B5zAzjBFI-uD-Kqr3V_GkF9S9svApE3mLA5Xg9gIsJZ/s1600/name.jpg"
+    },
+    {
+      "title": "Hackers automatizam a exploração do NemesIIS com malware que se espalha automaticamente",
+      "summary": "Novos ataques estão usando malware de autopropagação para procurar e explorar sistemas Microsoft IIS e ASP.NET vulneráveis ​​à vulnerabilidade crítica NemesIIS rastreada como CVE-2026-142748. [...]",
+      "category": "VULNERABILIDADES",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
+      "published": "2026-12-15T08:55:30+00:00",
+      "image": ""
+    },
+    {
+      "title": "Microsoft lança hotpatch de emergência para problemas de inicialização do Windows",
+      "summary": "A Microsoft está lançando atualizações de hotpatch de emergência para solucionar falhas de inicialização do Windows em dispositivos com atualizações de hotpatch KB5135659, KB5143587 ou KB5143900 de dezembro de 2026 instaladas. [...]",
+      "category": "VULNERABILIDADES",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/",
+      "published": "2026-12-15T08:47:51+00:00",
       "image": ""
     }
   ]
