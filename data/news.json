@@ -1,6 +1,78 @@
 {
-  "updated_at": "2026-12-17T17:59:21.333160+00:00",
+  "updated_at": "2026-12-17T22:15:48.363473+00:00",
   "items": [
+    {
+      "title": "O que perdemos: código chinês encontrado na plataforma um da Força Aérea",
+      "summary": "Neste vídeo, os editores do Dark Reading discutem algumas das notícias que não tiveram a chance de cobrir, incluindo uma grande violação na HashiCorp e um novo aviso da Microsoft sobre a segurança da IA.",
+      "category": "INCIDENTES",
+      "source": "Dark Reading",
+      "url": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
+      "published": "2026-12-17T21:30:07+00:00",
+      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltea59a46a771e84a6/6b244e6627dc720e2440b7f1/airforce-aire_images-Getty-2268044162.jpg?width=720&quality=80&disable=upscale"
+    },
+    {
+      "title": "Como o Projeto Hienas encontrou uma referência perdida no ksmbd",
+      "summary": "Os pesquisadores da Microsoft usaram o Project Hyenas para identificar e validar uma vulnerabilidade de uso após liberação no servidor SMB do kernel Linux. A postagem Como o Project Hyenas encontrou uma referência ausente no ksmbd apareceu pela primeira vez no",
+      "category": "VULNERABILIDADES",
+      "source": "Microsoft Security",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/",
+      "published": "2026-12-17T21:07:16+00:00",
+      "image": ""
+    },
+    {
+      "title": "Booking.com alerta sobre violação de terceiros que expõe dados de verificação de identidade",
+      "summary": "Booking.com está alertando sobre uma violação de dados em um provedor de serviços de verificação de identidade terceirizado que expôs informações pessoais potencialmente confidenciais, incluindo dados de documentos de identificação. [...]",
+      "category": "INCIDENTES",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+      "published": "2026-12-17T20:19:23+00:00",
+      "image": ""
+    },
+    {
+      "title": "Falha crítica no Node.js 26 JSON.parse pode permitir execução remota de código não autenticado",
+      "summary": "Uma falha crítica na função JSON.parse() incorporada no Node.js 26 permite que um invasor remoto que pode enviar JSON para um aplicativo o trave, sem necessidade de login. Uma exploração relatada de forma privada, reproduzida pela equipe de segurança do projet",
+      "category": "VULNERABILIDADES",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+      "published": "2026-12-17T19:48:21+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi25QxuaHQLVzWkPDwq2QjzHclp3M81zXrTNo72C3OTjoXe5CcTK9O5T8SboVKnrdkhLfhO-lIKaHAi-NIwAR0BmfEHP73ABs5n9HD94_3IkTrZav5N_4n1qdX22k43Ayr6oEbQ-27Dg5N7ldAfP_m9SFYEgIeO1f9quceom3QKwd_7V68MkW_IlMtyM-s/s1600/nodejs-rce.jpg"
+    },
+    {
+      "title": "Redis sofre violação de segurança expondo backups de banco de dados de clientes",
+      "summary": "A Redis divulgou um incidente de segurança no qual invasores obtiveram acesso não autorizado à sua infraestrutura de desenvolvimento e lançamento de software. [...]",
+      "category": "INCIDENTES",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+      "published": "2026-12-17T19:24:00+00:00",
+      "image": ""
+    },
+    {
+      "title": "Sirva um para nossos amigos de resposta a incidentes",
+      "summary": "Neste boletim informativo, Joe fala sobre nossa nova realidade de ataques baseados em AOF, o que podemos fazer por nossos respondentes e como manter a sanidade.",
+      "category": "INCIDENTES",
+      "source": "Cisco Talos",
+      "url": "https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/",
+      "published": "2026-12-17T19:00:00+00:00",
+      "image": "https://storage.ghost.io/c/af/a0/afa04ee3-414f-4481-8d23-7e7c146f192e/content/images/2026/12/threat_source-2.jpg"
+    },
+    {
+      "title": "ThreatsDay: sequestro de conta em 18 segundos, hacks bancários com tecnologia de IA, mais de 100 falhas críticas e mais 17 histórias",
+      "summary": "Quanto trabalho um hacker realmente tem que fazer atualmente? Menos do que você imagina. Assumir uma conta pode ser uma questão de segundos. Encontrar servidores vulneráveis ​​tornou-se um jogo de números. E a IA está ficando bastante boa em lidar com as parte",
+      "category": "AMEAÇAS",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+      "published": "2026-12-17T18:55:47+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi7Z6SCqJVoA-f_DEmWLBSgke6Yy0TZB1LtUZKK6sbZCZwkqbt64WWYWZtmt6T3aO6GQ50lATBv_VvNoQv65F0atZ-bea439drBQOPC8kQXst-19TE213F5QtDvffI6U3ZcfL-5mas0wAGoRtzHnYXPN3dEAaFhypIr-aeVsGL_SoUwF34oSy7_5kvOv-HO/s1600/recap-2026.jpg"
+    },
+    {
+      "title": "Atualizações de segurança do PHP resolvem vulnerabilidades críticas de execução de código",
+      "summary": "As novas versões do PHP resolvem cinco defeitos críticos de segurança, três problemas de alta gravidade e sete falhas de gravidade moderada. A postagem Atualizações de segurança do PHP resolvem vulnerabilidades críticas de execução de código apareceu pela prim",
+      "category": "DEFESA",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
+      "published": "2026-12-17T18:35:51+00:00",
+      "image": ""
+    },
     {
       "title": "Alemanha envia alertas de dispositivos Android para vítimas de malware Keenadu",
       "summary": "O Escritório Federal de Segurança da Informação (BSI) da Alemanha bloqueou as comunicações backdoor do Keenadu Android e está usando o próprio malware para exibir avisos pop-up aos usuários com dispositivos infectados. [...]",
@@ -90,78 +162,6 @@
       "url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
       "published": "2026-12-17T14:24:20+00:00",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRrxBEA9hTvYxOucT0dWqiUmJnPm3a-q_xhekcBU6BsK0AKmOcvFpbGHKS3b0obregRpSI6H3hvC3o40223PYbOr2vWhHG1DqSfiMoCJh-o8QS829PWYuR924PAtlkvqeC4ulfsQlXqZ30mkZVZ7D7x1t1Aox3InVVN7IpE48DqGNXgrwUzX51qZS2hjA/s1600/crypto.jpg"
-    },
-    {
-      "title": "Exploração WeChat vinculada a Candiru habilitou execução de código com zero clique no Android por meio de solicitações de amizade",
-      "summary": "Um pedido de amizade que o destinatário nunca aceitou foi suficiente para permitir que um invasor executasse código dentro do WeChat para Android assim que o alvo abrisse ou voltasse para o aplicativo. Pesquisadores do Citizen Lab da Universidade de Toronto re",
-      "category": "VULNERABILIDADES",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
-      "published": "2026-12-17T13:51:19+00:00",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgNMW-beVII0kTPHxj2akIKs61ym1efpm7LdG3nnn-2EXtRdM76IAvuwpzR0LQQU1k4dsPzLdZJ_nv4Vu-I6VeEbBibl5ZjFYzdzjYLY90Y8BryPPZJP3erA5NMLKR04VC4ePcPBfFqMtuPno5sY5ld4kh8GRzKFhvgeszob-odDUTf7AMx58xbXjluTVU/s1600/wechat-exploit.png"
-    },
-    {
-      "title": "Exploração WeChat vinculada a Candiru habilitou execução de código com zero clique no Android por meio de solicitações de amizade - The Hacker News",
-      "summary": "Exploração WeChat vinculada a Candiru habilitou execução de código com zero clique no Android por meio de solicitações de amizade The Hacker News",
-      "category": "VULNERABILIDADES",
-      "source": "The Hacker News",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdXlGS2p4ZEczaWFvbF84enQ3ck92WDJRVXNXSTdpUGFSSXVkMGhZaXB0eTJUWVRkejgycVFGc0JTenpidkJ5amtOb1o4VzVxckNaMXcwSDUxOWFXRUNndkhnWmk2YUxySlNfTUVHTTRfVUhaMkxQeGYxYk04b2N6WW53?oc=5",
-      "published": "2026-12-17T13:51:00+00:00",
-      "image": ""
-    },
-    {
-      "title": "TikTok multou US$ 2 bilhões na Europa por design viciante",
-      "summary": "A Comissão Europeia multou a TikTok num valor recorde de 1,91 mil milhões de euros (aproximadamente 2 mil milhões de dólares) por violar a Lei dos Serviços Digitais (DSA) da UE, ao não abordar a forma como o seu design viciante afeta o bem-estar dos utilizador",
-      "category": "INCIDENTES",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
-      "published": "2026-12-17T13:24:48+00:00",
-      "image": ""
-    },
-    {
-      "title": "Hackers abusam de CDNs jsDelivr e Lowe para implantar skimmers de cartão de pagamento WebRTC",
-      "summary": "Pesquisadores de segurança cibernética divulgaram detalhes de um malware skimmer baseado em WebRTC em oito sites, abusando da rede de entrega de conteúdo (CDN) jsDelivr. “Ele serve JavaScript malicioso do CDN jsDelivr genuíno, disfarçado de Vue, jQuery e Boots",
-      "category": "AMEAÇAS",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
-      "published": "2026-12-17T12:57:41+00:00",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBx2riH7NtiWVyKpZ6lKD-szk9ArDQyTRrCSPzJP2CpwGj0XXrjDioUzXrLiQr2cY4jLuZ7R8ZREAIn3HMg1BWz9ggCLvGoZO6I5qecA8hSkUTDQ1ldYTM82ZKhXgWFymF21AWRfYA4gzxY1Lqg8N0r5Hi1jxXDqbZOMYXRqBhgVKjUDPtR73j5Z5P7J0W/s1600/payment.jpg"
-    },
-    {
-      "title": "Quando os invasores se movem na velocidade da máquina: 7 previsões para a segurança cibernética em 2027",
-      "summary": "Os sistemas de IA estão cada vez melhores na detecção e exploração de falhas de software, mudando o mundo da segurança cibernética de uma forma que não via há trinta anos na indústria. Embora esta seja uma grande área de preocupação, também é tremendamente exc",
-      "category": "VULNERABILIDADES",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
-      "published": "2026-12-17T12:40:00+00:00",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj7yFWn_yGRKP4YyixH1olBlo1EqYeZ8CyGuXOl2yrNJXnGPCMXqtgYxqiaWPQv2M4KHsu2tqe13RQrIJ2lll_P7sJ9kVp3zsGpkVVTPWGJjyY5v5BQRLnZ-3DAoZ6jeAwM_MOGVEe3OZ9db74H24dXrfZ4cg69vJH-ioS_Wtb5Jc9QKmtkb333Ou4irbsp/s1600/sans-predict.png"
-    },
-    {
-      "title": "Departamento de Justiça dos EUA supostamente hackeado por meio da vulnerabilidade NemesIIS",
-      "summary": "Os hackers supostamente exploraram o NemesIIS para violar um sistema de comunicação de crise do DOJ e roubar backups de oito de seus bancos de dados. A postagem Departamento de Justiça dos EUA supostamente hackeado por meio da vulnerabilidade do NemesIIS apare",
-      "category": "VULNERABILIDADES",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/",
-      "published": "2026-12-17T12:34:51+00:00",
-      "image": ""
-    },
-    {
-      "title": "Microsoft: os usuários podem precisar reinstalar o Windows para corrigir falhas de atualização",
-      "summary": "A Microsoft afirma que os usuários podem precisar reinstalar o Windows para resolver um problema conhecido que causa falhas na instalação da atualização de segurança de dezembro de 2026. [...]",
-      "category": "DEFESA",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
-      "published": "2026-12-17T12:21:42+00:00",
-      "image": ""
-    },
-    {
-      "title": "Microsoft sinaliza exploração in-the-wild da vulnerabilidade IIS2Bleed",
-      "summary": "Rastreada como CVE-2026-145705, a falha do driver HTTP.sys permite que invasores remotos e não autenticados visualizem a memória de um processo privilegiado. A postagem Microsoft sinaliza exploração in-the-wild da vulnerabilidade IIS2Bleed apareceu pela primei",
-      "category": "VULNERABILIDADES",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
-      "published": "2026-12-17T11:53:15+00:00",
-      "image": ""
     }
   ]
 }
