@@ -1,166 +1,166 @@
 {
-  "updated_at": "2026-12-17T10:04:40.096011+00:00",
+  "updated_at": "2026-12-17T17:59:21.333160+00:00",
   "items": [
     {
-      "title": "Novo malware GhostBroker para Android usa 133 explorações para fazer root em dispositivos",
-      "summary": "Um novo malware para Android chamado GhostBroker, distribuído por meio de uma plataforma de investimento fraudulenta, está empacotando mais de 100 explorações para fazer root em dispositivos. [...]",
+      "title": "Alemanha envia alertas de dispositivos Android para vítimas de malware Keenadu",
+      "summary": "O Escritório Federal de Segurança da Informação (BSI) da Alemanha bloqueou as comunicações backdoor do Keenadu Android e está usando o próprio malware para exibir avisos pop-up aos usuários com dispositivos infectados. [...]",
+      "category": "AMEAÇAS",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+      "published": "2026-12-17T17:32:37+00:00",
+      "image": ""
+    },
+    {
+      "title": "PHP corrige duas falhas críticas de RCE no Apache mod_php",
+      "summary": "A equipe de desenvolvimento do PHP lançou atualizações de segurança para múltiplas vulnerabilidades, incluindo duas falhas críticas que podem permitir que invasores não autenticados executem código remotamente em servidores web Apache. [...]",
+      "category": "INCIDENTES",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+      "published": "2026-12-17T16:38:25+00:00",
+      "image": ""
+    },
+    {
+      "title": "FTC busca acordo de US$ 1 bilhão com Google sobre privacidade de crianças Gemini",
+      "summary": "A Comissão Federal de Comércio (FTC) está buscando um acordo de US$ 1 bilhão com o Google por acusações de violação da Regra de Proteção à Privacidade Online das Crianças (COPPA) e da Lei FTC. [...]",
+      "category": "PRIVACIDADE",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
+      "published": "2026-12-17T15:29:51+00:00",
+      "image": ""
+    },
+    {
+      "title": "Exploração NemesIIS: Do reconhecimento ao ransomware",
+      "summary": "Os ataques NemesIIS passaram do reconhecimento à implantação de ransomware, destacando os riscos de retornar servidores IIS comprometidos ao serviço. O ThreatLocker examina como as organizações podem investigar possíveis comprometimentos, verificar patches e l",
       "category": "VULNERABILIDADES",
       "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
-      "published": "2026-12-17T10:00:00+00:00",
+      "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+      "published": "2026-12-17T15:01:11+00:00",
       "image": ""
     },
     {
-      "title": "Para mim, meus administradores de PHP! Prepare-se para uma versão crítica de segurança em 17 de dezembro",
-      "summary": "O mantenedor da linguagem de programação PHP emitiu um comunicado na quarta-feira anunciando um próximo lançamento crítico de segurança. O lançamento de segurança, de acordo com a PHP Foundation, está agendado para 17 de dezembro de 2026, entre 14h e 14h30. UT",
-      "category": "DEFESA",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
-      "published": "2026-12-17T08:47:35+00:00",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhtsmXQ1QiSg8PN0mOHGkeKOT99NaZbVMYOOfHAkplGW89ERGBMYPwsc1GHVJR_tLjGemengEu5GT07M6YQ1sP1kC6aKrXclkZMzZgoYc41tZwMq769VLSkp8-R25NxjdiLIq7dXpb-6Y6q7RlWTTImnPP_F8Qdn_jBT_cf1N3-98Ufq7A9ZsX21bRbEgbz/s1600/php-score.jpg"
-    },
-    {
-      "title": "Para mim, meus administradores de PHP! Prepare-se para um lançamento crítico de segurança em 17 de dezembro - The Hacker News",
-      "summary": "Para mim, meus administradores de PHP! Prepare-se para um lançamento crítico de segurança em 17 de dezembro The Hacker News",
-      "category": "DEFESA",
-      "source": "The Hacker News",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1faHRBbFdhUnR0WmtFLWQzX0tWazFqSXhuN3E2OGU0NW9MU2h2RDZsenUyT0xjU2NsVnItUG9DRnY2Y19VU282TkZzaDV0STBtc0ZIUWdqaktjd2xQa19uMnpPdlpkSVJlTERYTWZaNU9zOVkwUGFPMDdSNkE?oc=5",
-      "published": "2026-12-17T08:47:00+00:00",
-      "image": ""
-    },
-    {
-      "title": "Hackers exploram falha crítica do Barracuda para sequestrar gateways de segurança de e-mail e apagar registros",
-      "summary": "Os invasores exploraram uma falha crítica nos dispositivos Barracuda Email Security Gateway (ESG) para obter acesso root, instalar arquivos maliciosos persistentes e remover entradas de log, disse Barracuda ontem. Os dispositivos filtram o email de uma organiz",
+      "title": "PHP corrige 5 falhas críticas, incluindo bugs de execução de comandos de décadas atrás em seu módulo Apache",
+      "summary": "A equipe de desenvolvimento do PHP corrigiu 15 falhas de segurança em todas as versões suportadas da linguagem, cinco delas classificadas como críticas. Dois dos cinco fazem parte do módulo Apache do PHP desde 2003 e 2005, de acordo com os comunicados publicad",
       "category": "VULNERABILIDADES",
       "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
-      "published": "2026-12-17T08:36:28+00:00",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEje9dG3vBGZAxqVueqx_a6oZ76LViPwb8Qg7CsqpG8TGLTKqAXSeaV3AV9FOPnkFErBW_bnZhyqidHQfrxl11XaWCmBO1a_f1B0CyQ0CVi_tcOvkKMvN-J4Hvh5TuBYl2G28jJ_2ud4LDWuhYFMwcTEchWah0tID9kPrLNVAuWEBvBI5RgNDQutrqtfq4E/s1600/Barracuda.jpg"
+      "url": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+      "published": "2026-12-17T14:55:00+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj7QWWGqVzgF1nnUysosOC70rkq1t7ofPa8FucF11EyTyp0gZjR0SnWL8nNr4wrVlVG5by0V7kLjEAjudyY9mu-3S9autb4snU0Pc3zljimFyNo6C-gkd3ntz6RoLi8-FlFlHScYQPr6N8L4idMn_5VrQO7KUGstBMxn_WE2tuEih8k-jFXVubRwQzN0ogO/s1600/php-rces.jpg"
     },
     {
-      "title": "Suspeito de grupo de hack-for-hire tem como alvo setores estratégicos do Golfo com phishing de credenciais direcionadas",
-      "summary": "Pesquisadores de segurança cibernética divulgaram detalhes de um grupo de ameaças motivadas por espionagem chamado TA393, que destaca principalmente organizações governamentais, de investimento e de energia nos Emirados Árabes Unidos e na Arábia Saudita, bem c",
-      "category": "AMEAÇAS",
+      "title": "PHP corrige 5 falhas críticas, incluindo bugs de execução de comandos de décadas atrás em seu módulo Apache - The Hacker News",
+      "summary": "PHP corrige 5 falhas críticas, incluindo bugs de execução de comandos de décadas atrás em seu módulo Apache The Hacker News",
+      "category": "VULNERABILIDADES",
       "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
-      "published": "2026-12-17T08:30:11+00:00",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNiDawotjbO0dNrkROOZvTtxqw6Lk0-QNgbfcZGJfxs5g5POipArnn3OLsqi2X08xywg9PmNv7rg4sg_9xfUKvS0Jcy99aqswJagGLHN7ecQHXDMSQ0kp30pfwwgxKLMu1dReB7o1icgvg0GWt95QFfncq7qDf1RcYCspLzX9S4zkjiBS8_oJZkaWqe-cX/s1600/phishing-hook.jpg"
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbmtTSXlSUHMxMmRHb0JCblJNc2RxUUVWVVJUaHM5a1dBWkNmZ2RLYmg0RTZZYjEyMTg2Z3JFOUVpam9kRHZ5OU10OGxXVkJvTDU5dzhhbEgzYWo0WlhrZTVBMTBJdzkyTXBteHdtR2ZxT2k2RnBWLWZOSGFmN1dUSQ?oc=5",
+      "published": "2026-12-17T14:55:00+00:00",
+      "image": ""
     },
     {
-      "title": "Hackers violam sistema de alerta de emergência do Departamento de Justiça dos EUA usando ferramentas de ataque assistidas por IA",
-      "summary": "Hackers invadiram um sistema do Departamento de Justiça dos EUA usado para enviar alertas de emergência a funcionários federais, de acordo com pesquisadores de segurança e pessoas familiarizadas com o incidente. Acredita-se que os arquivos copiados dos bancos ",
+      "title": "Agentes de IA em empresas Fortune 500 baixam pacotes plantados por pesquisadores em experimento de cadeia de suprimentos",
+      "summary": "Pesquisadores de segurança cibernética divulgaram detalhes de um novo vetor de ataque à cadeia de suprimentos de software que permite aos invasores entregar códigos potencialmente maliciosos a empresas da Fortune 500 por meio de seus agentes de inteligência ar",
       "category": "INCIDENTES",
       "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
-      "published": "2026-12-17T08:01:26+00:00",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhEnnE3VvH4Yt7-WCjIAVqwZ6T3Icwt2YtA_UTmLp-SSQZGBy2e8bpgphQNjvAvkKD2ILV1dlk2TEpthB24ONd1ubFVThhb_Gke2PV5EYHt0QN0_NjoNVf7YRw-cq75JaNuCA-l5qi2vlZ2CZOTCvCfu12Xf1SM0lDkh0z8LhhZz2RizHi9tqPZ-aPHDcU/s1600/usdept.jpg"
+      "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+      "published": "2026-12-17T14:49:19+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg756FCPOe04NWkn2HeBE-gXHkflhFGY7IyugfkgoAlxp68-LUQQrjiE1NDrMpcLzyvswW2drO8kNpCGrijuXEpIghqe0iPu6uztoep9EghsXRqTcPr6U9mR7B6VSC-eQD2CkS_TPO-8gpUCOY8TlIM7nUoikXpFc94V9fpVXEclrSJ10eHSquP6IDnM0FP/s1600/skill.jpg"
     },
     {
-      "title": "Hackers violam sistema de alerta de emergência do Departamento de Justiça dos EUA usando ferramentas de ataque assistidas por IA - The Hacker News",
-      "summary": "Hackers violam sistema de alerta de emergência do Departamento de Justiça dos EUA usando ferramentas de ataque assistidas por IA The Hacker News",
-      "category": "INCIDENTES",
-      "source": "The Hacker News",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVWVYQk9ueFVYLVZadVJBSlJ6aWVFQzFvcU9IaHRXY0dxX3d5MEpZMTIwUXBEeWQ5TDdTX1liM2tCbjRIam9wV2NZUlh2ZzZfd3I1cFJnakpHaTZwZDJJNHM5T2plbENUNzRDU2w3UTd2ekU2WUgzc1RfSTVDUlhlMw?oc=5",
-      "published": "2026-12-17T08:01:00+00:00",
-      "image": ""
-    },
-    {
-      "title": "Drupal alerta sobre JSON crítico explorado ativamente: falha de API que pode expor dados restritos",
-      "summary": "Os invasores estão explorando uma vulnerabilidade crítica no módulo JSON:API principal do Drupal que pode expor dados restritos do site, disse ontem a equipe de segurança do Drupal. O módulo fornece aos aplicativos uma interface web para o conteúdo do site, e ",
-      "category": "VULNERABILIDADES",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
-      "published": "2026-12-17T07:14:15+00:00",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEge8to8zXeGoKdfrHHLWIioSRuXyY6DkgnFIzzZlXZatnsVqFecN9arXeTn03AWFEhn9dHY60Y9P8z96q4stK5Ceb7meWwf68-44mRbXoQPkwRoRx0ezCSSjDO0STiaIJ66OW-h3EuxxddEs2_Oydm9PBzIrR2LIlcFm9l57fghKLU9oYlyXSholVnxwr8/s1600/drupal-api.jpg"
-    },
-    {
-      "title": "Drupal alerta sobre JSON crítico explorado ativamente: falha de API que pode expor dados restritos - The Hacker News",
-      "summary": "Drupal alerta sobre JSON crítico explorado ativamente: falha de API que pode expor dados restritos The Hacker News",
-      "category": "VULNERABILIDADES",
-      "source": "The Hacker News",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9tNnRhQy02aFIzMU42cVQwQnRtb0c5R1lfZm4wMnNtVmJGUUYxSlh1QnVmTE1pUms4T3FJS2N1eXlWcExFTFBtOTZ6TF9zVG1xSXhLQzVoajhpNmR6S19fdGVOYk9qQkUxcklra2x1eDhXbEoydEpmT2p4ZVg2QQ?oc=5",
-      "published": "2026-12-17T07:14:00+00:00",
-      "image": ""
-    },
-    {
-      "title": "Emirados Árabes Unidos e instituições sauditas são alvo de hackers de aluguel",
-      "summary": "Um misterioso grupo de ameaças que trabalha em nome de clientes desconhecidos está a recolher dados sobre as políticas e estratégias de investimento da região do Golfo.",
+      "title": "Sistemas de desenvolvimento Redis hackeados, dados de clientes expostos",
+      "summary": "Um agente de ameaça comprometeu as credenciais do Redis e as usou para enviar fluxos de trabalho maliciosos para repositórios internos e públicos. A postagem Sistemas de desenvolvimento Redis hackeados, dados do cliente expostos apareceu pela primeira vez na S",
       "category": "AMEAÇAS",
-      "source": "Dark Reading",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
-      "published": "2026-12-17T06:00:00+00:00",
-      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blta11624e3095180d4/6b22e95b4cf21522b00a6cf9/Saudi_money-Mohamed_Alhamami-Getty.jpg?width=720&quality=80&disable=upscale"
-    },
-    {
-      "title": "Sacos irregulares de US$ 200 milhões com avaliação de US$ 1,5 bilhão",
-      "summary": "A empresa investirá em mais talentos em suas equipes de pesquisa e engenharia e em infraestrutura de computação e treinamento. O posto Bolsas irregulares de US$ 200 milhões com avaliação de US$ 1,5 bilhão apareceu pela primeira vez na SecurityWeek.",
-      "category": "DEFESA",
       "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/",
-      "published": "2026-12-17T05:31:30+00:00",
+      "url": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
+      "published": "2026-12-17T14:41:17+00:00",
       "image": ""
     },
     {
-      "title": "Hackers exploram falha crítica do FortiWeb para implantar backdoors de administração que sobrevivem a patches",
-      "summary": "Uma falha crítica de segurança recém-corrigida que afeta o Fortinet FortiWeb está sob exploração ativa. A vulnerabilidade, rastreada como CVE-2026-142383 (pontuação CVSS: 9,8), refere-se a uma falha de passagem de caminho no componente GUI do FortiWeb que pode",
+      "title": "Hackers agora exploram falha de gravidade máxima do SAP NetWeaver em ataques",
+      "summary": "Os invasores agora estão explorando uma vulnerabilidade de gravidade máxima do SAP NetWeaver que lhes permite ignorar a autenticação e se passar por outros usuários. [...]",
+      "category": "VULNERABILIDADES",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+      "published": "2026-12-17T14:27:54+00:00",
+      "image": ""
+    },
+    {
+      "title": "Ataque gerado por IA à criptografia Bitcoin e Ethereum torna-se público, mas permanece impraticável",
+      "summary": "Um novo algoritmo para quebrar a criptografia de curva elíptica, a assinatura matemática que protege Bitcoin, Ethereum e muito mais online, tornou-se público esta semana. Seu autor diz que é principalmente trabalho de uma IA e que nenhum ser humano o verificou",
+      "category": "INCIDENTES",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+      "published": "2026-12-17T14:24:20+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRrxBEA9hTvYxOucT0dWqiUmJnPm3a-q_xhekcBU6BsK0AKmOcvFpbGHKS3b0obregRpSI6H3hvC3o40223PYbOr2vWhHG1DqSfiMoCJh-o8QS829PWYuR924PAtlkvqeC4ulfsQlXqZ30mkZVZ7D7x1t1Aox3InVVN7IpE48DqGNXgrwUzX51qZS2hjA/s1600/crypto.jpg"
+    },
+    {
+      "title": "Exploração WeChat vinculada a Candiru habilitou execução de código com zero clique no Android por meio de solicitações de amizade",
+      "summary": "Um pedido de amizade que o destinatário nunca aceitou foi suficiente para permitir que um invasor executasse código dentro do WeChat para Android assim que o alvo abrisse ou voltasse para o aplicativo. Pesquisadores do Citizen Lab da Universidade de Toronto re",
       "category": "VULNERABILIDADES",
       "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
-      "published": "2026-12-17T05:16:22+00:00",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3fOj-YnV9sy8CJ8T8i8MyN-KRti0-PFMUxq2s9QA3_VKmsRHOabRgrn2ikkOE63E_5zSH-yBLukKVMbZDZ3khgjSbVBLBjZ12G1bSUGZ9wk_q0de6I_Z3NluLpiCZ7V_cozchu14TQ6gtfJSgrEnAGg08m4FHskAVihbVsLWMWzSO8I8-nkjwGt23wGu-/s1600/fortinet.jpg"
+      "url": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
+      "published": "2026-12-17T13:51:19+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgNMW-beVII0kTPHxj2akIKs61ym1efpm7LdG3nnn-2EXtRdM76IAvuwpzR0LQQU1k4dsPzLdZJ_nv4Vu-I6VeEbBibl5ZjFYzdzjYLY90Y8BryPPZJP3erA5NMLKR04VC4ePcPBfFqMtuPno5sY5ld4kh8GRzKFhvgeszob-odDUTf7AMx58xbXjluTVU/s1600/wechat-exploit.png"
     },
     {
-      "title": "Hackers exploram falha crítica do FortiWeb para implantar backdoors de administração que sobrevivem a patches - The Hacker News",
-      "summary": "Hackers exploram falha crítica do FortiWeb para implantar backdoors de administração que sobrevivem ao patch The Hacker News",
+      "title": "Exploração WeChat vinculada a Candiru habilitou execução de código com zero clique no Android por meio de solicitações de amizade - The Hacker News",
+      "summary": "Exploração WeChat vinculada a Candiru habilitou execução de código com zero clique no Android por meio de solicitações de amizade The Hacker News",
       "category": "VULNERABILIDADES",
       "source": "The Hacker News",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdy1wV3NMLWRRUFJvekgzLXF4OW1YSmxvQms2ZkJ3ZmlrNzUtcGZQTW11c2YwTVdTa2p3TzJNaUFKeUstaUxIN2ZPMDU3ZlZZNTgtcEo5bUlWV1JqcWh3bGw3b1RZS3hMbVpBTGlPdFBzbUtsbm9YQ1F1ZE5PeVdfM1F4QQ?oc=5",
-      "published": "2026-12-17T05:16:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdXlGS2p4ZEczaWFvbF84enQ3ck92WDJRVXNXSTdpUGFSSXVkMGhZaXB0eTJUWVRkejgycVFGc0JTenpidkJ5amtOb1o4VzVxckNaMXcwSDUxOWFXRUNndkhnWmk2YUxySlNfTUVHTTRfVUhaMkxQeGYxYk04b2N6WW53?oc=5",
+      "published": "2026-12-17T13:51:00+00:00",
       "image": ""
     },
     {
-      "title": "Departamento de Justiça dos EUA confirma ataque cibernético em meio a onda de hackers de IA",
-      "summary": "O Departamento de Justiça dos EUA (DOJ) está investigando uma violação de dados depois que hackers comprometeram seu sistema de comunicações de emergência em um ataque cibernético alimentado por IA que explora a vulnerabilidade crítica do NemesIIS. [...]",
-      "category": "VULNERABILIDADES",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
-      "published": "2026-12-17T01:34:34+00:00",
-      "image": ""
-    },
-    {
-      "title": "Relojoeiro de luxo OMEGA divulga violação de dados que afeta clientes",
-      "summary": "A relojoaria suíça de luxo OMEGA revelou que hackers exploraram uma vulnerabilidade em um componente de terceiros para acessar dados pessoais de clientes. [...]",
-      "category": "VULNERABILIDADES",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
-      "published": "2026-12-16T22:32:21+00:00",
-      "image": ""
-    },
-    {
-      "title": "Os desafios de segurança cibernética do setor de seguros crescem em espiral em meio a uma onda de ataques",
-      "summary": "Allstate, MetLife e outras seguradoras são alvos valiosos para invasores habilitados para IA que buscam roubar grandes quantidades de dados confidenciais e explorar interconexões comerciais complexas.",
-      "category": "VULNERABILIDADES",
-      "source": "Dark Reading",
-      "url": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
-      "published": "2026-12-16T22:23:17+00:00",
-      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blted29072492b7d4b6/6b2304297325c3f4bd428f3c/cybertarget_Chayanit_shutterstock.jpg?width=720&quality=80&disable=upscale"
-    },
-    {
-      "title": "A violação de dados do Hostelworld expõe reservas de hóspedes e detalhes de contato",
-      "summary": "A plataforma de reservas online Hostelworld está notificando os clientes sobre uma violação de dados na qual invasores exploraram uma vulnerabilidade em seus sistemas de TI para acessar informações de reservas de hóspedes. [...]",
-      "category": "VULNERABILIDADES",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
-      "published": "2026-12-16T21:37:40+00:00",
-      "image": ""
-    },
-    {
-      "title": "Serviço de reserva de jantar Resy retirado do ar após incidente de segurança",
-      "summary": "Resy confirmou que está investigando atividades suspeitas em seus sistemas que deixaram seu serviço de reservas de restaurantes offline por mais de sete horas na quarta-feira. [...]",
+      "title": "TikTok multou US$ 2 bilhões na Europa por design viciante",
+      "summary": "A Comissão Europeia multou a TikTok num valor recorde de 1,91 mil milhões de euros (aproximadamente 2 mil milhões de dólares) por violar a Lei dos Serviços Digitais (DSA) da UE, ao não abordar a forma como o seu design viciante afeta o bem-estar dos utilizador",
       "category": "INCIDENTES",
       "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
-      "published": "2026-12-16T20:46:03+00:00",
+      "url": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
+      "published": "2026-12-17T13:24:48+00:00",
+      "image": ""
+    },
+    {
+      "title": "Hackers abusam de CDNs jsDelivr e Lowe para implantar skimmers de cartão de pagamento WebRTC",
+      "summary": "Pesquisadores de segurança cibernética divulgaram detalhes de um malware skimmer baseado em WebRTC em oito sites, abusando da rede de entrega de conteúdo (CDN) jsDelivr. “Ele serve JavaScript malicioso do CDN jsDelivr genuíno, disfarçado de Vue, jQuery e Boots",
+      "category": "AMEAÇAS",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
+      "published": "2026-12-17T12:57:41+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBx2riH7NtiWVyKpZ6lKD-szk9ArDQyTRrCSPzJP2CpwGj0XXrjDioUzXrLiQr2cY4jLuZ7R8ZREAIn3HMg1BWz9ggCLvGoZO6I5qecA8hSkUTDQ1ldYTM82ZKhXgWFymF21AWRfYA4gzxY1Lqg8N0r5Hi1jxXDqbZOMYXRqBhgVKjUDPtR73j5Z5P7J0W/s1600/payment.jpg"
+    },
+    {
+      "title": "Quando os invasores se movem na velocidade da máquina: 7 previsões para a segurança cibernética em 2027",
+      "summary": "Os sistemas de IA estão cada vez melhores na detecção e exploração de falhas de software, mudando o mundo da segurança cibernética de uma forma que não via há trinta anos na indústria. Embora esta seja uma grande área de preocupação, também é tremendamente exc",
+      "category": "VULNERABILIDADES",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
+      "published": "2026-12-17T12:40:00+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj7yFWn_yGRKP4YyixH1olBlo1EqYeZ8CyGuXOl2yrNJXnGPCMXqtgYxqiaWPQv2M4KHsu2tqe13RQrIJ2lll_P7sJ9kVp3zsGpkVVTPWGJjyY5v5BQRLnZ-3DAoZ6jeAwM_MOGVEe3OZ9db74H24dXrfZ4cg69vJH-ioS_Wtb5Jc9QKmtkb333Ou4irbsp/s1600/sans-predict.png"
+    },
+    {
+      "title": "Departamento de Justiça dos EUA supostamente hackeado por meio da vulnerabilidade NemesIIS",
+      "summary": "Os hackers supostamente exploraram o NemesIIS para violar um sistema de comunicação de crise do DOJ e roubar backups de oito de seus bancos de dados. A postagem Departamento de Justiça dos EUA supostamente hackeado por meio da vulnerabilidade do NemesIIS apare",
+      "category": "VULNERABILIDADES",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/",
+      "published": "2026-12-17T12:34:51+00:00",
+      "image": ""
+    },
+    {
+      "title": "Microsoft: os usuários podem precisar reinstalar o Windows para corrigir falhas de atualização",
+      "summary": "A Microsoft afirma que os usuários podem precisar reinstalar o Windows para resolver um problema conhecido que causa falhas na instalação da atualização de segurança de dezembro de 2026. [...]",
+      "category": "DEFESA",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
+      "published": "2026-12-17T12:21:42+00:00",
+      "image": ""
+    },
+    {
+      "title": "Microsoft sinaliza exploração in-the-wild da vulnerabilidade IIS2Bleed",
+      "summary": "Rastreada como CVE-2026-145705, a falha do driver HTTP.sys permite que invasores remotos e não autenticados visualizem a memória de um processo privilegiado. A postagem Microsoft sinaliza exploração in-the-wild da vulnerabilidade IIS2Bleed apareceu pela primei",
+      "category": "VULNERABILIDADES",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
+      "published": "2026-12-17T11:53:15+00:00",
       "image": ""
     }
   ]
