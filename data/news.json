@@ -1,6 +1,78 @@
 {
-  "updated_at": "2026-12-16T19:32:06.524111+00:00",
+  "updated_at": "2026-12-17T01:50:33.005638+00:00",
   "items": [
+    {
+      "title": "Departamento de Justiça dos EUA confirma ataque cibernético em meio a onda de hackers de IA",
+      "summary": "O Departamento de Justiça dos EUA (DOJ) está investigando uma violação de dados depois que hackers comprometeram seu sistema de comunicações de emergência em um ataque cibernético alimentado por IA que explora a vulnerabilidade crítica do NemesIIS. [...]",
+      "category": "VULNERABILIDADES",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+      "published": "2026-12-17T01:34:34+00:00",
+      "image": ""
+    },
+    {
+      "title": "Relojoeiro de luxo OMEGA divulga violação de dados que afeta clientes",
+      "summary": "A relojoaria suíça de luxo OMEGA revelou que hackers exploraram uma vulnerabilidade em um componente de terceiros para acessar dados pessoais de clientes. [...]",
+      "category": "VULNERABILIDADES",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+      "published": "2026-12-16T22:32:21+00:00",
+      "image": ""
+    },
+    {
+      "title": "Os desafios de segurança cibernética do setor de seguros crescem em espiral em meio a uma onda de ataques",
+      "summary": "Allstate, MetLife e outras seguradoras são alvos valiosos para invasores habilitados para IA que buscam roubar grandes quantidades de dados confidenciais e explorar interconexões comerciais complexas.",
+      "category": "VULNERABILIDADES",
+      "source": "Dark Reading",
+      "url": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
+      "published": "2026-12-16T22:23:17+00:00",
+      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blted29072492b7d4b6/6b2304297325c3f4bd428f3c/cybertarget_Chayanit_shutterstock.jpg?width=720&quality=80&disable=upscale"
+    },
+    {
+      "title": "A violação de dados do Hostelworld expõe reservas de hóspedes e detalhes de contato",
+      "summary": "A plataforma de reservas online Hostelworld está notificando os clientes sobre uma violação de dados na qual invasores exploraram uma vulnerabilidade em seus sistemas de TI para acessar informações de reservas de hóspedes. [...]",
+      "category": "VULNERABILIDADES",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+      "published": "2026-12-16T21:37:40+00:00",
+      "image": ""
+    },
+    {
+      "title": "Serviço de reserva de jantar Resy retirado do ar após incidente de segurança",
+      "summary": "Resy confirmou que está investigando atividades suspeitas em seus sistemas que deixaram seu serviço de reservas de restaurantes offline por mais de sete horas na quarta-feira. [...]",
+      "category": "INCIDENTES",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+      "published": "2026-12-16T20:46:03+00:00",
+      "image": ""
+    },
+    {
+      "title": "Hackers exploram falha crítica do FortiWeb para criar contas de administrador desonestas",
+      "summary": "Os hackers estão explorando uma vulnerabilidade crítica de desvio de autenticação do Fortinet FortiWeb para criar contas de administrador backdoor, roubar configurações de dispositivos e obter acesso a aplicativos internos. [...]",
+      "category": "VULNERABILIDADES",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+      "published": "2026-12-16T20:42:34+00:00",
+      "image": ""
+    },
+    {
+      "title": "RandReaper UEFI Wiper tem como alvo o ecossistema de segurança israelense",
+      "summary": "Um grupo alinhado ao Irã chamado Rusty Boots implantou um novo malware destrutivo, mas uma implantação mal feita sugere sofisticação limitada.",
+      "category": "AMEAÇAS",
+      "source": "Dark Reading",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
+      "published": "2026-12-16T20:38:20+00:00",
+      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt2f94060046982517/6b22e9a0c7db1848c9d44fdd/Windshield_Wipers-Stefania_Pelfini_la_Waziya-GettyImages-2256518085.jpg?width=720&quality=80&disable=upscale"
+    },
+    {
+      "title": "Nova exploração 'Dirty Wrap' do Linux permite que usuários sem privilégios ganhem raiz nas principais distribuições",
+      "summary": "Uma falha recentemente divulgada no kernel do Linux, chamada Dirty Wrap, permite que um usuário local sem privilégios ganhe root nos sistemas afetados. Um pesquisador de segurança também relatou usá-lo para escapar de contêineres Docker para o host sob certas ",
+      "category": "VULNERABILIDADES",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+      "published": "2026-12-16T19:26:51+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjg1boKryzGTFBrxFtWmWJQUXURxTAfUUp4HljN7haAxZTPjCSe3zfw838VMBiHH41ctENCEzGtUoU_K7BmA8pzQsVDKq4ofinxwRM_A6rdWtMSHko99kF-rOEkOhbOUPy7_uhaqe8X85CdcXZ5C5wlfZv5i1OqlwNO8hnw4333Wczo2caFQM178kErdCs/s1600/dirty-linux.jpg"
+    },
     {
       "title": "Cisco alerta sobre falha de firewall de gravidade máxima ASA e FTD explorada em ataques",
       "summary": "A Cisco está alertando sobre uma vulnerabilidade de execução remota de código de gravidade máxima em seu software Secure Firewall ASA e FTD que está sendo ativamente explorada e pode permitir que hackers assumam o controle total dos dispositivos afetados. [...",
@@ -11,13 +83,13 @@
       "image": ""
     },
     {
-      "title": "Cisco divulga falha CVSS 10.0 VPN RCE explorada ativamente em firewalls ASA e FTD - The Hacker News",
-      "summary": "Cisco divulga falha CVSS 10.0 VPN RCE explorada ativamente em firewalls ASA e FTD The Hacker News",
+      "title": "Cisco divulga falha CVSS 10.0 VPN RCE explorada ativamente em firewalls ASA e FTD",
+      "summary": "Uma falha crítica no software Cisco Secure Firewall ASA e FTD foi explorada à solta, alertou a Cisco ontem. Rastreado como CVE-2026-131524 (pontuação CVSS: 10,0), o bug pode permitir que um invasor remoto sem acesso de login execute código como root ou trave o",
       "category": "VULNERABILIDADES",
       "source": "The Hacker News",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTmxLOTRITDRKQzFNUHlPWlBKR2p0S3Y3cnFtNDdmZkJyc3pza01XZlNRQzA1cVl3cF9KZDVzdmFLOS1ORGc1cWVjeG1FMUFINTByNmZyLUhrVS15ZXE0bEVzTWdtTi0tNTVwYUVwYjJ5VGgzaEY5WHNpNkhkR19hQTBYbmY?oc=5",
-      "published": "2026-12-16T18:49:00+00:00",
-      "image": ""
+      "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+      "published": "2026-12-16T18:49:03+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPJc81fzYeD-ugzaWDxjhbMFiuJ2wLTcL_GD7HnYWsJa_X1diFzdxM_tTQce6m9jZPBm51zZkPd7Qe4Nc0mjTaLaCZli3KiKacpwHkGIYyDeBShnReqcq_rkbanqxhBMq8Ik7uoQ2JosX9AgDAxmLLiUcIol3tR9PXtCtZRkN8KfQ8sApOQOaphqIBgek/s1600/cisco-score.jpg"
     },
     {
       "title": "Falha no banco de dados Oracle24Shell de 24 anos permite que hackers remotos executem comandos",
@@ -56,6 +128,15 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiSHqJ0jdjxMRu4XuG_ZuD3aYntaHlWX1Hr1r7T2bGzP1FY4_ajG9ErsDPdKarGoz3wKTVsniEiPxJ3_CzerwtSF4lfDJrwHiTHKW_p5Pplu4O0SXn2PtBlMTXG8ThJ9QuhYXhZ3jRkPrdCm3NE2jR35EK8GSy7ka3LvGCKd2p-H2kYFhZSr994rc0k2Wg/s1600/julia.jpg"
     },
     {
+      "title": "Hackers violam sistemas CI da linguagem de programação Julia, roubam chaves AWS e tokens PyPI - The Hacker News",
+      "summary": "Hackers violam sistemas CI da linguagem de programação Julia, roubam chaves AWS e tokens PyPI The Hacker News",
+      "category": "INCIDENTES",
+      "source": "The Hacker News",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5RaHBMTVAxUjB6V0dNM19iWWVOUGJaek15RXFDZ2tDdHRsN2VNR1d3bXdFTV9GazBvbG5rYTl0Si1MQTB6QTlHUm1oRHY4VEc1Yzh1ZGZtY2swaDNBdzFMOXg4VEdpcHZFRE5yZm1DSy1JVkh3aUZ1YTlJNA?oc=5",
+      "published": "2026-12-16T16:56:00+00:00",
+      "image": ""
+    },
+    {
       "title": "O limpador de dados RandReaper UEFI se apresenta como Windows CHKDSK ao apagar unidades",
       "summary": "Um limpador UEFI baseado em Rust chamado ‘RandReaper’ foi implantado em um ataque destrutivo contra uma empresa israelense, projetado para apagar dados em unidades fixas e removíveis enquanto disfarçava a atividade como uma operação legítima do Windows CHKDSK.",
       "category": "INCIDENTES",
@@ -81,87 +162,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
       "published": "2026-12-16T15:28:51+00:00",
       "image": ""
-    },
-    {
-      "title": "O novo backdoor Pendlock Rust é executado apenas em computadores aprovados pelo invasor para evitar a detecção",
-      "summary": "Pesquisadores de segurança cibernética divulgaram detalhes de um novo backdoor do Rust chamado Pendlock, que é executado apenas em máquinas aprovadas pelo operador. O backdoor, de acordo com o Bitdefender, foi detectado em duas invasões em uma organização do R",
-      "category": "AMEAÇAS",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
-      "published": "2026-12-16T15:16:11+00:00",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj-8aGadnhNF8tZk6x0qF21T5qiWcl88Y5v0nblSOOLWuC5LzCJ4r2MpVOmzeCAwwWQO5GaJHkmLp8fVphvzycy5FzaOpq1qe-1BqxtYez1AYnmaVIT8n_Re7tyU_C4cJmOiFxd0M2YJstz8ozwbnj3Fg6gLzxKGq8AmyiHMMFPR3LP9lj9dyaVwK8fbYst/s1600/rust-malware.jpg"
-    },
-    {
-      "title": "O novo backdoor Pendlock Rust é executado apenas em computadores aprovados pelo invasor para evitar a detecção - The Hacker News",
-      "summary": "Novo backdoor Pendlock Rust é executado apenas em computadores aprovados por invasores para evitar a detecção The Hacker News",
-      "category": "INCIDENTES",
-      "source": "The Hacker News",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYWYtUWFCV2k2OXI0a0JOQ2RtYWdtYlN2WnB0NGg4eEpydHBWYkF5WFNLZkt0R2pGVm5uWTRlWGl2SVc4c0NiWGxZdUhWMWRPUjhxVWtfQ1pidXc0ZzdtVFdVS1RzNG9FUzNjemptNk5PRFNVV0xPb2hXNWU5T25VdlpnaDA?oc=5",
-      "published": "2026-12-16T15:16:00+00:00",
-      "image": ""
-    },
-    {
-      "title": "O verdadeiro desafio não é o prazo; É conhecer sua exposição",
-      "summary": "À medida que o catálogo de vulnerabilidades exploradas conhecidas da CISA cresce, as equipes de segurança enfrentam uma pressão crescente para determinar rapidamente sua exposição real. RapidFort explica como a visibilidade do tempo de execução, a inteligência",
-      "category": "VULNERABILIDADES",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
-      "published": "2026-12-16T15:00:10+00:00",
-      "image": ""
-    },
-    {
-      "title": "A privacidade é difícil. Estrutura de atualizações do NIST para facilitar",
-      "summary": "A rápida adoção da inteligência artificial (IA) introduziu riscos de privacidade de dados que muitas organizações ainda não estão preparadas para lidar.",
-      "category": "CLOUD & IA",
-      "source": "Dark Reading",
-      "url": "https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help",
-      "published": "2026-12-16T14:46:24+00:00",
-      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt88a6b3a94b3c40f4/6b22d0f105416f2bf214ad0f/private-1647769_1920_pixabay_RESIZED.jpg?width=720&quality=80&disable=upscale"
-    },
-    {
-      "title": "Vulnerabilidade do FortiWeb corrigida recentemente está sob ataque",
-      "summary": "Os hackers estão explorando o CVE-2026-142383 para plantar contas de administrador do FortiWeb, roubar chaves TLS e credenciais armazenadas e dinamizar internamente. A postagem Vulnerabilidade do FortiWeb corrigida recentemente está sob ataque apareceu pela pr",
-      "category": "VULNERABILIDADES",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
-      "published": "2026-12-16T14:22:28+00:00",
-      "image": ""
-    },
-    {
-      "title": "Vulnerabilidades do Oracle Patches 797 com CSPU de dezembro de 2026",
-      "summary": "A Oracle lançou 305 novos patches de segurança, incluindo um para Oracle24Shell, uma falha crítica do banco de dados que perdura há 24 anos. A postagem Vulnerabilidades do Oracle Patches 797 com CSPU de dezembro de 2026 apareceu pela primeira vez na SecurityWe",
-      "category": "VULNERABILIDADES",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/",
-      "published": "2026-12-16T13:05:45+00:00",
-      "image": ""
-    },
-    {
-      "title": "Webinar: Como os ataques baseados em navegador contornam as defesas de segurança tradicionais",
-      "summary": "Junte-se à BleepingComputer e à Nord Security para um webinar ao vivo que explora como os ataques baseados em navegador contornam as defesas tradicionais de EDR e SSE e como as organizações podem proteger melhor seus usuários, sessões e credenciais. [...]",
-      "category": "INCIDENTES",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
-      "published": "2026-12-16T13:01:09+00:00",
-      "image": ""
-    },
-    {
-      "title": "Rodada de financiamento de US$ 1 bilhão eleva a avaliação da Cyera para US$ 20 bilhões",
-      "summary": "A empresa de segurança de dados arrecadou US$ 2,4 bilhões este ano e planeja acelerar sua expansão na segurança de agentes de IA. A postagem Rodada de financiamento de US$ 1 bilhão eleva a avaliação da Cyera para US$ 20 bilhões apareceu pela primeira vez na Se",
-      "category": "CLOUD & IA",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/",
-      "published": "2026-12-16T13:00:23+00:00",
-      "image": ""
-    },
-    {
-      "title": "Contas GitHub de dois engenheiros Redis sequestradas em ataque visando chave de assinatura de pacote Linux",
-      "summary": "Um invasor usou contas GitHub de dois engenheiros do Redis na segunda-feira para enviar fluxos de trabalho de dumping secreto para nove repositórios de código do Redis, de acordo com duas empresas de segurança. Dois desses fluxos de trabalho atingiram a parte ",
-      "category": "INCIDENTES",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
-      "published": "2026-12-16T12:54:08+00:00",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGpmyzpZyNcGiLDkBYMkaN6kEH9F7bV9PVlaW5qnR2uEbzAVM35yelmO4WLp3HLTXSQcP7WYtQ0F0FWClLQMJBTW3Seqgd2dnIw6CbAFF6UGeuLj8NR6TbhWi7QNhzAkdscYsqeHg_BXe8fHGr7RB5zW8Pz1MeKINdNSobhcv-v-wCz9ALAhX1QwWsDpQ/s1600/redis-breach.jpg"
     }
   ]
 }
