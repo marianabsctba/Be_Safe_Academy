@@ -1,6 +1,42 @@
 {
-  "updated_at": "2026-12-17T22:15:48.363473+00:00",
+  "updated_at": "2026-12-18T05:37:11.115237+00:00",
   "items": [
+    {
+      "title": "Bug crítico da plataforma ServiceNow AI explorado em ataques permite execução de código não autenticado",
+      "summary": "A ServiceNow enviou atualizações para corrigir três falhas de segurança na plataforma ServiceNow AI, incluindo uma falha de classificação crítica que pode permitir a execução arbitrária de código em uma instância afetada. Rastreada como CVE-2026-138442 (pontua",
+      "category": "VULNERABILIDADES",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+      "published": "2026-12-18T05:21:43+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgcJ8ypOYeo6lACE6nPmlJg-Y4CI51o3FsCUnKNppUcoLOIEvBxjCNkPi6ccGybwRi0tT26lotpHr1QFbqm74wtsYc7UeFfBQFk-08PgGKGthPOk0pBKFnbT0T8AAcfKpG0KBisueErFcu5TwKjZQoZ1cN6y01YYFZGq5OJDlbGlxTSXU7tpNpR4N64-IpP/s1600/servicenow-ai.jpg"
+    },
+    {
+      "title": "SonicWall alerta sobre suspeitas de tentativas de exploração visando vulnerabilidade crítica do SMA 1000",
+      "summary": "A SonicWall lançou correções de segurança para solucionar uma vulnerabilidade crítica que afeta os dispositivos SMA Série 1000, que se acredita terem testemunhado tentativas de exploração em estado selvagem. A vulnerabilidade, rastreada como CVE-2026-152654 (p",
+      "category": "VULNERABILIDADES",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+      "published": "2026-12-18T05:21:26+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhcqHX1P09VevLqWKIONCkdJwc3Bf-TqlEAvOkLlFQdi4EFg1ql9nEZcKtoTwSrrMLO5rVRVE2Buu9GX7DzxIW9C7HHpIOyFn3PsUMwX_zKtzAR6KrSQ54M5ov1j-pr8iw0W_Q-q3Pb6Sd7sOCddc7q59se5NLFki-IN0Pn5k4QvgsopVyLFgSK3zPqt-x1/s1600/sonicwall-flaws.png"
+    },
+    {
+      "title": "Quatro falhas críticas do VMware podem permitir o escape de VM e a execução de código arbitrário em hosts",
+      "summary": "A Broadcom lançou na quinta-feira atualizações para resolver 13 vulnerabilidades de segurança que afetam VMware ESX, vCenter, Workstation, Fusion e Remote Console, incluindo quatro problemas críticos que podem ser explorados para executar código arbitrário no ",
+      "category": "VULNERABILIDADES",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+      "published": "2026-12-18T05:18:19+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0m0O_3vZbG-BtOTGRibAnWhkTWs3OlIXkcY3n6rVhVzDGgHYxklvb-bq8fhZ8j2H60yL5nAibG4bKwu2HD1HVGJo6Foscb-O_Dl95wjUoJ6IneTJATQocVpehyphenhyphenuyibC5dC4AWRm3aLnpNQLK-j_n3XEeUXy3jnPma7Xp1DY4fYxyOt9SlOpaffkIB86on/s1600/vmware-flaws.png"
+    },
+    {
+      "title": "Abbott sofre mais de 14 milhões de violação de dados e recall de dispositivo Classe 1",
+      "summary": "A gigante da saúde está lidando com incidentes cibernéticos em duas divisões distintas, que afetam milhões de pessoas.",
+      "category": "INCIDENTES",
+      "source": "Dark Reading",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
+      "published": "2026-12-17T22:35:32+00:00",
+      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltd931eebe6de030e9/6b24145e054c81d7676c5f32/Abbott-Sundry_Photography-Getty.jpg?width=720&quality=80&disable=upscale"
+    },
     {
       "title": "O que perdemos: código chinês encontrado na plataforma um da Força Aérea",
       "summary": "Neste vídeo, os editores do Dark Reading discutem algumas das notícias que não tiveram a chance de cobrir, incluindo uma grande violação na HashiCorp e um novo aviso da Microsoft sobre a segurança da IA.",
@@ -126,42 +162,6 @@
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbmtTSXlSUHMxMmRHb0JCblJNc2RxUUVWVVJUaHM5a1dBWkNmZ2RLYmg0RTZZYjEyMTg2Z3JFOUVpam9kRHZ5OU10OGxXVkJvTDU5dzhhbEgzYWo0WlhrZTVBMTBJdzkyTXBteHdtR2ZxT2k2RnBWLWZOSGFmN1dUSQ?oc=5",
       "published": "2026-12-17T14:55:00+00:00",
       "image": ""
-    },
-    {
-      "title": "Agentes de IA em empresas Fortune 500 baixam pacotes plantados por pesquisadores em experimento de cadeia de suprimentos",
-      "summary": "Pesquisadores de segurança cibernética divulgaram detalhes de um novo vetor de ataque à cadeia de suprimentos de software que permite aos invasores entregar códigos potencialmente maliciosos a empresas da Fortune 500 por meio de seus agentes de inteligência ar",
-      "category": "INCIDENTES",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
-      "published": "2026-12-17T14:49:19+00:00",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg756FCPOe04NWkn2HeBE-gXHkflhFGY7IyugfkgoAlxp68-LUQQrjiE1NDrMpcLzyvswW2drO8kNpCGrijuXEpIghqe0iPu6uztoep9EghsXRqTcPr6U9mR7B6VSC-eQD2CkS_TPO-8gpUCOY8TlIM7nUoikXpFc94V9fpVXEclrSJ10eHSquP6IDnM0FP/s1600/skill.jpg"
-    },
-    {
-      "title": "Sistemas de desenvolvimento Redis hackeados, dados de clientes expostos",
-      "summary": "Um agente de ameaça comprometeu as credenciais do Redis e as usou para enviar fluxos de trabalho maliciosos para repositórios internos e públicos. A postagem Sistemas de desenvolvimento Redis hackeados, dados do cliente expostos apareceu pela primeira vez na S",
-      "category": "AMEAÇAS",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
-      "published": "2026-12-17T14:41:17+00:00",
-      "image": ""
-    },
-    {
-      "title": "Hackers agora exploram falha de gravidade máxima do SAP NetWeaver em ataques",
-      "summary": "Os invasores agora estão explorando uma vulnerabilidade de gravidade máxima do SAP NetWeaver que lhes permite ignorar a autenticação e se passar por outros usuários. [...]",
-      "category": "VULNERABILIDADES",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
-      "published": "2026-12-17T14:27:54+00:00",
-      "image": ""
-    },
-    {
-      "title": "Ataque gerado por IA à criptografia Bitcoin e Ethereum torna-se público, mas permanece impraticável",
-      "summary": "Um novo algoritmo para quebrar a criptografia de curva elíptica, a assinatura matemática que protege Bitcoin, Ethereum e muito mais online, tornou-se público esta semana. Seu autor diz que é principalmente trabalho de uma IA e que nenhum ser humano o verificou",
-      "category": "INCIDENTES",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
-      "published": "2026-12-17T14:24:20+00:00",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRrxBEA9hTvYxOucT0dWqiUmJnPm3a-q_xhekcBU6BsK0AKmOcvFpbGHKS3b0obregRpSI6H3hvC3o40223PYbOr2vWhHG1DqSfiMoCJh-o8QS829PWYuR924PAtlkvqeC4ulfsQlXqZ30mkZVZ7D7x1t1Aox3InVVN7IpE48DqGNXgrwUzX51qZS2hjA/s1600/crypto.jpg"
     }
   ]
 }
