@@ -1,12 +1,102 @@
 {
-  "updated_at": "2026-12-18T13:00:43.830045+00:00",
+  "updated_at": "2026-12-18T19:51:38.258639+00:00",
   "items": [
+    {
+      "title": "Falhas de dispositivos Cisco e Barracuda Edge de gravidade máxima sob ataque",
+      "summary": "As organizações precisam corrigir ou substituir seus dispositivos de borda rapidamente para se protegerem contra a exploração dos bugs, agora listados no catálogo de Vulnerabilidades Conhecidas Exploradas da CISA.",
+      "category": "VULNERABILIDADES",
+      "source": "Dark Reading",
+      "url": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
+      "published": "2026-12-18T18:38:26+00:00",
+      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf5004f9252f1e292/6b256e54f200c919803a77de/peeking_over_the_edge_of_a_cliff-DNY59-GettyImages-158759380.jpg?width=720&quality=80&disable=upscale"
+    },
+    {
+      "title": "Novo backdoor SUOMIRAT baseado em ferrugem com recursos de worming implantados por meio de ataques ClickFix",
+      "summary": "As iscas de engenharia social ClickFix servidas em sites WordPress comprometidos e entregues por meio do sistema de distribuição de tráfego (TDS) KongTuke estão sendo usadas para implantar um novo backdoor baseado em Rust chamado SUOMIRAT. “SUOMIRAT é entregue",
+      "category": "INCIDENTES",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+      "published": "2026-12-18T17:45:31+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgP4onPvPKbVn75Lyv9xAyoRqoyUyKE6xdLH4Lx0iK6JUzKbQPzZ78oueCtxMJ2yvlyy842D908kIuE0rPmD2SLaE4DLKkDtTWvNLGVSG9Z_zhkX5teQq100RGlgnRjejw8CHCTu77ja7PLtURU3ITWdV8_GxLNxsngiyY4NwxPOkm8F5IaO4c0Ijms2-9e/s1600/click.jpg"
+    },
+    {
+      "title": "Hackers exploram oito falhas do Mitel MiCollab e MiVoice, incluindo bugs críticos de RCE",
+      "summary": "A Mitel confirmou na quinta-feira que os agentes de ameaças estão explorando oito vulnerabilidades no MiCollab e no MiVoice Business Solution Virtual Instance (MiVB SVI), dias depois de lançar um script de proteção atualizado para ajudar os clientes a mitigar ",
+      "category": "VULNERABILIDADES",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+      "published": "2026-12-18T17:44:35+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj1wku4uNlSdnjq802iR4T3QdaAru5PmduLCEgUYmxhhNXPIV-NMkn_loBn6_eCiBoBNgHJDEpZBBZTE7q80-bb9FnS2lrmR4OWvqwlbsPby4TwSbrDh03uUB20H7Y0nnktCnF0qSkGb1-DKh6rElIK4lEBAsXfrbYjjPQcgRwvPiQ0S_IYrY84h875t1mG/s1600/colab.jpg"
+    },
+    {
+      "title": "Acelerando a transição para uma criptografia mais forte",
+      "summary": "A mudança para a criptografia pós-quântica será uma das transições de segurança mais importantes que nossa indústria já enfrentou. A postagem Acelerando a transição para uma criptografia mais forte apareceu pela primeira vez no Blog de segurança da Microsoft.",
+      "category": "DEFESA",
+      "source": "Microsoft Security",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
+      "published": "2026-12-18T17:00:00+00:00",
+      "image": ""
+    },
+    {
+      "title": "MDASH ajuda equipes a fortalecer a criptografia no código-fonte",
+      "summary": "A nova detecção criptográfica no MDASH ajuda as equipes a fortalecer a criptografia no código-fonte, compreender o impacto na segurança e planejar a transição para a criptografia pós-quântica. A postagem MDASH ajuda equipes a fortalecer a criptografia no códig",
+      "category": "DEFESA",
+      "source": "Microsoft Security",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/",
+      "published": "2026-12-18T17:00:00+00:00",
+      "image": ""
+    },
+    {
+      "title": "Chatbots são sua linha de frente e seu maior risco",
+      "summary": "Os chatbots de IA podem violar as políticas da empresa, divulgar informações confidenciais e criar riscos regulatórios, mesmo quando interagem com usuários bem-intencionados. Anaconda explica por que as organizações precisam de testes de segurança automatizado",
+      "category": "CLOUD & IA",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+      "published": "2026-12-18T15:00:10+00:00",
+      "image": ""
+    },
+    {
+      "title": "Em outras notícias: Deloitte Breach afeta 390k, Gemini Titanium do Google, Record Crypto Theft",
+      "summary": "Histórias dignas de nota que podem ter passado despercebidas: worm NemesIIS, incidente de segurança cibernética da Barnes & Noble, falha crítica do VMware Kubernetes. A postagem Em outras notícias: Deloitte Breach afeta 390k, Gemini Titanium do Google, Record ",
+      "category": "INCIDENTES",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
+      "published": "2026-12-18T14:36:17+00:00",
+      "image": ""
+    },
+    {
+      "title": "Entrevista de emprego falsa levou à violação de dados do 1Password",
+      "summary": "Um agente de ameaça teve como alvo um desenvolvedor 1Password, roubou seu token GitHub CLI OAuth e o usou para baixar dados e enviar código malicioso. A postagem Entrevista de trabalho falsa levou à violação de dados do 1Password apareceu pela primeira vez em ",
+      "category": "AMEAÇAS",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
+      "published": "2026-12-18T14:31:09+00:00",
+      "image": ""
+    },
+    {
+      "title": "Em meio a ataques crescentes, as pequenas empresas precisam de mais apoio governamental",
+      "summary": "O Grupo de Trabalho do G7 sobre Segurança Cibernética afirma que os ataques às pequenas e médias empresas (PME) colocam em risco as cadeias de abastecimento e a grande economia.",
+      "category": "INCIDENTES",
+      "source": "Dark Reading",
+      "url": "https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support",
+      "published": "2026-12-18T14:00:00+00:00",
+      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt6c7a6b84a07d04bc/6b241ed0a26b6ca9368f4b2c/small-business-computer-SaiArLawKa2-shutterstock.jpg?width=720&quality=80&disable=upscale"
+    },
     {
       "title": "A verificação de segurança da Microsoft desencadeou uma grande interrupção do Azure",
       "summary": "Uma verificação de segurança interna expôs um bug inativo do Host Agent, deixando os servidores de armazenamento do Azure offline em várias regiões. A postagem A verificação de segurança da Microsoft acionou uma grande interrupção do Azure apareceu pela primei",
       "category": "DEFESA",
       "source": "SecurityWeek",
       "url": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
+      "published": "2026-12-18T12:53:57+00:00",
+      "image": ""
+    },
+    {
+      "title": "A verificação de segurança da Microsoft desencadeou uma grande interrupção do Azure - SecurityWeek",
+      "summary": "A verificação de segurança da Microsoft desencadeou uma grande interrupção do Azure SecurityWeek",
+      "category": "DEFESA",
+      "source": "SecurityWeek",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSThwVjE3RDd6VGFIRkY4c2ZyZjlrSVVXZ3lJbTNacDhJMVlsWVk2Vm11aGFsX3ZGbUFpVXJ0SkI1SDc0Mk1kLWtwUV9ZUG01UjhHdDNmMGhBYjBaX043N2FERlZyZXN4cUN3S1hTRkRvaEFmSnByM2k0d2p1Vnc5S05aYUNEdUZkLXfSAY8BQVVfeXFMTlFmeGNZeDd5ZmZVTGVfTW1GOVd4ZVZqeXBnVjRvNEJoZHRNUm0ydldwMmlPeHl3YmFrMVhXS3lmMzRoUkxDcG1FUHVUNDlPcERrQS1pQmExLVc3RWFpNkZUVm1YQ0w3eGh1RVBEOGZSNkZCNmRBRUYzaXlCNVc2Zk9HUm95enc4clVxWUtvUFU?oc=5",
       "published": "2026-12-18T12:53:57+00:00",
       "image": ""
     },
@@ -47,6 +137,15 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinzBV77rVm5FkwzWPCOi231Khmdi__H6VAY5B0My_U4sWQwKKplS_HZf21xohji32tZbQBv04S1m111iKUjeu9yXjnviAJqVnBpCA-o_QB7SHHD59AM0fsJ4AOBOZQ2M3ihQsn6Y0LCC-NYSbIqcsZ_TBRxEKg8sxu03zwc_QtjGZicTZho-E0Ri8FCQDf/s1600/iran-cbc.jpg"
     },
     {
+      "title": "Supostos hackers iranianos usam sites falsos do Atlantic Council e da CBS News para fornecer backdoors - The Hacker News",
+      "summary": "Supostos hackers iranianos usam sites falsos do Atlantic Council e da CBS News para fornecer backdoors The Hacker News",
+      "category": "DEFESA",
+      "source": "The Hacker News",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE95MG5YRWZvVGNKYnFaMGc3WU4tbmpwLWRlaWJVNGxDbzRLalBpMW5GcWxrU3RMYUdyNGxrazRhTHBBNkNXY1d5YlRmMFVldUxOcDNPNVFsRXBDQkJORUtvWFB1akU2ZkRzYmYzdndneWR0Uks0eU9OaWxHRXhHZw?oc=5",
+      "published": "2026-12-18T11:37:00+00:00",
+      "image": ""
+    },
+    {
       "title": "Como provar que suas proteções de IA impedem ataques reais",
       "summary": "As equipes de segurança testam seus firewalls, sistemas EDR e gateways de e-mail de acordo com um cronograma, porque a experiência lhes ensinou que um controle configurado não é necessariamente eficaz. Os controles em torno dos aplicativos de IA ainda não prog",
       "category": "INCIDENTES",
@@ -56,112 +155,13 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrXPm3sfB1ieb40ruTcw59ZDlugiSk1GXQxeNAc-QhHnkM9O5G3GqoMyL7rEHjHRJpi29NKZech5uHGSixXYwtjgXorrJ_dtYcLEW-kbj8lP7C4JhkPmNT6dW6r5-KgltyQMWtp-Q7QvuMc-VoHdIQvqZVr8355JJ93a4xEH7TTswUJKyc3_lx2Q4CBhU/s1600/picus-main.jpg"
     },
     {
-      "title": "Nova vulnerabilidade Barracuda ESG explorada em ataques de dia zero",
-      "summary": "A Barracuda Networks lançou patches de segurança para corrigir uma vulnerabilidade do Email Security Gateway (ESG) explorada em ataques de injeção de comando. [...]",
-      "category": "VULNERABILIDADES",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-      "published": "2026-12-18T11:24:48+00:00",
-      "image": ""
-    },
-    {
-      "title": "Apache Traffic Server corrige 39 vulnerabilidades, incluindo duas falhas no CVSS 3.1 com pontuação 10.0",
-      "summary": "A Apache Software Foundation corrigiu 39 falhas de segurança no Apache Traffic Server, um proxy de cache de código aberto que fica na frente de sites e redes de distribuição de conteúdo. Dois dos mais sérios permitem que um invasor passe solicitações ocultas p",
-      "category": "VULNERABILIDADES",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
-      "published": "2026-12-18T11:13:35+00:00",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhftNx9aqTa_S2zEbQtAj6kpYvqkEalb-koI4bxXEaU-rjnBwdu06tpTUH1L50wa3enzGf-Rq6toVbTtslEKBfQ5sYRTHfkRVZXUWyXTibt1pxEGssdJgqlrmAc_vhP099obNlcvPHWhFYFvSFcAwLB8Q4-IgtJcPCjbIERRKaaeL17XhyphenhyphenE8REd3Enn3w0/s1600/apache-traffic.jpg"
-    },
-    {
-      "title": "Apache Traffic Server corrige 39 vulnerabilidades, incluindo duas falhas no CVSS 3.1 com pontuação 10.0 - The Hacker News",
-      "summary": "Apache Traffic Server corrige 39 vulnerabilidades, incluindo duas falhas no CVSS 3.1 com pontuação 10.0 The Hacker News",
-      "category": "VULNERABILIDADES",
-      "source": "The Hacker News",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE45MUZiaGFHZDM0SGFJZElRaWhjOURkWmJ0NFlFZmxRdnZ1eW41b1E1Z3h4YVgyN01ORWRoTzdjczBXUXdINS1vM1BMSEhpUXdyZnJXUmtMcGV6R0MxUnFUQzd1TDBwQ1FJWlR4QzNsWjJ3OHFtWTdIZjA4Zw?oc=5",
-      "published": "2026-12-18T11:13:00+00:00",
-      "image": ""
-    },
-    {
-      "title": "Segunda falha do Drupal encontrada na Antrópica é atacada",
-      "summary": "CVE-2026-154269 permite que invasores não autenticados leiam dados restritos por meio do módulo JSON:API do Drupal e está sendo explorado. A postagem Segunda falha do Drupal encontrada na Antrópica é atacada apareceu pela primeira vez na SecurityWeek.",
-      "category": "VULNERABILIDADES",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
-      "published": "2026-12-18T11:04:15+00:00",
-      "image": ""
-    },
-    {
-      "title": "A violação de dados da Deloitte expôs informações de quase 390.000 funcionários",
-      "summary": "A Deloitte, uma das maiores empresas de contabilidade do mundo, revelou no início desta semana que os invasores roubaram os dados da folha de pagamento de quase 390.000 funcionários em um hack em setembro. [...]",
-      "category": "INCIDENTES",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
-      "published": "2026-12-18T10:20:40+00:00",
-      "image": ""
-    },
-    {
-      "title": "SonicWall alerta sobre falha crítica do SMA1000 alvo de ataques",
-      "summary": "A SonicWall alertou os clientes que os invasores têm como alvo uma vulnerabilidade crítica de desvio de autenticação SMA1000 corrigida na quinta-feira. [...]",
-      "category": "VULNERABILIDADES",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
-      "published": "2026-12-18T09:16:32+00:00",
-      "image": ""
-    },
-    {
-      "title": "Barracuda alerta sobre terceira vulnerabilidade ESG explorada desde novembro",
-      "summary": "Os invasores exploraram o CVE-2026-151754 para obter acesso root aos dispositivos Barracuda ESG, excluir logs e plantar arquivos persistentes. A postagem Barracuda alerta sobre terceira vulnerabilidade ESG explorada desde novembro apareceu pela primeira vez na",
-      "category": "VULNERABILIDADES",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
-      "published": "2026-12-18T09:12:30+00:00",
-      "image": ""
-    },
-    {
-      "title": "SonicWall corrige falha do SMA 1000 após suspeitas de ataques",
-      "summary": "Um desvio de autenticação pode permitir que invasores não autenticados leiam a configuração do dispositivo SMA 1000 e assumam o controle do sistema operacional. A postagem SonicWall corrige falha do SMA 1000 após ataques suspeitos apareceu pela primeira vez na",
-      "category": "INCIDENTES",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
-      "published": "2026-12-18T09:06:31+00:00",
-      "image": ""
-    },
-    {
-      "title": "CISA sinaliza 21 falhas sob ataque ativo, incluindo PingAM, Barracuda ESG e Drupal",
-      "summary": "A Agência de Segurança Cibernética e de Infraestrutura dos EUA (CISA) adicionou três falhas de segurança que afetam o Ping Identity PingAM, o Barracuda Email Security Gateway (ESG) e o Drupal Core ao seu catálogo de Vulnerabilidades Exploradas Conhecidas (KEV)",
-      "category": "VULNERABILIDADES",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
-      "published": "2026-12-18T08:56:08+00:00",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgadBeBfpJcI_A3-4oKb_nEPO5_l5w3Tn5rm4vo234lwCWjFbo0LD_YEpDFRA-LYgAWQkkW94HaTzZexeZ83uJEFnKyYjXUsX8C-IZAla1CSL6uS_Uv1HJ3DdRTdaPT-My7OHSpOGQ8ObZpt20NgmCARMyY_dsfIX-ruTK0C-BGCzHvBUWKYBtFL7LxFpBw/s1600/ping-drupal.jpg"
-    },
-    {
-      "title": "CISA sinaliza 21 falhas sob ataque ativo, incluindo PingAM, Barracuda ESG e Drupal - The Hacker News",
-      "summary": "CISA sinaliza 21 falhas sob ataque ativo, incluindo PingAM, Barracuda ESG e Drupal The Hacker News",
+      "title": "Como provar que suas proteções de IA impedem ataques reais - The Hacker News",
+      "summary": "Como provar que suas proteções de IA impedem ataques reais The Hacker News",
       "category": "INCIDENTES",
       "source": "The Hacker News",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORzN3SHU0X1A1X3RrSHlXbnhQUzl0elpjMF9yZG9fcW5ZLURUdXFseDJNX1pmeHJMS21rTkhYTHhJZ2p0OHAtZEw1NVFuUGNjRFFqU2Y5azZyZm9wZl9zdnFzRGhva2hFRzB3X1hKZVNnY0hpZmtVTHhqdUJGREw0TzM2cHg?oc=5",
-      "published": "2026-12-18T08:56:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQlpVTndQQzBUVVJsVF9Gc3o5ZEhrVi1NQ1VCem90QXV0ZzRQNWlQLTI5LWVtTVViUE5aeXE2amhsdTlFVHlSM2ZJSm5mNUpLeU00UzRJMXJod3AxUnlBUEdlb056UFZydGt6TzFYanE4M2xVckgtVDd5UXBDc2wzag?oc=5",
+      "published": "2026-12-18T11:25:00+00:00",
       "image": ""
-    },
-    {
-      "title": "1Password vincula violação de segurança de novembro a entrevista de emprego falsa",
-      "summary": "O 1Password diz que os invasores que roubaram dados de clientes em uma violação em novembro infectaram pela primeira vez o computador pessoal de um desenvolvedor do 1Password com malware em uma falsa entrevista de emprego. [...]",
-      "category": "AMEAÇAS",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
-      "published": "2026-12-18T08:13:51+00:00",
-      "image": ""
-    },
-    {
-      "title": "1. O hack de senha começou com uma entrevista de emprego falsa e levou ao roubo de dados de contas de clientes",
-      "summary": "Um invasor usou um token de desenvolvedor roubado para enviar código não revisado para um dos serviços de produção do 1Password e baixar registros de contas de clientes antes que os respondentes revertessem o serviço, disse o gerenciador de senhas em dois rela",
-      "category": "INCIDENTES",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
-      "published": "2026-12-18T06:04:58+00:00",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiRgiJ31s_mFRow_oefACK3zkL8DMPMtD9kkcgQnfRGXzIoE-B7Xls8CzWefpbnQdOkMjvJwfLBO7nJgqk_QgoJeZF_1cenZswlpuStQPq5YdDl2vi_FdWCZAbuO6CbKVATzbW3j5w_v3oahc1WSG0twk00J4jvgfyKkxxpdMhmMfskEJwIesiaaQq4fH4/s1600/1PASS.jpg"
     }
   ]
 }
