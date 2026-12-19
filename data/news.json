@@ -1,6 +1,51 @@
 {
-  "updated_at": "2026-12-18T19:51:38.258639+00:00",
+  "updated_at": "2026-12-19T00:41:38.820458+00:00",
   "items": [
+    {
+      "title": "A violação da Quest Diagnostics expõe dados de saúde de 2,45 milhões de pacientes",
+      "summary": "A gigante dos laboratórios clínicos Quest Diagnostics confirmou que uma violação de dados divulgada em outubro expôs informações pessoais e médicas de aproximadamente 2,45 milhões de indivíduos. [...]",
+      "category": "INCIDENTES",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+      "published": "2026-12-18T22:41:27+00:00",
+      "image": ""
+    },
+    {
+      "title": "Hackers atingem duas empresas de energia polonesas e causam transtornos",
+      "summary": "Os governos alertam que grandes ataques a alvos de infra-estruturas críticas como o da Polónia se tornarão cada vez mais comuns na era da IA.",
+      "category": "INCIDENTES",
+      "source": "Dark Reading",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
+      "published": "2026-12-18T21:36:22+00:00",
+      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf4b910c61c5a9c1b/6b2594d80de2d71fd94755cc/Orlen-tupungato-Getty.jpg?width=720&quality=80&disable=upscale"
+    },
+    {
+      "title": "FreshBooks coloca a plataforma de contabilidade offline após ameaça à segurança",
+      "summary": "A plataforma de contabilidade e faturamento baseada em nuvem FreshBooks desativou seus sistemas na quinta-feira após detectar uma ameaça à segurança, deixando os clientes incapazes de acessar suas contas por mais de 24 horas. [...]",
+      "category": "AMEAÇAS",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+      "published": "2026-12-18T21:11:31+00:00",
+      "image": ""
+    },
+    {
+      "title": "Gigantes poloneses da energia atingidos por ataques cibernéticos que atrapalham as vendas dos postos de gasolina",
+      "summary": "Duas grandes empresas energéticas polacas, Orlen e Tauron, foram atingidas por ataques cibernéticos que interromperam as operações e podem ter comprometido dados. [...]",
+      "category": "INCIDENTES",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+      "published": "2026-12-18T20:12:09+00:00",
+      "image": ""
+    },
+    {
+      "title": "Ataque de canal lateral pode vazar dados do cofre 1Password para qualquer site",
+      "summary": "Uma vulnerabilidade na extensão do navegador 1Password, em sua configuração padrão, pode vazar endereços de e-mail, nomes de usuários e dados de cartão de crédito para qualquer site que os usuários visitem com seu cofre de senhas desbloqueado. [...]",
+      "category": "VULNERABILIDADES",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+      "published": "2026-12-18T19:54:51+00:00",
+      "image": ""
+    },
     {
       "title": "Falhas de dispositivos Cisco e Barracuda Edge de gravidade máxima sob ataque",
       "summary": "As organizações precisam corrigir ou substituir seus dispositivos de borda rapidamente para se protegerem contra a exploração dos bugs, agora listados no catálogo de Vulnerabilidades Conhecidas Exploradas da CISA.",
@@ -20,6 +65,15 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgP4onPvPKbVn75Lyv9xAyoRqoyUyKE6xdLH4Lx0iK6JUzKbQPzZ78oueCtxMJ2yvlyy842D908kIuE0rPmD2SLaE4DLKkDtTWvNLGVSG9Z_zhkX5teQq100RGlgnRjejw8CHCTu77ja7PLtURU3ITWdV8_GxLNxsngiyY4NwxPOkm8F5IaO4c0Ijms2-9e/s1600/click.jpg"
     },
     {
+      "title": "Novo backdoor SUOMIRAT baseado em ferrugem com recursos de worming implantados por meio de ataques ClickFix - The Hacker News",
+      "summary": "Novo backdoor SUOMIRAT baseado em ferrugem com recursos de worming implantados por meio de ataques ClickFix The Hacker News",
+      "category": "INCIDENTES",
+      "source": "The Hacker News",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRHVDdGxOQVZIUzlvZW0xS21ZMXFzYWZNMlpSbUJqb1lJdThjUWtrMHl3NFY4RUVwWWlaeG5OS0c1QnFoeHdIdVZ0cEc5aGw0c2FRUk9QLWRIWHUtVkNqT28yQUMxdjVVcm1OVFFmSDM5RkpSTmhsNS0teGRxV0NRRFBn?oc=5",
+      "published": "2026-12-18T17:45:00+00:00",
+      "image": ""
+    },
+    {
       "title": "Hackers exploram oito falhas do Mitel MiCollab e MiVoice, incluindo bugs críticos de RCE",
       "summary": "A Mitel confirmou na quinta-feira que os agentes de ameaças estão explorando oito vulnerabilidades no MiCollab e no MiVoice Business Solution Virtual Instance (MiVB SVI), dias depois de lançar um script de proteção atualizado para ajudar os clientes a mitigar ",
       "category": "VULNERABILIDADES",
@@ -27,6 +81,15 @@
       "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
       "published": "2026-12-18T17:44:35+00:00",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj1wku4uNlSdnjq802iR4T3QdaAru5PmduLCEgUYmxhhNXPIV-NMkn_loBn6_eCiBoBNgHJDEpZBBZTE7q80-bb9FnS2lrmR4OWvqwlbsPby4TwSbrDh03uUB20H7Y0nnktCnF0qSkGb1-DKh6rElIK4lEBAsXfrbYjjPQcgRwvPiQ0S_IYrY84h875t1mG/s1600/colab.jpg"
+    },
+    {
+      "title": "Hackers exploram oito falhas do Mitel MiCollab e MiVoice, incluindo bugs críticos de RCE - The Hacker News",
+      "summary": "Hackers exploram oito falhas do Mitel MiCollab e MiVoice, incluindo bugs críticos de RCE The Hacker News",
+      "category": "VULNERABILIDADES",
+      "source": "The Hacker News",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNXpjLVNyTXlYOGlVNzNxazhYZ1VrNjhzbGI4Wk1pYlFuS3BRR2I1WXBIMkQ1Nks3WUJray02LUJOa2t6Mk90c0JiazBLUkVZWXNEd05yRmhXR0VHNEpQanZxMnZRU0hYb0RfTS1raEV1MUViRGlCckQ2N3VyZlBIXw?oc=5",
+      "published": "2026-12-18T17:44:00+00:00",
+      "image": ""
     },
     {
       "title": "Acelerando a transição para uma criptografia mais forte",
@@ -66,7 +129,7 @@
     },
     {
       "title": "Entrevista de emprego falsa levou à violação de dados do 1Password",
-      "summary": "Um agente de ameaça teve como alvo um desenvolvedor 1Password, roubou seu token GitHub CLI OAuth e o usou para baixar dados e enviar código malicioso. A postagem Entrevista de trabalho falsa levou à violação de dados do 1Password apareceu pela primeira vez em ",
+      "summary": "Um agente de ameaça teve como alvo um desenvolvedor 1Password, roubou seu token GitHub CLI OAuth e o usou para baixar dados e enviar código malicioso. A postagem Entrevista de trabalho falsa levou à violação de dados do 1Password apareceu pela primeira vez na ",
       "category": "AMEAÇAS",
       "source": "SecurityWeek",
       "url": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
@@ -84,7 +147,7 @@
     },
     {
       "title": "A verificação de segurança da Microsoft desencadeou uma grande interrupção do Azure",
-      "summary": "Uma verificação de segurança interna expôs um bug inativo do Host Agent, deixando os servidores de armazenamento do Azure offline em várias regiões. A postagem A verificação de segurança da Microsoft acionou uma grande interrupção do Azure apareceu pela primei",
+      "summary": "Uma verificação de segurança interna expôs um bug inativo do Agente Host, deixando os servidores do Armazenamento do Azure offline em várias regiões. A postagem A verificação de segurança da Microsoft acionou uma grande interrupção do Azure apareceu pela prime",
       "category": "DEFESA",
       "source": "SecurityWeek",
       "url": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
@@ -98,69 +161,6 @@
       "source": "SecurityWeek",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSThwVjE3RDd6VGFIRkY4c2ZyZjlrSVVXZ3lJbTNacDhJMVlsWVk2Vm11aGFsX3ZGbUFpVXJ0SkI1SDc0Mk1kLWtwUV9ZUG01UjhHdDNmMGhBYjBaX043N2FERlZyZXN4cUN3S1hTRkRvaEFmSnByM2k0d2p1Vnc5S05aYUNEdUZkLXfSAY8BQVVfeXFMTlFmeGNZeDd5ZmZVTGVfTW1GOVd4ZVZqeXBnVjRvNEJoZHRNUm0ydldwMmlPeHl3YmFrMVhXS3lmMzRoUkxDcG1FUHVUNDlPcERrQS1pQmExLVc3RWFpNkZUVm1YQ0w3eGh1RVBEOGZSNkZCNmRBRUYzaXlCNVc2Zk9HUm95enc4clVxWUtvUFU?oc=5",
       "published": "2026-12-18T12:53:57+00:00",
-      "image": ""
-    },
-    {
-      "title": "Palo Alto Networks confirma acordo de segurança da Clutch após negociações de US$ 500 milhões",
-      "summary": "Os recursos de descoberta de agentes de IA e proteção de identidade da Clutch Security serão integrados às plataformas Prisma AIRS e Idira da Palo Alto Networks. A postagem Palo Alto Networks confirma acordo de segurança da Clutch após negociações relatadas de",
-      "category": "CLOUD & IA",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/",
-      "published": "2026-12-18T12:20:42+00:00",
-      "image": ""
-    },
-    {
-      "title": "Falhas críticas do proxy LiteLLM permitem controle de administrador e roubo de chave de API do provedor de IA",
-      "summary": "Falhas no proxy LiteLLM podem permitir que um chamador com qualquer chave válida assuma o controle administrativo total do gateway e leia os segredos que ele contém, incluindo chaves do provedor de IA e sua chave mestra, os mantenedores do projeto divulgaram h",
-      "category": "CLOUD & IA",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
-      "published": "2026-12-18T12:02:23+00:00",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEidM1EXEroggAfv5qoMRqakyPzZAs6SxlWH9R90GIgFJ76QtEuDE_d0N96THDM7BLcrSyidjVPPPLiRNY2BQXStmzeoKrbQD1gh71tNihQRCXDhtqfRDNVAVCllcTRoZwxO33IR1TDr42PbAsgjoY6mQF8fHZAgWTMxAbgOINNW-Z-Je6o8nyV0UeWHMLw/s1600/litellm.jpg"
-    },
-    {
-      "title": "Vulnerabilidade crítica de identidade de Ping explorada em ataques",
-      "summary": "Uma vulnerabilidade de validação inadequada em instalações PingAM auto-hospedadas e não protegidas pode permitir que invasores obtenham acesso elevado. A postagem Vulnerabilidade crítica de identidade de Ping explorada em ataques apareceu pela primeira vez em ",
-      "category": "VULNERABILIDADES",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
-      "published": "2026-12-18T11:41:57+00:00",
-      "image": ""
-    },
-    {
-      "title": "Supostos hackers iranianos usam sites falsos do Atlantic Council e da CBS News para fornecer backdoors",
-      "summary": "Uma suposta campanha de espionagem cibernética iraniana aproveitou páginas falsas do Atlantic Council e da CBS News para hospedar backdoors do macOS e do Windows, de acordo com novas descobertas de Iru. Avalia-se que o objetivo da campanha é atingir bolsistas ",
-      "category": "DEFESA",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
-      "published": "2026-12-18T11:37:38+00:00",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinzBV77rVm5FkwzWPCOi231Khmdi__H6VAY5B0My_U4sWQwKKplS_HZf21xohji32tZbQBv04S1m111iKUjeu9yXjnviAJqVnBpCA-o_QB7SHHD59AM0fsJ4AOBOZQ2M3ihQsn6Y0LCC-NYSbIqcsZ_TBRxEKg8sxu03zwc_QtjGZicTZho-E0Ri8FCQDf/s1600/iran-cbc.jpg"
-    },
-    {
-      "title": "Supostos hackers iranianos usam sites falsos do Atlantic Council e da CBS News para fornecer backdoors - The Hacker News",
-      "summary": "Supostos hackers iranianos usam sites falsos do Atlantic Council e da CBS News para fornecer backdoors The Hacker News",
-      "category": "DEFESA",
-      "source": "The Hacker News",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE95MG5YRWZvVGNKYnFaMGc3WU4tbmpwLWRlaWJVNGxDbzRLalBpMW5GcWxrU3RMYUdyNGxrazRhTHBBNkNXY1d5YlRmMFVldUxOcDNPNVFsRXBDQkJORUtvWFB1akU2ZkRzYmYzdndneWR0Uks0eU9OaWxHRXhHZw?oc=5",
-      "published": "2026-12-18T11:37:00+00:00",
-      "image": ""
-    },
-    {
-      "title": "Como provar que suas proteções de IA impedem ataques reais",
-      "summary": "As equipes de segurança testam seus firewalls, sistemas EDR e gateways de e-mail de acordo com um cronograma, porque a experiência lhes ensinou que um controle configurado não é necessariamente eficaz. Os controles em torno dos aplicativos de IA ainda não prog",
-      "category": "INCIDENTES",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
-      "published": "2026-12-18T11:25:19+00:00",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrXPm3sfB1ieb40ruTcw59ZDlugiSk1GXQxeNAc-QhHnkM9O5G3GqoMyL7rEHjHRJpi29NKZech5uHGSixXYwtjgXorrJ_dtYcLEW-kbj8lP7C4JhkPmNT6dW6r5-KgltyQMWtp-Q7QvuMc-VoHdIQvqZVr8355JJ93a4xEH7TTswUJKyc3_lx2Q4CBhU/s1600/picus-main.jpg"
-    },
-    {
-      "title": "Como provar que suas proteções de IA impedem ataques reais - The Hacker News",
-      "summary": "Como provar que suas proteções de IA impedem ataques reais The Hacker News",
-      "category": "INCIDENTES",
-      "source": "The Hacker News",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQlpVTndQQzBUVVJsVF9Gc3o5ZEhrVi1NQ1VCem90QXV0ZzRQNWlQLTI5LWVtTVViUE5aeXE2amhsdTlFVHlSM2ZJSm5mNUpLeU00UzRJMXJod3AxUnlBUEdlb056UFZydGt6TzFYanE4M2xVckgtVDd5UXBDc2wzag?oc=5",
-      "published": "2026-12-18T11:25:00+00:00",
       "image": ""
     }
   ]
