@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-20T12:36:58.102809+00:00",
+  "updated_at": "2026-12-20T19:25:18.826779+00:00",
   "items": [
+    {
+      "title": "Hacker condenado por ataques apoiados pela Rússia ao setor energético dos EUA",
+      "summary": "Um hacker foi condenado a 100 meses de prisão por trabalhar com um grupo de ataque patrocinado pelo Estado russo para violar e interromper sistemas em instalações de infraestrutura de petróleo e gás nos Estados Unidos. [...]",
+      "category": "INCIDENTES",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+      "published": "2026-12-20T15:26:44+00:00",
+      "image": ""
+    },
     {
       "title": "Mitel detalha oito falhas exploradas do MiCollab enquanto CISA soa alarme",
       "summary": "A CISA adicionou todos os oito defeitos ao seu catálogo KEV, instando as agências civis federais a corrigi-los dentro de três dias. A postagem Mitel detalha oito falhas exploradas do MiCollab enquanto CISA soa alarme apareceu pela primeira vez na SecurityWeek.",
@@ -30,7 +39,7 @@
     },
     {
       "title": "Falhas recentes do plug-in de backup Acronis cPanel exploradas em ataques",
-      "summary": "A Acronis alerta que duas falhas de escalonamento de privilégios locais de alta gravidade foram exploradas em ataques limitados e direcionados. O post Falhas recentes do plug-in de backup do Acronis cPanel exploradas em ataques apareceu pela primeira vez em Se",
+      "summary": "A Acronis alerta que duas falhas de escalonamento de privilégios locais de alta gravidade foram exploradas em ataques limitados e direcionados. O posto Falhas recentes do plug-in de backup do Acronis cPanel exploradas em ataques apareceu pela primeira vez em S",
       "category": "VULNERABILIDADES",
       "source": "SecurityWeek",
       "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
@@ -38,11 +47,20 @@
       "image": ""
     },
     {
-      "title": "Russo preso nos EUA por participação na onda de hackers no ICS",
+      "title": "Russo preso nos EUA por participação na onda de hackers do ICS",
       "summary": "Artem Revenskii trabalhou com o Sector16, um grupo patrocinado pelo governo russo, em operações de hacking visando sistemas ICS e SCADA. A postagem Russo preso nos EUA por participação na onda de hackers do ICS apareceu pela primeira vez na SecurityWeek.",
       "category": "DEFESA",
       "source": "SecurityWeek",
       "url": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
+      "published": "2026-12-19T12:24:27+00:00",
+      "image": ""
+    },
+    {
+      "title": "Russo preso nos EUA por participação na onda de hackers no ICS - SecurityWeek",
+      "summary": "Russo preso nos EUA por participação na onda de hackers do ICS SecurityWeek",
+      "category": "DEFESA",
+      "source": "SecurityWeek",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZkxhd0RhcFBvcWVBaXZRUE5xZU1QVkM1amw1UnctdThUb3F1WWFJNkZoUkI3Sk5vWDBqblptS3FDam5GQlRPT3VWUmxneVRIY0hLUU56cGtaamhaTERpUnJ3N3lmUjJzeERRbGNFeHVrX1lSSC1maDRIUktWVXcwbXN4V0xmY0XSAYwBQVVfeXFMTmJrbHZNREVEQlRyS1JGR0laM0NqamR6YTdGci1EX1dFcHFjd1I3Y0xMUEhhUUVIb25NeFdBYjZMX2hFVGNNdlRiLU4wcWFKUEJUQllvemlHM1gydXg3cU9YMGwySnpnbThjSmlHenRwdVpScXZhb3A4Z2o0RGE3aTlNM0pNZ2Y3TEc3WHA?oc=5",
       "published": "2026-12-19T12:24:27+00:00",
       "image": ""
     },
@@ -92,6 +110,15 @@
       "image": ""
     },
     {
+      "title": "Como os CISOs estão comprimindo os planos de migração pós-quântica",
+      "summary": "Alertas recentes sobre fraquezas criptográficas fizeram com que os líderes de segurança acelerassem seus planos de migração de criptografia pós-quântica, mas é difícil avançar mais rápido sem quebrar as coisas.",
+      "category": "DEFESA",
+      "source": "Dark Reading",
+      "url": "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans",
+      "published": "2026-12-18T20:11:56+00:00",
+      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltecb7c262cbfa9b05/64f171cf2263b30895ad2627/race_car-James_Forrester-Alamy.jpg?width=720&quality=80&disable=upscale"
+    },
+    {
       "title": "Ataque de canal lateral pode vazar dados do cofre 1Password para qualquer site",
       "summary": "Uma vulnerabilidade na extensão do navegador 1Password, em sua configuração padrão, pode vazar endereços de e-mail, nomes de usuários e dados de cartão de crédito para qualquer site que os usuários visitem com seu cofre de senhas desbloqueado. [...]",
       "category": "VULNERABILIDADES",
@@ -119,15 +146,6 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgP4onPvPKbVn75Lyv9xAyoRqoyUyKE6xdLH4Lx0iK6JUzKbQPzZ78oueCtxMJ2yvlyy842D908kIuE0rPmD2SLaE4DLKkDtTWvNLGVSG9Z_zhkX5teQq100RGlgnRjejw8CHCTu77ja7PLtURU3ITWdV8_GxLNxsngiyY4NwxPOkm8F5IaO4c0Ijms2-9e/s1600/click.jpg"
     },
     {
-      "title": "Novo backdoor SUOMIRAT baseado em ferrugem com recursos de worming implantados por meio de ataques ClickFix - The Hacker News",
-      "summary": "Novo backdoor SUOMIRAT baseado em ferrugem com recursos de worming implantados por meio de ataques ClickFix The Hacker News",
-      "category": "INCIDENTES",
-      "source": "The Hacker News",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRHVDdGxOQVZIUzlvZW0xS21ZMXFzYWZNMlpSbUJqb1lJdThjUWtrMHl3NFY4RUVwWWlaeG5OS0c1QnFoeHdIdVZ0cEc5aGw0c2FRUk9QLWRIWHUtVkNqT28yQUMxdjVVcm1OVFFmSDM5RkpSTmhsNS0teGRxV0NRRFBn?oc=5",
-      "published": "2026-12-18T17:45:00+00:00",
-      "image": ""
-    },
-    {
       "title": "Hackers exploram oito falhas do Mitel MiCollab e MiVoice, incluindo bugs críticos de RCE",
       "summary": "A Mitel confirmou na quinta-feira que os agentes de ameaças estão explorando oito vulnerabilidades no MiCollab e no MiVoice Business Solution Virtual Instance (MiVB SVI), dias depois de lançar um script de proteção atualizado para ajudar os clientes a mitigar ",
       "category": "VULNERABILIDADES",
@@ -143,24 +161,6 @@
       "source": "Microsoft Security",
       "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
       "published": "2026-12-18T17:00:00+00:00",
-      "image": ""
-    },
-    {
-      "title": "MDASH ajuda equipes a fortalecer a criptografia no código-fonte",
-      "summary": "A nova detecção criptográfica no MDASH ajuda as equipes a fortalecer a criptografia no código-fonte, compreender o impacto na segurança e planejar a transição para a criptografia pós-quântica. A postagem MDASH ajuda equipes a fortalecer a criptografia no códig",
-      "category": "DEFESA",
-      "source": "Microsoft Security",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/",
-      "published": "2026-12-18T17:00:00+00:00",
-      "image": ""
-    },
-    {
-      "title": "Chatbots são sua linha de frente e seu maior risco",
-      "summary": "Os chatbots de IA podem violar as políticas da empresa, divulgar informações confidenciais e criar riscos regulatórios, mesmo quando interagem com usuários bem-intencionados. Anaconda explica por que as organizações precisam de testes de segurança automatizado",
-      "category": "CLOUD & IA",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
-      "published": "2026-12-18T15:00:10+00:00",
       "image": ""
     }
   ]
