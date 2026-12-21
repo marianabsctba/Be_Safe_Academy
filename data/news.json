@@ -1,6 +1,51 @@
 {
-  "updated_at": "2026-12-21T00:30:47.967759+00:00",
+  "updated_at": "2026-12-21T10:52:49.994015+00:00",
   "items": [
+    {
+      "title": "Violação de dados da Agência Fiscal Britânica impacta 8,5 milhões",
+      "summary": "HM Revenue and Customs foi hackeado em 2023 por meio de uma vulnerabilidade do Oracle WebLogic que ele conhecia, mas não corrigiu. A postagem Violação de dados da agência tributária britânica impacta 8,5 milhões apareceu pela primeira vez na SecurityWeek.",
+      "category": "VULNERABILIDADES",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/",
+      "published": "2026-12-21T10:40:10+00:00",
+      "image": ""
+    },
+    {
+      "title": "Violação de dados do Guitar Center atinge quase 4,4 milhões de pessoas",
+      "summary": "O Guitar Center disse aos reguladores do Oregon que quase 4,4 milhões de pessoas foram afetadas por um incidente que expôs dados de cartões de pagamento. A postagem Violação de dados do Guitar Center atinge quase 4,4 milhões de pessoas apareceu pela primeira v",
+      "category": "INCIDENTES",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/",
+      "published": "2026-12-21T09:50:31+00:00",
+      "image": ""
+    },
+    {
+      "title": "Congresso corre para apertar os controles de exportação de IA após as investigações da Nvidia",
+      "summary": "O Congresso está correndo para reprimir os riscos à segurança nacional após a chegada da tecnologia da Nvidia à China. A postagem Congresso se apressa para apertar os controles de exportação de IA após as investigações da Nvidia apareceu pela primeira vez na S",
+      "category": "CLOUD & IA",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
+      "published": "2026-12-21T08:37:18+00:00",
+      "image": ""
+    },
+    {
+      "title": "Violação de dados da Konami pode afetar 2,2 milhões de registros",
+      "summary": "Os hackers comprometeram o serviço online Konami Style e potencialmente vazaram dados da conta, incluindo informações pessoais. O posto Violação de dados da Konami pode afetar 2,2 milhões de registros apareceu pela primeira vez em SecurityWeek.",
+      "category": "INCIDENTES",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/",
+      "published": "2026-12-21T08:26:35+00:00",
+      "image": ""
+    },
+    {
+      "title": "Falha crítica do Keycloak supostamente explorada para sequestrar contas",
+      "summary": "Uma vulnerabilidade crítica de desvio de autenticação do Keycloak está sendo explorada em ataques, permitindo que os agentes da ameaça assumam o controle de contas de usuários, incluindo contas de administradores, sem saber suas senhas ou completar a autentica",
+      "category": "VULNERABILIDADES",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+      "published": "2026-12-21T03:53:54+00:00",
+      "image": ""
+    },
     {
       "title": "Hacker condenado por ataques apoiados pela Rússia ao setor energético dos EUA",
       "summary": "Um hacker foi condenado a 100 meses de prisão por trabalhar com um grupo de ataque patrocinado pelo Estado russo para violar e interromper sistemas em instalações de infraestrutura de petróleo e gás nos Estados Unidos. [...]",
@@ -16,6 +61,15 @@
       "category": "VULNERABILIDADES",
       "source": "SecurityWeek",
       "url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
+      "published": "2026-12-20T11:00:00+00:00",
+      "image": ""
+    },
+    {
+      "title": "Mitel detalha oito falhas exploradas do MiCollab enquanto CISA soa alarme",
+      "summary": "Mitel detalha oito falhas exploradas do MiCollab enquanto CISA soa alarme SecurityWeek",
+      "category": "VULNERABILIDADES",
+      "source": "SecurityWeek",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNazZpLTVBcTdpcnNOclluX1lxaGRsTEl2clF3aGtqNFJtT0dBbS10MWpQNWhWR1FCV3cyVzFPNDJ1aW5XMjNfWU9XLWJUWWI5dVRkbUVwY1FrR1I3YlAwMVJTYU9xbkp5VWxqd3laTld5U01iMnhleElBY3hrd1I5RFVma0NaanE5MmtySU5wM1dQZmhNeUdWME5FZ9IBoAFBVV95cUxPRVQ0VXJ6Ni1fMlhNZUZ6UWJmRURjV3BsZUlMTlRzOWxTQnlFUlM2S0NBMzVfWDdweHRjbFFmTWFHR2todHR0bEdtbTNVSmVlWk8wdmRNMlZYLWtFTUFxMVlrcjZnc2RZNHpDUENfZzR3S21WeVdEVWtOcUhaUGRqN2tkZ3VzWTVkbDZDWUVwNmlQZldKZWpPQXpHbXU3d0RR?oc=5",
       "published": "2026-12-20T11:00:00+00:00",
       "image": ""
     },
@@ -39,7 +93,7 @@
     },
     {
       "title": "Falhas recentes do plug-in de backup Acronis cPanel exploradas em ataques",
-      "summary": "A Acronis alerta que duas falhas de escalonamento de privilégios locais de alta gravidade foram exploradas em ataques limitados e direcionados. O post Falhas recentes do plug-in de backup do Acronis cPanel exploradas em ataques apareceu pela primeira vez em Se",
+      "summary": "A Acronis alerta que duas falhas de escalonamento de privilégios locais de alta gravidade foram exploradas em ataques limitados e direcionados. O posto Falhas recentes do plug-in de backup do Acronis cPanel exploradas em ataques apareceu pela primeira vez em S",
       "category": "VULNERABILIDADES",
       "source": "SecurityWeek",
       "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
@@ -47,7 +101,7 @@
       "image": ""
     },
     {
-      "title": "Russo preso nos EUA por participação na onda de hackers no ICS",
+      "title": "Russo preso nos EUA por participação na onda de hackers do ICS",
       "summary": "Artem Revenskii trabalhou com o Sector16, um grupo patrocinado pelo governo russo, em operações de hacking visando sistemas ICS e SCADA. A postagem Russo preso nos EUA por participação na onda de hackers do ICS apareceu pela primeira vez na SecurityWeek.",
       "category": "DEFESA",
       "source": "SecurityWeek",
@@ -57,7 +111,7 @@
     },
     {
       "title": "Russo preso nos EUA por participação na onda de hackers no ICS - SecurityWeek",
-      "summary": "Russo preso nos EUA por participação na onda de hackers no ICS SecurityWeek",
+      "summary": "Russo preso nos EUA por participação na onda de hackers do ICS SecurityWeek",
       "category": "DEFESA",
       "source": "SecurityWeek",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZkxhd0RhcFBvcWVBaXZRUE5xZU1QVkM1amw1UnctdThUb3F1WWFJNkZoUkI3Sk5vWDBqblptS3FDam5GQlRPT3VWUmxneVRIY0hLUU56cGtaamhaTERpUnJ3N3lmUjJzeERRbGNFeHVrX1lSSC1maDRIUktWVXcwbXN4V0xmY0XSAYwBQVVfeXFMTmJrbHZNREVEQlRyS1JGR0laM0NqamR6YTdGci1EX1dFcHFjd1I3Y0xMUEhhUUVIb25NeFdBYjZMX2hFVGNNdlRiLU4wcWFKUEJUQllvemlHM1gydXg3cU9YMGwySnpnbThjSmlHenRwdVpScXZhb3A4Z2o0RGE3aTlNM0pNZ2Y3TEc3WHA?oc=5",
@@ -107,60 +161,6 @@
       "source": "BleepingComputer",
       "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
       "published": "2026-12-18T20:12:09+00:00",
-      "image": ""
-    },
-    {
-      "title": "Como os CISOs estão comprimindo os planos de migração pós-quântica",
-      "summary": "Alertas recentes sobre fraquezas criptográficas fizeram com que os líderes de segurança acelerassem seus planos de migração de criptografia pós-quântica, mas é difícil avançar mais rápido sem quebrar as coisas.",
-      "category": "DEFESA",
-      "source": "Dark Reading",
-      "url": "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans",
-      "published": "2026-12-18T20:11:56+00:00",
-      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltecb7c262cbfa9b05/64f171cf2263b30895ad2627/race_car-James_Forrester-Alamy.jpg?width=720&quality=80&disable=upscale"
-    },
-    {
-      "title": "Ataque de canal lateral pode vazar dados do cofre 1Password para qualquer site",
-      "summary": "Uma vulnerabilidade na extensão do navegador 1Password, em sua configuração padrão, pode vazar endereços de e-mail, nomes de usuários e dados de cartão de crédito para qualquer site que os usuários visitem com seu cofre de senhas desbloqueado. [...]",
-      "category": "VULNERABILIDADES",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
-      "published": "2026-12-18T19:54:51+00:00",
-      "image": ""
-    },
-    {
-      "title": "Falhas de dispositivos Cisco e Barracuda Edge de gravidade máxima sob ataque",
-      "summary": "As organizações precisam corrigir ou substituir seus dispositivos de borda rapidamente para se protegerem contra a exploração dos bugs, agora listados no catálogo de Vulnerabilidades Conhecidas Exploradas da CISA.",
-      "category": "VULNERABILIDADES",
-      "source": "Dark Reading",
-      "url": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
-      "published": "2026-12-18T18:38:26+00:00",
-      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf5004f9252f1e292/6b256e54f200c919803a77de/peeking_over_the_edge_of_a_cliff-DNY59-GettyImages-158759380.jpg?width=720&quality=80&disable=upscale"
-    },
-    {
-      "title": "Novo backdoor SUOMIRAT baseado em ferrugem com recursos de worming implantados por meio de ataques ClickFix",
-      "summary": "As iscas de engenharia social ClickFix servidas em sites WordPress comprometidos e entregues por meio do sistema de distribuição de tráfego (TDS) KongTuke estão sendo usadas para implantar um novo backdoor baseado em Rust chamado SUOMIRAT. “SUOMIRAT é entregue",
-      "category": "INCIDENTES",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
-      "published": "2026-12-18T17:45:31+00:00",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgP4onPvPKbVn75Lyv9xAyoRqoyUyKE6xdLH4Lx0iK6JUzKbQPzZ78oueCtxMJ2yvlyy842D908kIuE0rPmD2SLaE4DLKkDtTWvNLGVSG9Z_zhkX5teQq100RGlgnRjejw8CHCTu77ja7PLtURU3ITWdV8_GxLNxsngiyY4NwxPOkm8F5IaO4c0Ijms2-9e/s1600/click.jpg"
-    },
-    {
-      "title": "Hackers exploram oito falhas do Mitel MiCollab e MiVoice, incluindo bugs críticos de RCE",
-      "summary": "A Mitel confirmou na quinta-feira que os agentes de ameaças estão explorando oito vulnerabilidades no MiCollab e no MiVoice Business Solution Virtual Instance (MiVB SVI), dias depois de lançar um script de proteção atualizado para ajudar os clientes a mitigar ",
-      "category": "VULNERABILIDADES",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
-      "published": "2026-12-18T17:44:35+00:00",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj1wku4uNlSdnjq802iR4T3QdaAru5PmduLCEgUYmxhhNXPIV-NMkn_loBn6_eCiBoBNgHJDEpZBBZTE7q80-bb9FnS2lrmR4OWvqwlbsPby4TwSbrDh03uUB20H7Y0nnktCnF0qSkGb1-DKh6rElIK4lEBAsXfrbYjjPQcgRwvPiQ0S_IYrY84h875t1mG/s1600/colab.jpg"
-    },
-    {
-      "title": "Acelerando a transição para uma criptografia mais forte",
-      "summary": "A mudança para a criptografia pós-quântica será uma das transições de segurança mais importantes que nossa indústria já enfrentou. A postagem Acelerando a transição para uma criptografia mais forte apareceu pela primeira vez no Blog de segurança da Microsoft.",
-      "category": "DEFESA",
-      "source": "Microsoft Security",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
-      "published": "2026-12-18T17:00:00+00:00",
       "image": ""
     }
   ]
