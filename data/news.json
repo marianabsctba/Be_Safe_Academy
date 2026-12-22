@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026-12-21T21:11:21.231561+00:00",
+  "updated_at": "2026-12-22T02:46:06.975282+00:00",
   "items": [
+    {
+      "title": "Supostos membros do ShinyHunters indiciados como detalhes de assassinato por aluguel emergem",
+      "summary": "O Departamento de Justiça (DOJ) divulgou hoje uma acusação contra dois cidadãos franceses procurados por suposto envolvimento com ShinyHunters, um prolífico grupo de roubo de dados e extorsão cibernética. Enquanto isso, o suposto líder da gangue do crime ciber",
+      "category": "DEFESA",
+      "source": "KrebsOnSecurity",
+      "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+      "published": "2026-12-21T23:05:56+00:00",
+      "image": ""
+    },
+    {
+      "title": "Violação de dados da Yazio expõe dados pessoais de 26,5 milhões de usuários",
+      "summary": "O aplicativo de rastreamento de calorias Yazio sofreu uma violação de dados em um ambiente interno de análise de dados, expondo as informações pessoais de mais de 26 milhões de usuários. [...]",
+      "category": "INCIDENTES",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+      "published": "2026-12-21T23:00:16+00:00",
+      "image": ""
+    },
+    {
+      "title": "1. A violação de senha ilustra os perigos das entrevistas falsas",
+      "summary": "Um falso “desafio de codificação ao vivo” apresentado a um desenvolvedor mostra como os invasores podem passar de dispositivos pessoais para a rede corporativa em apenas algumas etapas.",
+      "category": "INCIDENTES",
+      "source": "Dark Reading",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
+      "published": "2026-12-21T21:48:37+00:00",
+      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt84c9d0504551be17/6b299f0b01ac54fcad145e96/fakeinterview-Witthaya_Prasongsin-Getty-2254753754.jpg?width=720&quality=80&disable=upscale"
+    },
     {
       "title": "Golpe de abate de porcos adiciona malware móvel para roubar criptografia e chaveiros",
       "summary": "Os atores da ameaça por trás do AuroraEx, um golpe de investimento em criptomoedas, encontraram novas maneiras de roubar fundos de vítimas inocentes.",
@@ -30,7 +57,7 @@
     },
     {
       "title": "Ivanti coloca o ITSM na nuvem off-line depois que invasores usam credenciais roubadas para acessar o Microsoft 365 - The Hacker News",
-      "summary": "Ivanti coloca o ITSM na nuvem off-line depois que invasores usam credenciais roubadas para acessar o Microsoft 365 The Hacker News",
+      "summary": "Ivanti coloca o Cloud ITSM off-line depois que invasores usam credenciais roubadas para acessar o Microsoft 365 The Hacker News",
       "category": "INCIDENTES",
       "source": "The Hacker News",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUUs4WnVscTd1ZFA4YmdHRk81bnc0WV9yMnRNYUZXX0k0OUlRcDRYeHpGejNmT1pKbk9rUzFRSVVpaHhTenVWZ3FMY3FZeUtlRlEzQjRyaGpPYUFnLTR5eFBSMFR1Y1AwRkVqb01rWlkzcmNybF9hd1dQM1NMa1JXQXhR?oc=5",
@@ -63,6 +90,15 @@
       "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
       "published": "2026-12-21T17:56:57+00:00",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1bqJZ-7-FIb9gACgdCcFe3bmr7vyI1WWu9IJzrTQ19PsDBJX_jQLuh0nSm9xbLbh7hrwjLkwUFh4mWckQAudlhpq8jvwttj9AsJDQ-DFerNvVVhP0WJkreMGszlPmun92GKRZhiyu4CYY1yIjEDwzerJurVP7wrsrjyvZqdYfw35wu_F_94WfsEXjBHgB/s1600/trle.jpg"
+    },
+    {
+      "title": "Supostos hackers do Silver Fox visam a Bielo-Rússia com ValleyRAT em ataques de phishing por telegrama - The Hacker News",
+      "summary": "Supostos hackers do Silver Fox visam a Bielorrússia com ValleyRAT em ataques de phishing por telegrama The Hacker News",
+      "category": "AMEAÇAS",
+      "source": "The Hacker News",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE13WjVlbjd1NFphV3ZtTWhadkMxRUhpOE9iUUdzMG80U04tc05kUXZ5SVVrdDNRWkxzUzB5N1d4TTQ2RWhNekhTWWdxWHZXd3dTRFJ0TU56Q3M3MEVZQUFaWFFxazdmbFJmak11TTRSSGVIR0NocDdyLUNQLVNESjA?oc=5",
+      "published": "2026-12-21T17:56:00+00:00",
+      "image": ""
     },
     {
       "title": "AI incentiva Meta e Microsoft a acelerar a migração pós-quântica",
@@ -102,7 +138,7 @@
     },
     {
       "title": "Coinbase divulga violação de dados de fornecedores expondo informações de verificação KYC",
-      "summary": "A Coinbase, uma das maiores bolsas de criptomoedas do mundo, afirma que os invasores que hackearam o provedor de serviços de verificação de identidade AU10TIX roubaram algumas informações de verificação KYC (Conheça seu Cliente) de seus clientes. [...]",
+      "summary": "A Coinbase, uma das maiores bolsas de criptomoedas do mundo, afirma que os invasores que invadiram o provedor de serviços de verificação de identidade AU10TIX roubaram algumas informações de verificação KYC (Conheça seu Cliente) de seus clientes. [...]",
       "category": "INCIDENTES",
       "source": "BleepingComputer",
       "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
@@ -125,42 +161,6 @@
       "source": "BleepingComputer",
       "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
       "published": "2026-12-21T15:01:11+00:00",
-      "image": ""
-    },
-    {
-      "title": "O chamado de alerta para a segurança cibernética da América",
-      "summary": "Como a comunidade de segurança cibernética dos EUA pode colocar sua experiência e conhecimento em soluções para o risco crescente de hoje.",
-      "category": "DEFESA",
-      "source": "Dark Reading",
-      "url": "https://www.darkreading.com/cyber-risk/america-cybersecurity-wake-up-call",
-      "published": "2026-12-21T14:00:24+00:00",
-      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt0d8d5e9636d74624/6b25c1c8badfa8c64268abf6/wake_up_Olga_Ihnatsyeva_getty.jpg?width=720&quality=80&disable=upscale"
-    },
-    {
-      "title": "2026: O ano em que a segurança cibernética mudou a velocidade",
-      "summary": "Os ataques cibernéticos acelerados pela IA, as descobertas de vulnerabilidades sem precedentes, os processos de remediação sobrecarregados e as falhas sistémicas expuseram a necessidade de repensar a forma como integramos, governamos e protegemos as tecnologia",
-      "category": "VULNERABILIDADES",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/",
-      "published": "2026-12-21T14:00:00+00:00",
-      "image": ""
-    },
-    {
-      "title": "Apresentando a limitação de taxa global",
-      "summary": "A nova limitação de taxa global da Cloudflare protege os servidores de origem contra ataques altamente distribuídos. Saiba como construímos um sistema de replicação em camadas baseado em push para sincronizar contadores em nossa rede de borda sem sacrificar o ",
-      "category": "INCIDENTES",
-      "source": "Cloudflare Security",
-      "url": "https://blog.cloudflare.com/global-rate-limiting/",
-      "published": "2026-12-21T14:00:00+00:00",
-      "image": "https://blog.cloudflare.com/_emdash/api/media/file/01MA5RPWYA9WAV7ZK7EX43MSGN.png"
-    },
-    {
-      "title": "2026: O ano em que a segurança cibernética mudou a velocidade - SecurityWeek",
-      "summary": "2026: O ano em que a segurança cibernética mudou a velocidade SecurityWeek",
-      "category": "DEFESA",
-      "source": "SecurityWeek",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9MSnJITmVkY2pKejc0OTB0Z3RfcG5wdnVoS3dmR1hQcXc4MFcteU1ZbGtTdkczSWh4TGtiNjRSTjAtVmtITFFVb1AzczRjRjFLZEhSZVJOMW1mVmlhSi1wOUloOVZJc0daWHAtMjRySnRlckZYXzhlM0tRUdIBgAFBVV95cUxPT1N4UXBvdWt3dEJYaFlXdlNWRkczUlZHWGNfbEF3M3JEZnBqMzR0THg3Y2kxRWU3bmtoRkV0LXQwZEdlQUZNTTBCc1AwQkJnMDAzWUZSNER0dk93MHBaYmhZVlhUY245OUFkaklneGhiWmZick9uVnh2eTd2a3I3cw?oc=5",
-      "published": "2026-12-21T14:00:00+00:00",
       "image": ""
     }
   ]
