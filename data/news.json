@@ -1,13 +1,76 @@
 {
-  "updated_at": "2026-12-22T02:46:06.975282+00:00",
+  "updated_at": "2026-12-22T10:30:02.237078+00:00",
   "items": [
     {
-      "title": "Supostos membros do ShinyHunters indiciados como detalhes de assassinato por aluguel emergem",
-      "summary": "O Departamento de Justiça (DOJ) divulgou hoje uma acusação contra dois cidadãos franceses procurados por suposto envolvimento com ShinyHunters, um prolífico grupo de roubo de dados e extorsão cibernética. Enquanto isso, o suposto líder da gangue do crime ciber",
-      "category": "DEFESA",
-      "source": "KrebsOnSecurity",
-      "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
-      "published": "2026-12-21T23:05:56+00:00",
+      "title": "Apple corrige falha de dia zero do MobileBackup explorada em ataques",
+      "summary": "A Apple lançou atualizações de segurança para corrigir uma falha de dia zero de alta gravidade explorada em ataques direcionados “extremamente sofisticados” contra dispositivos iOS. [...]",
+      "category": "VULNERABILIDADES",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+      "published": "2026-12-22T10:05:05+00:00",
+      "image": ""
+    },
+    {
+      "title": "Ivanti interrompe nuvem de ITSM em resposta a ataque cibernético assistido por IA",
+      "summary": "O invasor usou credenciais coletadas durante o ataque para atingir ambientes de clientes e obteve sucesso em pelo menos uma instância. A postagem Ivanti interrompe nuvem de ITSM em resposta a ataque cibernético assistido por IA apareceu pela primeira vez na Se",
+      "category": "INCIDENTES",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/",
+      "published": "2026-12-22T09:44:41+00:00",
+      "image": ""
+    },
+    {
+      "title": "EUA acusam membros do ShinyHunters de operar o fórum de hackers BreachForums",
+      "summary": "O Departamento de Justiça dos EUA anunciou acusações contra dois cidadãos franceses pelo seu envolvimento no grupo de extorsão ShinyHunters e por operarem o fórum de crimes cibernéticos BreachForums. [...]",
+      "category": "INCIDENTES",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+      "published": "2026-12-22T09:01:11+00:00",
+      "image": ""
+    },
+    {
+      "title": "OpenWrt corrige falha de interface da Web do roteador de 13 anos que pode fornecer acesso root aos invasores",
+      "summary": "OpenWrt lançou a versão 25.12.7 esta semana para corrigir uma falha crítica que permite que qualquer pessoa capaz de acessar a interface web de um roteador execute comandos como root sem fazer login, disse o projeto. A falha está no uhttpd, o servidor web habi",
+      "category": "VULNERABILIDADES",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+      "published": "2026-12-22T08:51:20+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQZyn-hu0frkBBpl6flDjh0MDOykIeAa2U78HtYsy2HfGh6Ciw8UHhOChwPIQmktVhji8T4MUo3ZkxQYtzlzxE6nztLlVFeB-5Q0Vls3SIc-L1vcLh3iBolL676Z8YjoFDIiUTdrRMzvOfuZ4xBD3CWcBkD8LVaLKmhUKzveaYrie9y_b_3_e-kwLN3wo/s1600/openwrt-hack.jpg"
+    },
+    {
+      "title": "Apple resolve iOS Zero-Day vinculado a ataque altamente direcionado",
+      "summary": "O novo modelo GPT-6.2 Cyber ​​da OpenAI auxiliou na investigação do CVE-2026-145459, uma falha que pode levar à execução arbitrária de código. A postagem Apple resolve iOS Zero-Day vinculado a ataque altamente direcionado apareceu pela primeira vez em Security",
+      "category": "VULNERABILIDADES",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
+      "published": "2026-12-22T07:06:58+00:00",
+      "image": ""
+    },
+    {
+      "title": "Apple corrige vulnerabilidade de dia zero do iPhone, suspeita de exploração em ataques direcionados",
+      "summary": "A Apple lançou na segunda-feira uma nova versão do iOS e iPadOS para solucionar uma falha de segurança que, segundo ela, pode ter sido explorada em ataques sofisticados. A vulnerabilidade, rastreada como CVE-2026-145459 (pontuação CVSS: 7.0), afeta o MobileBac",
+      "category": "VULNERABILIDADES",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+      "published": "2026-12-22T02:39:40+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEivro-GN6bBa8IC_4mRriJpWJGjAzvD_H59VAju2-eOJtjpRiTU9OBS4EdhxbCr0ZFdG4Vp5HdqQDOC9mTZKtjQ45ZPb44E0sgGld-YHkK_xwgY-4OFa-j8E6XQeu5_LybAbNBbeZUOtoEmSO_PtTG35vtGThqpsxUJqakvdN9Ck5VC8UXukWO7f1sun2Oa/s1600/apple-iphone.jpg"
+    },
+    {
+      "title": "Apple corrige vulnerabilidade de dia zero do iPhone, suspeita de exploração em ataques direcionados - The Hacker News",
+      "summary": "Apple corrige vulnerabilidade de dia zero do iPhone, suspeita de exploração em ataques direcionados The Hacker News",
+      "category": "VULNERABILIDADES",
+      "source": "The Hacker News",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1FLW5KQWhmdVAtMW92MXAyUFJyYmxrR25janVacVR1QUJMcG84WEthekxMQ0FpOWRldTN1cmtIM3FiQW13SXN3VHNCT3Rod0JXak9jeTB2N1ppVDhvVlhkVml1OXJqRUNJS0I5a1NOaHJleGYxRk0w?oc=5",
+      "published": "2026-12-22T02:39:00+00:00",
+      "image": ""
+    },
+    {
+      "title": "Acompanhando o ritmo dos ataques alimentados por IA: Novas defesas de agentes contra ARTEX",
+      "summary": "Saiba como o Microsoft Perception e o Defender ajudam você a combater ataques de agentes como o ARTEX, desde testes de caneta de aplicativos Web até correção automatizada de incidentes. A postagem Acompanhando o ritmo dos ataques alimentados por IA: Novas defe",
+      "category": "INCIDENTES",
+      "source": "Microsoft Security",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/",
+      "published": "2026-12-22T02:00:00+00:00",
       "image": ""
     },
     {
@@ -17,6 +80,15 @@
       "source": "BleepingComputer",
       "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
       "published": "2026-12-21T23:00:16+00:00",
+      "image": ""
+    },
+    {
+      "title": "1. A violação de senha ilustra os perigos das entrevistas falsas – Dark Reading",
+      "summary": "1. A violação de senha ilustra os perigos das entrevistas falsas. Leitura sombria",
+      "category": "INCIDENTES",
+      "source": "Dark Reading",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWEtpWGdQRDhXdU9JQ0VJWUdZcXNnOHVaVHpOWkY5dTFIa3RsSTBJbDl5c0tDZzJnWllZU2I1NHhpcERpd0FMaGppS1BMdlJmVGdMZGtpOC1wcldOb0FmS2lVUkZneGI4ZnZZaUh3V28yZ1k2TlFzdmZscHd1X1pIT0o4dWtyaHY4TFBrSnVhcVk1NmQ2ek5oaHhJQQ?oc=5",
+      "published": "2026-12-21T22:25:17+00:00",
       "image": ""
     },
     {
@@ -90,78 +162,6 @@
       "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
       "published": "2026-12-21T17:56:57+00:00",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1bqJZ-7-FIb9gACgdCcFe3bmr7vyI1WWu9IJzrTQ19PsDBJX_jQLuh0nSm9xbLbh7hrwjLkwUFh4mWckQAudlhpq8jvwttj9AsJDQ-DFerNvVVhP0WJkreMGszlPmun92GKRZhiyu4CYY1yIjEDwzerJurVP7wrsrjyvZqdYfw35wu_F_94WfsEXjBHgB/s1600/trle.jpg"
-    },
-    {
-      "title": "Supostos hackers do Silver Fox visam a Bielo-Rússia com ValleyRAT em ataques de phishing por telegrama - The Hacker News",
-      "summary": "Supostos hackers do Silver Fox visam a Bielorrússia com ValleyRAT em ataques de phishing por telegrama The Hacker News",
-      "category": "AMEAÇAS",
-      "source": "The Hacker News",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE13WjVlbjd1NFphV3ZtTWhadkMxRUhpOE9iUUdzMG80U04tc05kUXZ5SVVrdDNRWkxzUzB5N1d4TTQ2RWhNekhTWWdxWHZXd3dTRFJ0TU56Q3M3MEVZQUFaWFFxazdmbFJmak11TTRSSGVIR0NocDdyLUNQLVNESjA?oc=5",
-      "published": "2026-12-21T17:56:00+00:00",
-      "image": ""
-    },
-    {
-      "title": "AI incentiva Meta e Microsoft a acelerar a migração pós-quântica",
-      "summary": "A Meta pretende concluir suas atualizações criptográficas planejadas até o final de 2027, dias depois que a Microsoft acelerou seu próprio cronograma de migração. A postagem AI empurra Meta e Microsoft para acelerar a migração pós-quântica apareceu pela primei",
-      "category": "CLOUD & IA",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/",
-      "published": "2026-12-21T16:59:49+00:00",
-      "image": ""
-    },
-    {
-      "title": "Além do ARTEX: o que o CyberStrikeAI ensina aos defensores sobre estruturas ofensivas de agentes",
-      "summary": "O CyberStrikeAI permite que os agentes de ameaças executem técnicas de intrusão familiares com velocidade e escala de agente. A Microsoft examina a atividade observada e as defesas que limitam a exposição. A postagem Além do ARTEX: o que o CyberStrikeAI ensina",
-      "category": "AMEAÇAS",
-      "source": "Microsoft Security",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/",
-      "published": "2026-12-21T16:48:41+00:00",
-      "image": ""
-    },
-    {
-      "title": "LastPass alerta sobre novos ataques de phishing direcionados a senhas mestras",
-      "summary": "O LastPass está alertando os usuários sobre uma campanha de phishing que visa senhas mestras e códigos de autenticação multifator (MFA) por meio de mensagens que se apresentam como notificações de segurança. [...]",
-      "category": "AMEAÇAS",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
-      "published": "2026-12-21T16:01:21+00:00",
-      "image": ""
-    },
-    {
-      "title": "Como a SelectQuote transformou a conformidade em melhor controle de acesso",
-      "summary": "Quatro anos depois de começar a melhorar a conformidade com a SOX, o mercado de seguros avaliado em US$ 1,6 bilhão obteve benefícios operacionais e de segurança mais amplos.",
-      "category": "DEFESA",
-      "source": "Dark Reading",
-      "url": "https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control",
-      "published": "2026-12-21T15:27:39+00:00",
-      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt1db328306159ad8d/6b1b1bb1a1c916cced0cd3f8/access_Andrey_Popov_shutterstok.jpg?width=720&quality=80&disable=upscale"
-    },
-    {
-      "title": "Coinbase divulga violação de dados de fornecedores expondo informações de verificação KYC",
-      "summary": "A Coinbase, uma das maiores bolsas de criptomoedas do mundo, afirma que os invasores que invadiram o provedor de serviços de verificação de identidade AU10TIX roubaram algumas informações de verificação KYC (Conheça seu Cliente) de seus clientes. [...]",
-      "category": "INCIDENTES",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
-      "published": "2026-12-21T15:26:55+00:00",
-      "image": ""
-    },
-    {
-      "title": "⚡ Recapitulação: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing e muito mais",
-      "summary": "Em algum lugar de um banco de dados antigo, um bug de segurança sobreviveu por 24 anos. É muito tempo para algo que ninguém quer encontrar. E agora que é público, as pessoas já estão cutucando. As coisas mais recentes não são muito mais reconfortantes. Uma ent",
-      "category": "AMEAÇAS",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
-      "published": "2026-12-21T15:10:41+00:00",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgntqM-6C_RYTtrnhQNz1nYBrnbCbZ2j6Q0X8LgFz9O6LTkY-dERoQ0fCNodzgWeoMBziweSvQpxTJ8quP0aIFKExlIu58iEbbQDl2ior61v92fkXDE2boWwAINiHVit2L1tONXvr1k7X5vVSaLIFZTxU63fOoZV914QhY8PV5I0eRBxong_goRQCLqQTpA/s1600/recap-dec-last.jpg"
-    },
-    {
-      "title": "Por que as senhas roubadas pelo Infostealer sobrevivem à infecção",
-      "summary": "As senhas roubadas por infostealers podem permanecer utilizáveis ​​por meses ou até anos após a infecção original ter sido corrigida. A Specops Software examina por que essas credenciais representam uma ameaça duradoura e como as organizações podem detectar se",
-      "category": "AMEAÇAS",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
-      "published": "2026-12-21T15:01:11+00:00",
-      "image": ""
     }
   ]
 }
