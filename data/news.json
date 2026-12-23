@@ -1,6 +1,42 @@
 {
-  "updated_at": "2026-12-22T19:28:39.585770+00:00",
+  "updated_at": "2026-12-23T01:30:21.314358+00:00",
   "items": [
+    {
+      "title": "Gigante de seguros Sompo alerta sobre violação expondo 27,6 milhões de registros",
+      "summary": "A Sompo Japan Insurance disse que um incidente de segurança cibernética divulgado no início deste mês pode ter exposto até 27,57 milhões de registros de dados de clientes. [...]",
+      "category": "INCIDENTES",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+      "published": "2026-12-22T22:32:06+00:00",
+      "image": ""
+    },
+    {
+      "title": "Supostos membros do ShinyHunters e fundadores do BreachForums indiciados",
+      "summary": "Dois cidadãos franceses serão julgados por supostamente desempenharem papéis importantes nos esquemas de extorsão da ShinyHunters e administrarem o mercado de crimes cibernéticos BreachForums.",
+      "category": "INCIDENTES",
+      "source": "Dark Reading",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
+      "published": "2026-12-22T22:27:55+00:00",
+      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt4f98794fe3a1b909/6b2ae46b01ac5459c81462af/handcuffs_on_keyboard_Rani_Nurlaela_Desandi_Gatty.jpg?width=720&quality=80&disable=upscale"
+    },
+    {
+      "title": "Hackers violam ambientes Microsoft Cloud Partner na Dicker Data",
+      "summary": "Dicker Data, um dos maiores distribuidores de tecnologia na Austrália, confirmou que hackers violaram seus ambientes de gerenciamento do Microsoft Cloud Solution Provider (CSP) e acessaram vários arrendamentos. [...]",
+      "category": "INCIDENTES",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+      "published": "2026-12-22T21:25:12+00:00",
+      "image": ""
+    },
+    {
+      "title": "Apresentando o WAF autônomo: o ataque está no padrão",
+      "summary": "Os agentes de IA investigam os aplicativos com solicitações que parecem inofensivas, uma de cada vez. O WAF autônomo observa como o tráfego de uma zona se comporta ao longo de minutos, detecta campanhas de ataque e anomalias e recomenda uma regra para interrom",
+      "category": "INCIDENTES",
+      "source": "Cloudflare Security",
+      "url": "https://blog.cloudflare.com/autonomous-waf/",
+      "published": "2026-12-22T20:50:57+00:00",
+      "image": "https://blog.cloudflare.com/_emdash/api/media/file/01MAFQB27PK20VCWVA8A9YXPAW.png"
+    },
     {
       "title": "Hacker viola W3C por meio de falha crítica no validador de HTML e rouba hashes de senha de conta",
       "summary": "O World Wide Web Consortium (W3C), a organização de padrões da web, redefiniu todas as senhas de contas depois que um invasor invadiu sua rede por meio de seu validador HTML público e copiou seu armazenamento de senhas de contas com hash, disse a organização o",
@@ -9,15 +45,6 @@
       "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
       "published": "2026-12-22T17:42:41+00:00",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYsnUafazldnm0KvACdYa1j1dkDtOmE7EguDRizQUmBKF4P2r0DjapJt5TB7rGNJuAjN-doRBrBfqETVXq-xqOHAX6A1oXjhYut83Veoa3IND-VVjbKM3SF7QJ2uFZVKwL-YjwgsQ6M1mnG11ydemCZUgDh0dPdv1TQRsaDpPEdsrD6yEhFAZStN5a-UM/s1600/www.jpg"
-    },
-    {
-      "title": "Hacker viola W3C por meio de falha crítica no validador de HTML e rouba hashes de senha de conta - The Hacker News",
-      "summary": "Hacker viola W3C por meio de falha crítica no validador de HTML e rouba hashes de senha de conta The Hacker News",
-      "category": "INCIDENTES",
-      "source": "The Hacker News",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWm4zYlVkdUd3UXo5WTdQTy1UdDBuYThWUmYwbXpoYlJoMHIxVHZCR2hPZ0Rub3BQYlFZQzM1UWdQd0dSWnQzTTBLcHhrdzI4UHJzcDBPN3JwTFFtX3VQVmtYVmdmbk93bVdUMVItdEdtWFBmdGg3Y0N3Wk1NdGc0c3Rn?oc=5",
-      "published": "2026-12-22T17:42:00+00:00",
-      "image": ""
     },
     {
       "title": "Novo kit de phishing Demon Cookies permite o controle de contas do Microsoft 365 apesar da MFA",
@@ -101,15 +128,6 @@
       "image": ""
     },
     {
-      "title": "O novo GPT-6.2 Cyber ​​da OpenAI encontra e corrige falhas sem código-fonte - SecurityWeek",
-      "summary": "O novo GPT-6.2 Cyber ​​da OpenAI descobre e corrige falhas sem código-fonte SecurityWeek",
-      "category": "VULNERABILIDADES",
-      "source": "SecurityWeek",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaVdCM2RyOC1Nbjd3dmZ0QTI5SXZNd251d0JPUWFyTmZVaUtKOXNBSXJKbVlmTnZZa2QxUW9IY0xEeG0wVlk1dGg5c0JvNnFkOFkwc0pySGNTNVRUTmg5aDlETFJnX0tZeFhMOW5kMzVGWGk3SUxaUXpuaUpJcFlfY1Q5bFEwNmYtWl9fWGlaSEp5WU91bmFwTm9ZdzB2V0gy0gGmAUFVX3lxTE9uRjV2QzNrbWotRldFcXlOMlc4VWlOeXRKQ01ZS3hYQTJoZnc3ODk0eXp6alc4MTFmRlExYlFBZEg0OWlLN1oyaVZJRGJTaHBfb0JhVTRVNGJleFktSG1XRTVpdGtQbW9XRW1oRjJyQjFZaTkzWGZPY3JubUsxZmxWX1lYOWJpMzBwdTFhWWxKQzlFWTNMdmkwRkJBUTJ3N0doT2tDU3c?oc=5",
-      "published": "2026-12-22T13:47:29+00:00",
-      "image": ""
-    },
-    {
       "title": "Austrália afirma que grupos criminosos, e não atores estatais, estão por trás de uma onda de ataques cibernéticos",
       "summary": "A onda de ataques cibernéticos causou estragos principalmente na maior rede de supermercados da Austrália, a Woolworths, que suspendeu as compras online e as entregas de alimentos. A postagem Austrália afirma que grupos criminosos, e não atores estatais, estão",
       "category": "INCIDENTES",
@@ -143,24 +161,6 @@
       "source": "SecurityWeek",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUWYzVlktUnRzWTdkbDBPM1JIcjNQd1lKUG5oOHBMb3BPTjlWUmZZMjNMVTdtYWIzQlJMLWQ1QWFWY0Zvc3lfS3lGVnFsN0NIZlhxRHNCWjU4ZHZBODYtVjgzbmlJNmJZbGNXNHM4SjFwVUdweW1QMTJCQkVPQkFIUFBrZ3FBYm5RSnI4TlFpVm5yYXV5VlZtOUxQT0YtUE5fVVNB0gGoAUFVX3lxTE11SE4wVk9zYVFVeU9DUEZuSlRmbVB5eGlMMldvd3BBNndkMGFwcHFlRE9ITk80UVJZV25MSWQ0WGphRURPSENuOUtTQlN3QTRPUWlaRWhSYW1Db0lOVm9GUk5XRjRFS3FwMldtbDA4NjhJUHVqWjBNdDVWa3k5emxJRmQ3aTByQjhDZUgxa1oyWVIxNjV5TnNrQVJfQXdDeW5lNURJSjl4Wg?oc=5",
       "published": "2026-12-22T12:18:55+00:00",
-      "image": ""
-    },
-    {
-      "title": "Anthropic e OpenAI lançam novos modelos de IA com capacidades cibernéticas ofensivas mais fortes",
-      "summary": "A Anthropic e a OpenAI revelaram novos modelos de inteligência artificial (IA) com fortes capacidades de segurança cibernética, dias depois de o Google lançar o Gemini Titanium, seu novo modelo de fronteira em segurança cibernética. A Anthropic, que revelou o ",
-      "category": "CLOUD & IA",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
-      "published": "2026-12-22T12:01:04+00:00",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgT11upDYYjwq5jq7hNk_ZCwH7PVAbsuaJ2hxw-BktLunoqggm1iPu6I-wFECfvo3As0IcnqnFfhyRTwfZjOE1pVwk62dbwBUmpSRx7Jy6KMF8jqzV8EPUB7tW4pX1rXEkCjIXwjcoL2ESrWjCnPznSd6A5apgCzrVhqpIzokCxwru8q5F3J-DzwXKva4nl/s1600/gpt-6.2.jpg"
-    },
-    {
-      "title": "Anthropic e OpenAI lançam novos modelos de IA com capacidades cibernéticas ofensivas mais fortes - The Hacker News",
-      "summary": "Anthropic e OpenAI lançam novos modelos de IA com capacidades cibernéticas ofensivas mais fortes The Hacker News",
-      "category": "CLOUD & IA",
-      "source": "The Hacker News",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Nek9Zd0RQNVdwcEszRGxOTmU5cmV6RjU4elNmb3dpRjVabnhpTGgydmhnbVJPUmhiNEw1Z3ZmRnFRWWVjVU1LdS1DZUhEa2laMVQ2OGQzRFNwZm8wencwTXFFd2c2UHYxTXBaMy1RU0NGNHBwWjgwS2RfX2hiZw?oc=5",
-      "published": "2026-12-22T12:01:00+00:00",
       "image": ""
     }
   ]
