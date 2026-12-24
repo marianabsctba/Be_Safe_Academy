@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-23T19:08:43.260344+00:00",
+  "updated_at": "2026-12-24T01:35:17.272834+00:00",
   "items": [
     {
-      "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
+      "title": "[EVENTO VIRTUAL] Conheça sua superfície de ataque: ficando à frente das ameaças cibernéticas",
       "summary": "",
       "category": "AMEAÇAS",
       "source": "Dark Reading",
@@ -11,8 +11,62 @@
       "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf4ca3346c846f160/6b2be1bd31b85fa9d10a1bdf/Know_Your_Attack_EL.jpg?width=720&quality=80&disable=upscale"
     },
     {
-      "title": "W3C resets all account passwords after hackers breach its systems",
-      "summary": "Notícia de cibersegurança publicada pela fonte original. Acesse o link para consultar os detalhes técnicos.",
+      "title": "Por trás das instruções: o que as próprias conversas dos invasores agentes revelam",
+      "summary": "Os ataques alimentados por IA estão ficando mais baratos, mas nem sempre acontecem conforme o planejado. As conversas recuperadas entre invasores e seus agentes de IA revelam o que acontece nos bastidores. A postagem Por trás dos prompts: o que as próprias con",
+      "category": "INCIDENTES",
+      "source": "Microsoft Security",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+      "published": "2026-12-23T22:22:29+00:00",
+      "image": ""
+    },
+    {
+      "title": "Casio diz que violação do Yotpo expôs 1,35 milhão de registros de clientes",
+      "summary": "A Casio confirmou que uma violação de dados em seu provedor de serviços terceirizado Yotpo expôs informações pertencentes a seus clientes. [...]",
+      "category": "INCIDENTES",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+      "published": "2026-12-23T20:56:29+00:00",
+      "image": ""
+    },
+    {
+      "title": "Agências australianas pausam serviços online durante feriados para impedir hackers",
+      "summary": "Várias agências federais australianas estão colocando alguns serviços online off-line durante os feriados de Natal e Ano Novo como precaução de segurança cibernética. [...]",
+      "category": "DEFESA",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+      "published": "2026-12-23T20:19:22+00:00",
+      "image": ""
+    },
+    {
+      "title": "Carnegie Mellon e Duke enfrentam ataques cibernéticos assistidos por IA",
+      "summary": "As campanhas levaram a revisões significativas da defesa cibernética para ambas as instituições no que diz respeito às suas posturas de segurança padrão, significando mudanças mais amplas no ensino superior que estão por vir.",
+      "category": "INCIDENTES",
+      "source": "Dark Reading",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
+      "published": "2026-12-23T20:00:16+00:00",
+      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf7e71129115b184d/6b2c2996f60ce60f38b66482/graduation-Rattankun-GettyImages-1127339203.jpg?width=720&quality=80&disable=upscale"
+    },
+    {
+      "title": "Anthropic afirma que mantenedores de código aberto corrigiram 21.337 falhas encontradas por seu scanner de IA",
+      "summary": "A Anthropic lançou na terça-feira uma versão atualizada de sua ferramenta OSS Scanner, afirmando que os mantenedores de código aberto corrigiram 21.337 vulnerabilidades relatadas usando o scanner de vulnerabilidade opcional desde que foi lançado em outubro de ",
+      "category": "VULNERABILIDADES",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+      "published": "2026-12-23T19:36:16+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjuZv_Vw8WsU21XLRTAXnt8GLdDb3j9ln9Qs5GCPPuLR2wQWbeRxhoyMh9rBhqYz65Md_gPVHucgVeeCgk-zmyV2f3aWXd6cd2XbALPIe5xa-CTbdMsBfVwjAebkU_x4l451Xwm03CeONGPzUY24OkNqdkDg2zpxyCLm-6e-v1h_NC9WdolKsmvAiDN3l-A/s1600/oss-scanner.jpg"
+    },
+    {
+      "title": "Anthropic afirma que mantenedores de código aberto corrigiram 21.337 falhas encontradas por seu scanner de IA - The Hacker News",
+      "summary": "Anthropic afirma que mantenedores de código aberto corrigiram 21.337 falhas encontradas por seu scanner de IA The Hacker News",
+      "category": "VULNERABILIDADES",
+      "source": "The Hacker News",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPS1BJYVpveTRGSHFXclJwNDNZcWVuZDNfNGdfekY5cnNMaDhuakxLdkJFYzhtNjdLaW1wZ2stNEFBb21sTnFobVBCeUZvMjlqOUdzOFIwWGk4eUx1UjI2YkhCYnB2TzR1NlVMbFktTnhfa0IzeVZidlUtbi1TRTgtbUE5cw?oc=5",
+      "published": "2026-12-23T19:36:00+00:00",
+      "image": ""
+    },
+    {
+      "title": "W3C redefine todas as senhas de contas depois que hackers violam seus sistemas",
+      "summary": "O World Wide Web Consortium (W3C) divulgou uma violação de segurança que expôs credenciais de contas, bancos de dados internos, e-mails, documentos confidenciais e código-fonte. [...]",
       "category": "INCIDENTES",
       "source": "BleepingComputer",
       "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
@@ -20,8 +74,8 @@
       "image": ""
     },
     {
-      "title": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
-      "summary": "Notícia de cibersegurança publicada pela fonte original. Acesse o link para consultar os detalhes técnicos.",
+      "title": "Campanha 'SyncPress' dá início ao WordPress Attackapalooza",
+      "summary": "Uma única campanha combina malware para roubo de credenciais, ataques ClickFix e fraude de pagamentos para lucrar com administradores, visitantes e compradores do WordPress comprometidos.",
       "category": "AMEAÇAS",
       "source": "Dark Reading",
       "url": "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza",
@@ -29,8 +83,8 @@
       "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt3ea4bf53df491872/6b2c0084758653914faf9566/WordPress_home_page-inbj-GettyImages-458239301.jpg?width=720&quality=80&disable=upscale"
     },
     {
-      "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
-      "summary": "Notícia de cibersegurança publicada pela fonte original. Acesse o link para consultar os detalhes técnicos.",
+      "title": "Novo malware WA Sync rouba sessões da Web do WhatsApp, cookies do navegador e senhas salvas",
+      "summary": "Pesquisadores de segurança cibernética divulgaram detalhes de uma grande operação de roubo de contas do WhatsApp visando pequenas e médias empresas na região Ásia-Pacífico, especialmente no Sudeste Asiático. “Através de um único agente corrompido, um único ou ",
       "category": "AMEAÇAS",
       "source": "The Hacker News",
       "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
@@ -38,8 +92,8 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEitUHAP-RV31klMw9DjbaH9o8qwzd8zfbJe6uiwAxebyeSGdstCfu4cfsuBoLiWqt-LtoHGlgeeeop_kT3W2Zk8iZoTbOXEijTKFAOixA6Hak6KXTTacaGXqHMcMGZCAuTqXk3R8p-jJZLUjVCzSOPYUPiK0CeQo7FbMqB2SYs1PJlngTKsTk2pEpGqICE/s1600/whatup.jpg"
     },
     {
-      "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords - The Hacker News",
-      "summary": "Notícia de cibersegurança publicada pela fonte original. Acesse o link para consultar os detalhes técnicos.",
+      "title": "Novo malware WA Sync rouba sessões da Web do WhatsApp, cookies do navegador e senhas salvas - The Hacker News",
+      "summary": "Novo malware WA Sync rouba sessões da Web do WhatsApp, cookies do navegador e senhas salvas The Hacker News",
       "category": "AMEAÇAS",
       "source": "The Hacker News",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZnFLNEkweVo3S1A4elppYnJsWWlFMTl0Y2ROMkxQZFVPUVROd2kxSXdzUVhXeDJSMk1yN2NCMlVVNG5zR2VmQXZVaWJraUFPVmF4bzd6WVRxOVF3ZmNCVVRQakFSNktRb0t1RE9TUEkwUm5qMkF4d0YwM0pGc1VIaFhnbE0?oc=5",
@@ -47,8 +101,8 @@
       "image": ""
     },
     {
-      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
-      "summary": "Notícia de cibersegurança publicada pela fonte original. Acesse o link para consultar os detalhes técnicos.",
+      "title": "Falha crítica do MongoDB Ops Manager permite que invasores não autenticados redefinam senhas de administrador",
+      "summary": "Uma falha crítica no MongoDB Ops Manager permite que um invasor, sem login, defina a senha de outra conta de usuário local, incluindo o Proprietário Global, a conta mais privilegiada do console de gerenciamento. O MongoDB divulgou ontem a falha, rastreada como",
       "category": "VULNERABILIDADES",
       "source": "The Hacker News",
       "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
@@ -56,17 +110,8 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDAp3AjT6ltxu-JJd8fd0IeufuUEvDNng8oMM14ZygGock-WHHopgyFB_YQww1C_8wKDfr1XGsF6dqTWbplTSus_Cf2QzFegwAF7M5s6NddyuvSmig8M7jXZOuzJ9AslnqJRbkIzqoLD-RBAXCInUSh4250_A5PdU12LxgaRksieFkLUSDBsSSfS6snTU/s1600/mongodb.jpg"
     },
     {
-      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords - The Hacker News",
-      "summary": "Notícia de cibersegurança publicada pela fonte original. Acesse o link para consultar os detalhes técnicos.",
-      "category": "INCIDENTES",
-      "source": "The Hacker News",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOalM4eDBXalNnd3puU195eEI0Nkg3R2hHemNSRXRDVmdpa3cyQU80ZnJKOER2TDRTQmprWGhsVVVVeHpKaWNFcFZ6U25PY1owOEpkQlVXclFRNjNseEp5MkRKSnFtZkpzRVNmaG9xYkZfX2x0Nm40TkhyZ2ZuNUo4ZHFpRQ?oc=5",
-      "published": "2026-12-23T16:09:00+00:00",
-      "image": ""
-    },
-    {
-      "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
-      "summary": "Notícia de cibersegurança publicada pela fonte original. Acesse o link para consultar os detalhes técnicos.",
+      "title": "Grafana corrige falha crítica nas expressões SQL que poderia permitir que os visualizadores executassem código arbitrário",
+      "summary": "O Grafana Labs corrigiu uma vulnerabilidade crítica no Grafana, seu software de monitoramento e painel, que poderia travar um servidor e “poderia ser usado para executar código arbitrário como o processo Grafana”, disse a empresa em um comunicado ontem. A falh",
       "category": "VULNERABILIDADES",
       "source": "The Hacker News",
       "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
@@ -74,17 +119,8 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgEO8WRdCTZoeeenkxoAL7mi1mp_PdB4O58c0nYj-mCTm8omixTOP1rGVo_ttvQ_Fd_djlc-OowxNIu5uhRS20xHE52M_Gvf1iPmj83EOmg-8HyZhyMtqk9E0Mz_V7BLbqWTQ3j67q2TcRE6gGZ6yM3UWvzkoBD8imhgFnrijyJoEXFyH0N5QoldPArb_k/s1600/grafana.jpg"
     },
     {
-      "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code - The Hacker News",
-      "summary": "Notícia de cibersegurança publicada pela fonte original. Acesse o link para consultar os detalhes técnicos.",
-      "category": "VULNERABILIDADES",
-      "source": "The Hacker News",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBqanlUeXdnTjdGb3JYME1pU3FOcktuQWhGNF9YcTRmQTRPdXBoOXpqRzN1Tnk2UTd0anBDNjc0VGs2QzZzbnRyOGhyT3FMMUZrTG1xMEk1ZUJGQ2kyMS1xZUluS1NUSDZoZ0MwYl9SQjJzaHVQM2c?oc=5",
-      "published": "2026-12-23T15:43:00+00:00",
-      "image": ""
-    },
-    {
-      "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
-      "summary": "Notícia de cibersegurança publicada pela fonte original. Acesse o link para consultar os detalhes técnicos.",
+      "title": "Atacante usa IA para sequestrar cinco sites de download de jogos e software para espalhar malware do Windows",
+      "summary": "Pesquisadores de segurança cibernética divulgaram detalhes de uma campanha na qual um operador de língua russa usou uma ferramenta de teste de penetração alimentada por inteligência artificial (IA) para comprometer cinco sites de jogos e download de software e",
       "category": "AMEAÇAS",
       "source": "The Hacker News",
       "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
@@ -92,8 +128,8 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDiZsi-6HASuhGFt5o8BnlcRpMvfdrK6PAMpHXtPIne4u4J8WcWL_LpT9OtywMPqYwCd1vQEzxsr9bxJLBNbRhFct_UWmaFiBJCflqLheNLK2fqMROoHXpEZ4h_I7ejHZSaJ7mGCJ8LCSGRfWWmNpwTtHmz8RsTB8mrTn3KS4rSgTeng5bxkNA54paWj7O/s1600/zips.jpg"
     },
     {
-      "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware - The Hacker News",
-      "summary": "Notícia de cibersegurança publicada pela fonte original. Acesse o link para consultar os detalhes técnicos.",
+      "title": "Atacante usa IA para sequestrar cinco sites de jogos e download de software para espalhar malware do Windows - The Hacker News",
+      "summary": "Atacante usa IA para sequestrar cinco sites de jogos e download de software para espalhar malware do Windows The Hacker News",
       "category": "AMEAÇAS",
       "source": "The Hacker News",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRm50ZFJ4bWl5X3FvdHE0UXZDU2J1M0FIcDhGcXBEMzZzUzJnSlFLUmp0Umd0TFNaRlpuWlhKeV96aUU1YzAxSXhkMElRcU40anJFNnZiMml0OEJSY044QkRWUk4xRXlvSUZCOTVzWmtPc0o3bUVtNU5xYk9uaE9YdDhoaw?oc=5",
@@ -101,8 +137,8 @@
       "image": ""
     },
     {
-      "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
-      "summary": "Notícia de cibersegurança publicada pela fonte original. Acesse o link para consultar os detalhes técnicos.",
+      "title": "InfraTrust alerta sobre falhas exploradas em dispositivos de rede e ataques alimentados por IA",
+      "summary": "O relatório InfraTrust de dezembro da Eclypsium alerta sobre ataques direcionados a dispositivos de rede da Fortinet, F5, Cisco e Palo Alto Networks, à medida que os atores de ameaças usam cada vez mais agentes de IA para explorar vulnerabilidades. [...]",
       "category": "VULNERABILIDADES",
       "source": "BleepingComputer",
       "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
@@ -110,8 +146,8 @@
       "image": ""
     },
     {
-      "title": "Game marketplace itch.io discloses data breach affecting early users",
-      "summary": "Notícia de cibersegurança publicada pela fonte original. Acesse o link para consultar os detalhes técnicos.",
+      "title": "Mercado de jogos itch.io divulga violação de dados que afeta os primeiros usuários",
+      "summary": "O mercado independente de jogos itch.io divulgou uma violação de dados depois que hackers roubaram informações sobre contas registradas antes de abril de 2015 e o código-fonte do site de um servidor mais antigo. [...]",
       "category": "INCIDENTES",
       "source": "BleepingComputer",
       "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
@@ -119,49 +155,13 @@
       "image": ""
     },
     {
-      "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
-      "summary": "Notícia de cibersegurança publicada pela fonte original. Acesse o link para consultar os detalhes técnicos.",
+      "title": "Campanha assistida por IA tem como alvo empresas aeroespaciais e de defesa nos EUA e na Europa",
+      "summary": "Os atacantes visaram mais de 130 organizações, incluindo fornecedores de componentes, fabricantes de armas e instituições políticas. A postagem Campanha assistida por IA tem como alvo empresas aeroespaciais e de defesa nos EUA e na Europa apareceu pela primeir",
       "category": "INCIDENTES",
       "source": "SecurityWeek",
       "url": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
       "published": "2026-12-23T13:49:52+00:00",
       "image": ""
-    },
-    {
-      "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
-      "summary": "Notícia de cibersegurança publicada pela fonte original. Acesse o link para consultar os detalhes técnicos.",
-      "category": "INCIDENTES",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
-      "published": "2026-12-23T12:56:04+00:00",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgKSCynIuNbXm-43phJhhIp1x-kJKrVoGSNt_cBiygzxv_7lkYzNb973NSjSIv6HBkVp0A03EjYpmtiGQmeyyBoMALYS4nttM1XGqFHudwQACBZfXQEfxN9AIrVfCT5Wv5h-Y8Oa1p4vgDsK8Ee8The2CFaTg97P98VB3xEAxUMPKGmoDyDgAzNbJolW2I/s1600/dnssec.jpg"
-    },
-    {
-      "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers - The Hacker News",
-      "summary": "Notícia de cibersegurança publicada pela fonte original. Acesse o link para consultar os detalhes técnicos.",
-      "category": "INCIDENTES",
-      "source": "The Hacker News",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOblBIcHBSYUFjQTBnZEtxSGVJOG15U2VyTW5kTncxXzdyeUpSdWduX2dIdmh2NDIxM3dWbTZqZ1NUdEV4VlkzUy1Rc05jbXUzdWpHTFFXTk1adENVUjhxeThaU0Q4eHprYlRkSWEySkUzVzNVUmJOSGFBVTh0endkbkRB?oc=5",
-      "published": "2026-12-23T12:56:00+00:00",
-      "image": ""
-    },
-    {
-      "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
-      "summary": "Notícia de cibersegurança publicada pela fonte original. Acesse o link para consultar os detalhes técnicos.",
-      "category": "VULNERABILIDADES",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
-      "published": "2026-12-23T12:16:48+00:00",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjGvqn6S_IkpV5t-PU3-D4jnqFEr7rWpPTO4Mv-cmlQikqf6Gq2AMEZ1LMuwTBL4dhHlC7bU_I77tG0eBl-NeBdDFmtSgOdvcz8l0_2QKmSOiAFtSkrU3g9DWOWCeZITVbbTkiltmd8Do2nkZiUVel1Jw9F7a7hDc6nOoQixPDYaWp98LdP63euPhNNhVo/s1600/linux-kernel.jpg"
-    },
-    {
-      "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
-      "summary": "Notícia de cibersegurança publicada pela fonte original. Acesse o link para consultar os detalhes técnicos.",
-      "category": "INCIDENTES",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
-      "published": "2026-12-23T12:09:21+00:00",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhwu9JBtJ4Zy24fZbnYtgzJjOPoUXvEjB72KAFKGaYOm2EtXFyxYXH2QJ39-_4wSjsFICl7NrRAJz0oXR8qBYc233EeXTOZmXL_lSxMEEl45LBqfCMMgcjXtX49OpUekrjff-_CNsD7Zq9gGhU2GdszlCVwSWYr-OwXlE9vRYDxRtBDU-P1mUsWbnLPpOQ/s1600/redis-hack.jpg"
     }
   ]
 }
