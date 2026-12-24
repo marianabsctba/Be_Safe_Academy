@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T01:35:17.272834+00:00",
+  "updated_at": "2026-12-24T10:40:09.840446+00:00",
   "items": [
     {
       "title": "[EVENTO VIRTUAL] Conheça sua superfície de ataque: ficando à frente das ameaças cibernéticas",
@@ -9,6 +9,87 @@
       "url": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
       "published": "2027-02-09T16:00:00+00:00",
       "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf4ca3346c846f160/6b2be1bd31b85fa9d10a1bdf/Know_Your_Attack_EL.jpg?width=720&quality=80&disable=upscale"
+    },
+    {
+      "title": "MongoDB alerta sobre falha crítica que permite redefinições de senha de administrador",
+      "summary": "O MongoDB alertou sobre uma vulnerabilidade crítica do Ops Manager que poderia permitir que invasores redefinissem a senha da conta do Proprietário Global e obtivessem privilégios totais de administrador. [...]",
+      "category": "VULNERABILIDADES",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+      "published": "2026-12-24T09:49:51+00:00",
+      "image": ""
+    },
+    {
+      "title": "Pesquisadores descobrem mais de 40 repositórios de abraços usados ​​para testar ataques à infraestrutura de IA",
+      "summary": "Pesquisadores de segurança cibernética divulgaram detalhes de uma campanha coordenada que está abusando dos repositórios Hugging Face para desenvolver várias maneiras de atingir a infraestrutura do modelo de inteligência artificial (IA). De acordo com JFrog, a",
+      "category": "INCIDENTES",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+      "published": "2026-12-24T09:24:19+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgf3vssbBX93M_FaTd-YThGeLxMkWKkykTg22m0Km31x26Sa13DPsc9kFyfjnJCyUXXUHyg5ifloutC3BeHZLe0wzezxh_vA48Mgg4mfaYgy_VOK_0IM_ses76_wc2fCnZ816z3n4Z_Emw_K09wIRoPtZFnqxwcgEQOfbXY0kjnzX0JxloX9j9cDjIZCetW/s1600/hug-ai.jpg"
+    },
+    {
+      "title": "Atacantes exploram três falhas críticas do Trellix HX, incluindo uma falha de execução de comando CVSS 10.0",
+      "summary": "Múltiplas vulnerabilidades de segurança que afetam os dispositivos Trellix HX estão sob exploração ativa, alertaram as agências europeias de segurança cibernética. As três falhas de segurança de gravidade crítica estão listadas abaixo - CVE-2026-107101 (pontua",
+      "category": "VULNERABILIDADES",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+      "published": "2026-12-24T09:24:16+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYVVMKV3BW5gdqSApL-NrHTGZ2vYMWhWORGAk02NGkVl5Ia8HYcDY5jA-AbCh5kAwd2mJ8tm1U9bUZW25L1OF7p9cNf-lQH4uoGnUJ3AJvM4PvSfHDfEEQjH-Gr58KEWP5OSgWyHcNZL8iYryieXb_jfc0ziqGX_mjleL-geco5YXZuc0FC3HekgaNSjxK/s1600/trellix.jpg"
+    },
+    {
+      "title": "Palo Alto Networks adquirirá Terra Security em acordo relatado de US$ 500 milhões",
+      "summary": "A aquisição trará os testes de penetração baseados em IA da Terra e os recursos de red teaming para a plataforma Cortex. A postagem Palo Alto Networks adquirirá a Terra Security em um acordo relatado de US$ 500 milhões apareceu pela primeira vez na SecurityWee",
+      "category": "DEFESA",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
+      "published": "2026-12-24T08:59:53+00:00",
+      "image": ""
+    },
+    {
+      "title": "Microsoft alerta sobre falha SMB não corrigida que anula a assinatura no Windows 11 e no Windows Server",
+      "summary": "O Windows 11 e o Windows Server apresentam uma falha não corrigida na assinatura de SMB, a proteção destinada a impedir que o tráfego de compartilhamento de arquivos seja adulterado em trânsito, alertou a Microsoft ontem. Um invasor que consegue interceptar um",
+      "category": "VULNERABILIDADES",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+      "published": "2026-12-24T06:32:03+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjixtVS-S8PMc0nVQ04Htqshse1AlakB-hd0dax2NEHLVX5CsB-_l0Be57NO_PdTdC12VvJym4NyjjNBAkoJjUHI-2nmewYOOVKDwi7s2RLDRQeeTgeonzbR3HEZKEXHM2Xu6yQgxRGh7J_OtR2GdCG8GCIud-3nnX1zas4sYtiCeuqwCDnUwZ4er4obSk/s1600/windows-smb.jpg"
+    },
+    {
+      "title": "Microsoft alerta sobre falha de SMB não corrigida que anula a assinatura no Windows 11 e no Windows Server – The Hacker News",
+      "summary": "Microsoft alerta sobre falha não corrigida em SMB que anula a assinatura no Windows 11 e no Windows Server The Hacker News",
+      "category": "VULNERABILIDADES",
+      "source": "The Hacker News",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPR29CTGQ0S3c5VmZEUjF6aXktWmdlR3ptRVlaODFPTzhsM0gzMHg5S2dRWDlTZW1IZXJJQXhpSDhBdDBSSEQ1UEYycmItbzg1eEtLVkJKdWdiV3BDNzZjejY4ZGVZUEViNnBnd1hmelJRTFlDaXE0aHZDRFJvYTNkb2x3?oc=5",
+      "published": "2026-12-24T06:32:00+00:00",
+      "image": ""
+    },
+    {
+      "title": "Projetos de código aberto corrigem 21.000 problemas relatados pelo AI Scanner da Anthropic",
+      "summary": "Os mantenedores de código aberto corrigiram cerca de um quarto dos mais de 85.000 relatórios enviados pelo OSS Scanner da Anthropic desde outubro. A postagem Projetos de código aberto corrigem 21.000 problemas relatados pelo AI Scanner da Anthropic apareceu pe",
+      "category": "VULNERABILIDADES",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
+      "published": "2026-12-24T06:29:15+00:00",
+      "image": ""
+    },
+    {
+      "title": "Hackers exploram dois dias zero Quantum CatDV para criar contas de administrador e gravar arquivos",
+      "summary": "A Agência de Segurança Cibernética e de Infraestrutura dos EUA (CISA) adicionou na quarta-feira quatro vulnerabilidades que impactam o Six Apart Movable Type e o Quantum CatDV Server ao seu catálogo de Vulnerabilidades Exploradas Conhecidas (KEV), citando evid",
+      "category": "VULNERABILIDADES",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+      "published": "2026-12-24T05:48:28+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiccndprJOyMDa3BrHE-Cs9_U9-k6j-BcCb8noZVao6gX0kzdOhBfi4TFTQYALxXlmSY9UxH5-QM1jvuPyQGWsYhi9pHJcrWRbXKRrI3F-facr8NsEbAwkvBj_Mhke88I11NOXjsZ5VI3u3LhntpLiuD-GSvvmG3AcKoTP9ZoSErIR6zWaEJKqG26KF3BRo/s1600/dv.jpg"
+    },
+    {
+      "title": "Hackers exploram dois dias zero do Quantum CatDV para criar contas de administrador e gravar arquivos - The Hacker News",
+      "summary": "Hackers exploram dois dias zero Quantum CatDV para criar contas de administrador e gravar arquivos The Hacker News",
+      "category": "VULNERABILIDADES",
+      "source": "The Hacker News",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNVIzb0d4cnJKY18wc3dZUjllTEtvNDRYUEEwZGVZOHJoN0NZUXVpbl8wX2l4aWdqdnBxaGlHWFR4VmF2TTVReVhEaE9LeEM5elRTMGFCOHNELU8zMzRDa2RwaEE4cG9yOXF0NzM4cnE1ZThaT2syZ0tkRWg1VmJPU2Q2WQ?oc=5",
+      "published": "2026-12-24T05:48:00+00:00",
+      "image": ""
     },
     {
       "title": "Por trás das instruções: o que as próprias conversas dos invasores agentes revelam",
@@ -81,87 +162,6 @@
       "url": "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza",
       "published": "2026-12-23T17:05:31+00:00",
       "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt3ea4bf53df491872/6b2c0084758653914faf9566/WordPress_home_page-inbj-GettyImages-458239301.jpg?width=720&quality=80&disable=upscale"
-    },
-    {
-      "title": "Novo malware WA Sync rouba sessões da Web do WhatsApp, cookies do navegador e senhas salvas",
-      "summary": "Pesquisadores de segurança cibernética divulgaram detalhes de uma grande operação de roubo de contas do WhatsApp visando pequenas e médias empresas na região Ásia-Pacífico, especialmente no Sudeste Asiático. “Através de um único agente corrompido, um único ou ",
-      "category": "AMEAÇAS",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
-      "published": "2026-12-23T16:50:51+00:00",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEitUHAP-RV31klMw9DjbaH9o8qwzd8zfbJe6uiwAxebyeSGdstCfu4cfsuBoLiWqt-LtoHGlgeeeop_kT3W2Zk8iZoTbOXEijTKFAOixA6Hak6KXTTacaGXqHMcMGZCAuTqXk3R8p-jJZLUjVCzSOPYUPiK0CeQo7FbMqB2SYs1PJlngTKsTk2pEpGqICE/s1600/whatup.jpg"
-    },
-    {
-      "title": "Novo malware WA Sync rouba sessões da Web do WhatsApp, cookies do navegador e senhas salvas - The Hacker News",
-      "summary": "Novo malware WA Sync rouba sessões da Web do WhatsApp, cookies do navegador e senhas salvas The Hacker News",
-      "category": "AMEAÇAS",
-      "source": "The Hacker News",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZnFLNEkweVo3S1A4elppYnJsWWlFMTl0Y2ROMkxQZFVPUVROd2kxSXdzUVhXeDJSMk1yN2NCMlVVNG5zR2VmQXZVaWJraUFPVmF4bzd6WVRxOVF3ZmNCVVRQakFSNktRb0t1RE9TUEkwUm5qMkF4d0YwM0pGc1VIaFhnbE0?oc=5",
-      "published": "2026-12-23T16:50:00+00:00",
-      "image": ""
-    },
-    {
-      "title": "Falha crítica do MongoDB Ops Manager permite que invasores não autenticados redefinam senhas de administrador",
-      "summary": "Uma falha crítica no MongoDB Ops Manager permite que um invasor, sem login, defina a senha de outra conta de usuário local, incluindo o Proprietário Global, a conta mais privilegiada do console de gerenciamento. O MongoDB divulgou ontem a falha, rastreada como",
-      "category": "VULNERABILIDADES",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
-      "published": "2026-12-23T16:09:00+00:00",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDAp3AjT6ltxu-JJd8fd0IeufuUEvDNng8oMM14ZygGock-WHHopgyFB_YQww1C_8wKDfr1XGsF6dqTWbplTSus_Cf2QzFegwAF7M5s6NddyuvSmig8M7jXZOuzJ9AslnqJRbkIzqoLD-RBAXCInUSh4250_A5PdU12LxgaRksieFkLUSDBsSSfS6snTU/s1600/mongodb.jpg"
-    },
-    {
-      "title": "Grafana corrige falha crítica nas expressões SQL que poderia permitir que os visualizadores executassem código arbitrário",
-      "summary": "O Grafana Labs corrigiu uma vulnerabilidade crítica no Grafana, seu software de monitoramento e painel, que poderia travar um servidor e “poderia ser usado para executar código arbitrário como o processo Grafana”, disse a empresa em um comunicado ontem. A falh",
-      "category": "VULNERABILIDADES",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
-      "published": "2026-12-23T15:43:25+00:00",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgEO8WRdCTZoeeenkxoAL7mi1mp_PdB4O58c0nYj-mCTm8omixTOP1rGVo_ttvQ_Fd_djlc-OowxNIu5uhRS20xHE52M_Gvf1iPmj83EOmg-8HyZhyMtqk9E0Mz_V7BLbqWTQ3j67q2TcRE6gGZ6yM3UWvzkoBD8imhgFnrijyJoEXFyH0N5QoldPArb_k/s1600/grafana.jpg"
-    },
-    {
-      "title": "Atacante usa IA para sequestrar cinco sites de download de jogos e software para espalhar malware do Windows",
-      "summary": "Pesquisadores de segurança cibernética divulgaram detalhes de uma campanha na qual um operador de língua russa usou uma ferramenta de teste de penetração alimentada por inteligência artificial (IA) para comprometer cinco sites de jogos e download de software e",
-      "category": "AMEAÇAS",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
-      "published": "2026-12-23T15:29:06+00:00",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDiZsi-6HASuhGFt5o8BnlcRpMvfdrK6PAMpHXtPIne4u4J8WcWL_LpT9OtywMPqYwCd1vQEzxsr9bxJLBNbRhFct_UWmaFiBJCflqLheNLK2fqMROoHXpEZ4h_I7ejHZSaJ7mGCJ8LCSGRfWWmNpwTtHmz8RsTB8mrTn3KS4rSgTeng5bxkNA54paWj7O/s1600/zips.jpg"
-    },
-    {
-      "title": "Atacante usa IA para sequestrar cinco sites de jogos e download de software para espalhar malware do Windows - The Hacker News",
-      "summary": "Atacante usa IA para sequestrar cinco sites de jogos e download de software para espalhar malware do Windows The Hacker News",
-      "category": "AMEAÇAS",
-      "source": "The Hacker News",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRm50ZFJ4bWl5X3FvdHE0UXZDU2J1M0FIcDhGcXBEMzZzUzJnSlFLUmp0Umd0TFNaRlpuWlhKeV96aUU1YzAxSXhkMElRcU40anJFNnZiMml0OEJSY044QkRWUk4xRXlvSUZCOTVzWmtPc0o3bUVtNU5xYk9uaE9YdDhoaw?oc=5",
-      "published": "2026-12-23T15:29:00+00:00",
-      "image": ""
-    },
-    {
-      "title": "InfraTrust alerta sobre falhas exploradas em dispositivos de rede e ataques alimentados por IA",
-      "summary": "O relatório InfraTrust de dezembro da Eclypsium alerta sobre ataques direcionados a dispositivos de rede da Fortinet, F5, Cisco e Palo Alto Networks, à medida que os atores de ameaças usam cada vez mais agentes de IA para explorar vulnerabilidades. [...]",
-      "category": "VULNERABILIDADES",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
-      "published": "2026-12-23T15:00:10+00:00",
-      "image": ""
-    },
-    {
-      "title": "Mercado de jogos itch.io divulga violação de dados que afeta os primeiros usuários",
-      "summary": "O mercado independente de jogos itch.io divulgou uma violação de dados depois que hackers roubaram informações sobre contas registradas antes de abril de 2015 e o código-fonte do site de um servidor mais antigo. [...]",
-      "category": "INCIDENTES",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
-      "published": "2026-12-23T13:54:39+00:00",
-      "image": ""
-    },
-    {
-      "title": "Campanha assistida por IA tem como alvo empresas aeroespaciais e de defesa nos EUA e na Europa",
-      "summary": "Os atacantes visaram mais de 130 organizações, incluindo fornecedores de componentes, fabricantes de armas e instituições políticas. A postagem Campanha assistida por IA tem como alvo empresas aeroespaciais e de defesa nos EUA e na Europa apareceu pela primeir",
-      "category": "INCIDENTES",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
-      "published": "2026-12-23T13:49:52+00:00",
-      "image": ""
     }
   ]
 }
