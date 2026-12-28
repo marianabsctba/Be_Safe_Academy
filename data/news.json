@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T11:51:54.473949+00:00",
+  "updated_at": "2026-12-28T22:41:44.074387+00:00",
   "items": [
     {
       "title": "[EVENTO VIRTUAL] Conheça sua superfície de ataque: ficando à frente das ameaças cibernéticas",
@@ -11,156 +11,156 @@
       "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf4ca3346c846f160/6b2be1bd31b85fa9d10a1bdf/Know_Your_Attack_EL.jpg?width=720&quality=80&disable=upscale"
     },
     {
+      "title": "Blackboard confirma violação de segurança por trás da interrupção global do LMS",
+      "summary": "A Blackboard confirmou que desativou seu serviço Learning Management System (LMS) após uma violação de segurança que afetou alguns ambientes de clientes. [...]",
+      "category": "INCIDENTES",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+      "published": "2026-12-28T21:37:41+00:00",
+      "image": ""
+    },
+    {
+      "title": "HaloPSA incentiva usuários auto-hospedados a ficarem offline em meio a ataques de dia zero",
+      "summary": "Os hackers estão explorando uma vulnerabilidade crítica em plataformas HaloPSA auto-hospedadas e não corrigidas usadas por provedores de serviços de TI, depois que o código de exploração se tornou disponível publicamente. [...]",
+      "category": "VULNERABILIDADES",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+      "published": "2026-12-28T19:59:35+00:00",
+      "image": ""
+    },
+    {
+      "title": "⚡ Recapitulação: iPhone 0-Day, Halo2Shell, modelos de IA sem censura, violação W3C, hack Coinbase e muito mais",
+      "summary": "Cubra a primeira metade de algumas histórias desta semana e tente adivinhar como os invasores entraram. Alguém está vasculhando os e-mails do conselho em busca de dados bancários. Você teria adivinhado um bug na ferramenta que verifica o código nas páginas da ",
+      "category": "INCIDENTES",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+      "published": "2026-12-28T17:00:39+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4SrsNjP4rCrZnMpkiEKSU89zcOqaGUKUCj6zd1vZxVHmqiUkyKnfyMrLgdOh-s6CQusq6TXvpfwmIvAU4naHRLzmyrDIbxeUVDmEPp0SE6AbDJVASDLT5qhF9mMi7bwEg5ocEX0UAcHw27YwtRGAR2J6b43hesCeEO9PYQn1MvIyfavHgLXvtXPiWjIJO/s1600/c-recap.png"
+    },
+    {
+      "title": "React2Shell Attacker rouba chave mestra LiteLLM e cria chave virtual com orçamento de US$ 1 milhão",
+      "summary": "Pesquisadores de segurança cibernética divulgaram detalhes de uma campanha de segurança cibernética na qual um ator de ameaça desconhecido foi observado tentando atingir a infraestrutura de inteligência artificial (IA) com o objetivo de roubar credenciais e co",
+      "category": "AMEAÇAS",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+      "published": "2026-12-28T16:27:40+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhet9U4XF9y-7neLhAkXNmHy_Jc-sHzZZTH95ruVsQ-xeLB6gZyg5Mq1tOWAVkMuJlEBn4WWljxeBTzbwkn_LquWjqqyrArRKapJJFZb5vcPRgyjg_Ct2rPUxfwSVQLIylUY5XKQTtkgg_dPz9fBJc0IHVt8fOqHHYYexvXLPyr_E0ITBJTeqIfSxajpRI_/s1600/llm-keys.jpg"
+    },
+    {
+      "title": "React2Shell Attacker rouba chave mestra LiteLLM e cria chave virtual com orçamento de US$ 1 milhão - The Hacker News",
+      "summary": "React2Shell Attacker rouba chave mestra LiteLLM e cria chave virtual com orçamento de US$ 1 milhão The Hacker News",
+      "category": "INCIDENTES",
+      "source": "The Hacker News",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zUXBMQzJxMlFXQmpLUHR6RExmN3UzYVk1ZUZTLXFVZVFBWnZHYXc2eGFRX2xDRXZTOHpzcmw1MGRrQUxNdUZSNDEtcWFjdl9mdXlja0ZualpyVEVyN2VTYUo0R0RrRGVCU1p0WTNmVkZGQURlOU1CaEF2UENnSnc?oc=5",
+      "published": "2026-12-28T16:27:00+00:00",
+      "image": ""
+    },
+    {
+      "title": "Hackers Backdoor 9 AdalFlow é lançado no PyPI com Stealer que pode sobreviver à desinstalação",
+      "summary": "Atores de ameaças desconhecidos conseguiram enviar nove versões maliciosas de uma biblioteca Python chamada adalflow durante um período de duas horas para enviar um ladrão de credenciais, de acordo com descobertas da StepSecurity. O incidente, que ocorreu em 2",
+      "category": "AMEAÇAS",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+      "published": "2026-12-28T16:09:24+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPfKh3PEynMWNKtqWSwcjWNu1YFrbb0kZbQxl5tAR9CRocBRTPbmMBof6XqfRALBtP0gM5DdrSsLPkOC5cHtzZxG2VCuHoBML_d8xTvn88TOqCmyP7WTLycqvB6TnI5Y3uSGPF1HF5XLLzFpBCoUxFLaZRxMRI6uHzYYLDJzbrAvoCnSkN_8C5CHtNrVAp/s1600/adalflow.jpg"
+    },
+    {
+      "title": "Hackers Backdoor 9 AdalFlow é lançado no PyPI com Stealer que pode sobreviver à desinstalação - The Hacker News",
+      "summary": "Hackers Backdoor 9 AdalFlow é lançado no PyPI com Stealer que pode sobreviver à desinstalação The Hacker News",
+      "category": "DEFESA",
+      "source": "The Hacker News",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUlVtbGNnQnFMV1VpX3QyZ0F3RnV5ZVNFYUtSampQOGE3anZwRjFadURsakJuYVZNdzlhbVNBZ2VxbFFibWVNVkNUakFtWTlZeXJoNGhCUDhtZ3JNLXVndG53SmdnX1dfV2ZuaGZDT0dKV3NrTG85ZUYxSm42VlM1Uw?oc=5",
+      "published": "2026-12-28T16:09:00+00:00",
+      "image": ""
+    },
+    {
+      "title": "CryRaster oculta o instalador do Windows de 64 MB para CryBound RAT no logotipo SVG do pacote npm",
+      "summary": "Pesquisadores de segurança cibernética divulgaram detalhes de uma sofisticada campanha de malware chamada CryRaster, que emprega três pacotes npm aparentemente inofensivos para distribuir um trojan de acesso remoto (RAT) do Windows. O kit de malware, de acordo",
+      "category": "AMEAÇAS",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+      "published": "2026-12-28T16:04:50+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjC95KY9wI6LrWqfzAPLD3F5NRr5a7u2vLJEAkKc6Dv8oFwypHHzSHjNgSXZ7R8tUY-HkQL-pRk5pyNlKBdGPfOZdSRUlAxQUP115Ppe_zAWclyhZuvsTUGtELkL3loW2WzDoFn60ZZgNS-laNDtBNI81iWmdLp03e6oHS8mKSco3TuGmm_eBoVYboun7Pl/s1600/npm-svg.jpg"
+    },
+    {
+      "title": "Google proíbe uso de Gemini para quebrar criptografia seguindo OpenAI e Anthropic",
+      "summary": "O Google disse no domingo que começou a implementar salvaguardas em seus mais recentes modelos de inteligência artificial (IA) Gemini para evitar que sejam usados ​​para quebrar esquemas criptográficos amplamente utilizados, seguindo movimentos semelhantes da ",
+      "category": "CLOUD & IA",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+      "published": "2026-12-28T15:47:05+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjrZV0kXOC6IN1QHBt83yfa_Q6ham0RGvNjPy7oyIB86qqz6LUqKgFJlAdFJWWVmiheamWU_PBNC0YrpsDou5BsbBrcO5AJT560vrRjbJPDpy-52jH3vXKpTjbO7SYA0aeqzTyE3S7ThXLDjGCSGfAsW_aV1W_eIGnVcpQmNcD9sgwEPHrbOW5xpThr2ksv/s1600/gemini-ai.jpg"
+    },
+    {
+      "title": "Mistral AI divulga violação e pede aos usuários que alternem credenciais",
+      "summary": "A empresa de inteligência artificial (IA) com sede em Paris, Mistral AI, notificou os clientes sobre uma violação de segurança depois que invasores acessaram seus sandboxes Vibe no início de novembro. [...]",
+      "category": "INCIDENTES",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "published": "2026-12-28T15:45:22+00:00",
+      "image": ""
+    },
+    {
+      "title": "Anthropic remove o scanner do sistema do aplicativo Claude após reação de privacidade",
+      "summary": "A Anthropic desativou um mecanismo de impressão digital de dispositivo no Claude Desktop para Windows e macOS depois que um pesquisador descobriu um extenso módulo de coleta de dados chamado Umber Finch. [...]",
+      "category": "PRIVACIDADE",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+      "published": "2026-12-28T15:23:54+00:00",
+      "image": ""
+    },
+    {
+      "title": "Microsoft desativará a autenticação básica do Exchange Online por padrão em janeiro",
+      "summary": "A Microsoft alertou os clientes que começará a desativar a autenticação básica SMTP para Exchange Online por padrão no final de janeiro de 2027. [...]",
+      "category": "DEFESA",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+      "published": "2026-12-28T14:39:18+00:00",
+      "image": ""
+    },
+    {
+      "title": "Reavaliando a Bola de Cristal Cibernética: 2026 correspondeu às expectativas?",
+      "summary": "Um ano após o resumo das previsões de Dark Reading para 2026, os resultados mostram quais tendências de segurança cibernética aceleraram, quais estagnaram e onde a IA mudou a história sem reescrever os fundamentos.",
+      "category": "CLOUD & IA",
+      "source": "Dark Reading",
+      "url": "https://www.darkreading.com/threat-intelligence/cyber-crystal-ball-2026-expectation",
+      "published": "2026-12-28T14:00:00+00:00",
+      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltad4f803119696e03/6b2c3c71488430095ca11e6f/crystalball-powerof-forever-GettyImages-1362755444.jpg?width=720&quality=80&disable=upscale"
+    },
+    {
+      "title": "Microsoft Teams agora permite que administradores bloqueiem extensões de arquivo personalizadas",
+      "summary": "O Microsoft Teams agora permite que os administradores modifiquem a lista de extensões de arquivo comumente associadas a ameaças de segurança para atender aos requisitos de segurança de suas empresas. [...]",
+      "category": "AMEAÇAS",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+      "published": "2026-12-28T13:28:56+00:00",
+      "image": ""
+    },
+    {
+      "title": "Gigante editorial acadêmica Springer Nature atingida por ataque cibernético",
+      "summary": "A gigante editorial acadêmica Springer Nature colocou alguns sistemas e plataformas digitais off-line enquanto investigava um ataque cibernético detectado na véspera de Natal. [...]",
+      "category": "INCIDENTES",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+      "published": "2026-12-28T12:23:41+00:00",
+      "image": ""
+    },
+    {
+      "title": "Mistral AI divulga violação de segurança que afeta usuários do Vibe",
+      "summary": "Um invasor acessou alguns sandboxes do Vibe no início de novembro, expondo potencialmente o código-fonte, os arquivos e os históricos de sessões do cliente. A postagem Mistral AI divulga violação de segurança que afeta usuários do Vibe apareceu pela primeira v",
+      "category": "INCIDENTES",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
+      "published": "2026-12-28T12:15:22+00:00",
+      "image": ""
+    },
+    {
       "title": "Empresa de telecomunicações do Reino Unido, Vodafone, afirma que negócio digital foi atingido por um ataque cibernético",
       "summary": "A empresa disse que “informações limitadas” sobre alguns clientes foram acessadas e que os usuários afetados foram informados por e-mail. A postagem Vodafone, empresa de telecomunicações do Reino Unido, afirma que negócio digital foi atingido por um ataque cib",
       "category": "INCIDENTES",
       "source": "SecurityWeek",
       "url": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
       "published": "2026-12-28T09:57:23+00:00",
-      "image": ""
-    },
-    {
-      "title": "Violação do quadro negro desencadeia interrupção global da plataforma de aprendizagem",
-      "summary": "A interrupção atingiu clientes nas Américas, Europa, Oriente Médio, África e Ásia-Pacífico, e também afetou a nuvem do governo dos EUA da empresa. A postagem Blackboard Breach desencadeia interrupção da plataforma de aprendizagem global apareceu pela primeira ",
-      "category": "INCIDENTES",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
-      "published": "2026-12-28T09:04:53+00:00",
-      "image": ""
-    },
-    {
-      "title": "Tribunal holandês proíbe vendas de meta-óculos na Holanda por questões de privacidade",
-      "summary": "O tribunal disse que o uso de óculos inteligentes com câmeras embutidas pode levar a violações de privacidade “em grande escala e estruturais”. O posto Tribunal holandês proíbe vendas de meta-óculos na Holanda por questões de privacidade apareceu pela primeira",
-      "category": "INCIDENTES",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
-      "published": "2026-12-28T07:50:08+00:00",
-      "image": ""
-    },
-    {
-      "title": "PaperCut NG/MF Zero-Days explorado em ataques assistidos por IA",
-      "summary": "PaperCut recomenda desconectar os servidores da Internet até que os patches sejam lançados em 28 de dezembro. O post PaperCut NG/MF Zero-Days explorado em ataques assistidos por IA apareceu pela primeira vez na SecurityWeek.",
-      "category": "VULNERABILIDADES",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
-      "published": "2026-12-28T07:27:09+00:00",
-      "image": ""
-    },
-    {
-      "title": "Falha crítica do Cacti permite que invasores criem contas de administrador sem fazer login em algumas configurações do Nginx",
-      "summary": "Uma falha crítica na ferramenta de monitoramento de rede Cacti permite que alguém sem login crie uma conta de administrador permanente, descobriu um pesquisador. O desvio funciona apenas quando o nginx entrega solicitações ao PHP-FPM sem primeiro verificar se ",
-      "category": "INCIDENTES",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
-      "published": "2026-12-28T05:46:55+00:00",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRu1zZP86zhlG2dHeXK22_wWPaHSYJodepm9rMUsV3hpvjcg7yHKThV1zPjuAF2Z6oIavxrQLJpAgGnG_Xv9UDVVdt8Y8LIC55XHKrSi2i9l512JCcTcC4waFiU6H7P8kzcLkxrYGqBInq0PoaSkfVWv57S-MzyF4BXgufqwM1pAIhulBUhefJyb_hYnkp/s1600/1000133272.jpg"
-    },
-    {
-      "title": "Gigante canadense de telecomunicações Rogers divulga segunda violação de dados de 2026",
-      "summary": "Os hackers obtiveram acesso a um sistema interno da Rogers que armazena dados de alguns clientes de Internet e TV em três províncias canadenses. A postagem Rogers, gigante canadense de telecomunicações, divulga segunda violação de dados de 2026 apareceu pela p",
-      "category": "INCIDENTES",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
-      "published": "2026-12-28T05:41:08+00:00",
-      "image": ""
-    },
-    {
-      "title": "Intruso violou os sandboxes de vibração da Mistral AI, exposição do código do cliente e segredos não resolvidos",
-      "summary": "Um intruso não identificado acessou um número limitado de sandboxes do Vibe no início de novembro, disse a empresa francesa Mistral AI aos clientes afetados por e-mail na semana passada. Os sandboxes são espaços de trabalho temporários na nuvem onde seu assist",
-      "category": "INCIDENTES",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
-      "published": "2026-12-28T04:34:56+00:00",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjtW8O3HgmtWeY1ndp7d5OYijfB9pWGkghbf_AaklfBARbOzm1NX2FterhcEOM4aOqK_4j77UA5tEst36jpAsQH2uXOM4QrsXyOMTBa_7J875os3ieuK-sX6InddyJYPz_YsyT_MOibgAN6Yz-2BPqOfyYppwiBGniO8LMNtSAG46_PwnYvBmtv3Ij0WLQ/s1600/mistral.jpg"
-    },
-    {
-      "title": "Intruso violou os sandboxes Vibe da Mistral AI, exposição do código do cliente e segredos não resolvidos - The Hacker News",
-      "summary": "Intruso violou os sandboxes Vibe da Mistral AI, exposição do código do cliente e segredos não resolvidos The Hacker News",
-      "category": "INCIDENTES",
-      "source": "The Hacker News",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1HNWJobVpaMFF5bmJtSlVwelVMcVA4QkhqbjNTeDk0VmhsVHNQVWkxazJXTkczX2UzeG10eEVXMVBmaXp3clJwWVZ0TC10bFNLaFdobmU3cXZnRHRtbU9wNFZmS00wQTduaUNWV2NGdHpQRWplVnBFUHJyYVZPdw?oc=5",
-      "published": "2026-12-28T04:34:00+00:00",
-      "image": ""
-    },
-    {
-      "title": "Falha crítica do Apache ActiveMQ permite RCE não autenticado em corretores com WebSockets habilitados",
-      "summary": "Uma falha crítica no corretor de mensagens Apache ActiveMQ Classic pode permitir que um invasor execute código sem fazer login em qualquer instalação que mantenha um conector WebSocket habilitado e acessível. As versões corrigidas, 5.19.13 e 6.4.1, já haviam s",
-      "category": "VULNERABILIDADES",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
-      "published": "2026-12-28T04:16:20+00:00",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh8mer-0He-iARnEp2YtRHZN9ESmCxTyeaVte-p0r8NKElnDC0FqTJmHAgxKCadvtMOIfKMKMeR_Q3ST8YQoGHPGhiW06QMxSyV6tjVdm-Qk5teh0aBi1TVgX74bp0FXD0_Qop1qlCnK_-PmOZkEwVSZ62NLu215v2j-MKesia5B-zMJWkxwCGaeTADTB0/s1600/activemq.jpg"
-    },
-    {
-      "title": "Halo coloca toda a sua plataforma PSA hospedada off-line após uma exploração sem login do HaloPSA se tornar pública",
-      "summary": "Os invasores podem executar código em servidores HaloPSA sem fazer login, usando uma cadeia de exploração publicada ontem que inclui código funcional de prova de conceito, de acordo com o pesquisador que o desenvolveu e as empresas de segurança que revisaram s",
-      "category": "VULNERABILIDADES",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
-      "published": "2026-12-28T03:49:24+00:00",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha06vA6BBasZDCiERvA9os1_nkluJoICzjsEsB7EQMTJZf-jTEhC2h7IA-fozQxon21Jpn5tn4vWpJ6P7Tvm7kRqqZNEFiJTtW_tHDDE6W2ngTaqKKmyKPhVSUAqudsiGSBX2ju5yGmG1apLdtLLXQw4gZOshkN4WgKRCcgwZXprKHH5OXjvqjWa7B5cc/s1600/halo.jpg"
-    },
-    {
-      "title": "Halo coloca toda a sua plataforma PSA hospedada off-line após uma exploração sem login do HaloPSA se tornar pública - The Hacker News",
-      "summary": "Halo coloca toda a sua plataforma PSA hospedada off-line após uma exploração sem login do HaloPSA se tornar pública The Hacker News",
-      "category": "VULNERABILIDADES",
-      "source": "The Hacker News",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oemZjYzNtcUNfN0QzVkRWOHJhM3BoTndnd05zQkpQWG9vM1UyQWNzVWNOZnZER28yYzlzd1FBalZPaW5UdF9yMGVTa1ZONnFkU0RqVUdEUzViZmNhMjMyZGk4cVVfZWhtejFVR25zN3BBeFpUWDhsdU9kRQ?oc=5",
-      "published": "2026-12-28T03:49:00+00:00",
-      "image": ""
-    },
-    {
-      "title": "A falha do Vim pode executar comandos quando os usuários abrem um arquivo de texto, apesar das verificações rigorosas do Modeline",
-      "summary": "Abrir um arquivo de texto especialmente criado em uma versão vulnerável do terminal Vim pode executar comandos do sistema operacional com os privilégios da pessoa que o abriu, alertou ontem o projeto Vim. A configuração estrita de modeline do editor, que limit",
-      "category": "VULNERABILIDADES",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
-      "published": "2026-12-28T03:04:29+00:00",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBf4yl7tEDVuJ6kiXrXE9FJ6OxfF2g01HpacuiQSUe0NJAgMB2Ib8YxO5e0NJn2cve3nmYBE8t2CouITcoRYX6YTRT0Kk-Lp4vsbpRm1SnAm2jkaTxNN8ciEyB34r5BewXeL-_bJalUPGfH3zJez6BqMd1jLAGvHrg3zHJ_92C4uVtTphyphenhyphenijVXdfnbCl0/s1600/vim-linux.jpg"
-    },
-    {
-      "title": "Violação de dados da Vodafone expõe dados bancários de alguns clientes do Reino Unido",
-      "summary": "A Vodafone confirmou uma violação de dados que afetou menos de 25.000 clientes no Reino Unido, expondo potencialmente informações pessoais, detalhes de contas bancárias e informações parciais de cartões de pagamento. [...]",
-      "category": "INCIDENTES",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
-      "published": "2026-12-27T16:40:59+00:00",
-      "image": ""
-    },
-    {
-      "title": "Rogers alerta sobre violação de dados que afeta clientes de Internet e TV",
-      "summary": "A gigante canadense de telecomunicações Rogers Communications está alertando os clientes sobre uma violação de dados depois que invasores obtiveram acesso a um sistema interno contendo informações de clientes. [...]",
-      "category": "INCIDENTES",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
-      "published": "2026-12-27T15:37:46+00:00",
-      "image": ""
-    },
-    {
-      "title": "Orlando Health confirma interrupção causada por ataque cibernético ARTEX alimentado por IA",
-      "summary": "O sistema de saúde da Flórida, Orlando Health, confirmou que suas recentes interrupções foram causadas por um ataque cibernético impulsionado pela ARTEX AI que forçou a organização a colocar os sistemas de TI off-line. [...]",
-      "category": "INCIDENTES",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
-      "published": "2026-12-26T16:49:38+00:00",
-      "image": ""
-    },
-    {
-      "title": "Coinbase confirma exploração no dia de Natal após US$ 80 milhões em retiradas de criptomoedas",
-      "summary": "A exchange de criptomoedas Coinbase confirmou que os agentes de ameaças exploraram uma vulnerabilidade em sua plataforma no dia de Natal para roubar fundos corporativos, após relatos de mais de US$ 86 milhões em retiradas suspeitas de criptomoedas. [...]",
-      "category": "VULNERABILIDADES",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
-      "published": "2026-12-26T15:32:34+00:00",
-      "image": ""
-    },
-    {
-      "title": "Kali Linux 2026.4 lançado com 5 novas ferramentas, GNOME 51",
-      "summary": "Kali Linux lançou a versão 2026.4, sua atualização final do ano, introduzindo cinco novas ferramentas de hacking, o ambiente de desktop GNOME 51, inúmeras atualizações de segurança e suporte aprimorado do Kali NetHunter para smartwatches. [...]",
-      "category": "DEFESA",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
-      "published": "2026-12-26T14:31:40+00:00",
       "image": ""
     }
   ]
