@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T17:25:26.713069+00:00",
+  "updated_at": "2026-12-29T23:47:37.479220+00:00",
   "items": [
     {
       "title": "[EVENTO VIRTUAL] Conheça sua superfície de ataque: ficando à frente das ameaças cibernéticas",
@@ -9,6 +9,42 @@
       "url": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
       "published": "2027-02-09T16:00:00+00:00",
       "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf4ca3346c846f160/6b2be1bd31b85fa9d10a1bdf/Know_Your_Attack_EL.jpg?width=720&quality=80&disable=upscale"
+    },
+    {
+      "title": "Feliz 17º aniversário para KrebsOnSecurity.com",
+      "summary": "KrebsOnSecurity comemora hoje seu 17º aniversário! Parabéns por passar por um ano bastante tumultuado que nos testou incessantemente em quase tudo o que aprendemos sobre segurança. Apesar de apresentar muito menos histórias do que nunca, de alguma forma este b",
+      "category": "DEFESA",
+      "source": "KrebsOnSecurity",
+      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "published": "2026-12-29T23:17:21+00:00",
+      "image": ""
+    },
+    {
+      "title": "PaperCut corrige sete falhas exploradas em ataques de dia zero",
+      "summary": "PaperCut lançou atualizações de segurança de emergência para seu software de gerenciamento de impressão NG e MF, abordando sete falhas, algumas delas exploradas em ataques contra servidores expostos à Internet. [...]",
+      "category": "VULNERABILIDADES",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+      "published": "2026-12-29T20:36:45+00:00",
+      "image": ""
+    },
+    {
+      "title": "Hackers exploram falha crítica de RCE no agente ByteDance AI",
+      "summary": "Uma vulnerabilidade crítica (CVE-2026-81735) no UI-TARS, o projeto de agente de IA de código aberto da ByteDance, está sendo explorada em ataques para executar comandos sem autenticação. [...]",
+      "category": "VULNERABILIDADES",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+      "published": "2026-12-29T19:17:32+00:00",
+      "image": ""
+    },
+    {
+      "title": "Google trabalhando para identificar hacker que roubou código Gemini AI",
+      "summary": "Um hacker invadiu um ambiente de testes em nuvem do Google e obteve código de dois modelos Gemini 4 amplamente disponíveis. A postagem Google trabalhando para identificar o hacker que roubou o código Gemini AI apareceu pela primeira vez na SecurityWeek.",
+      "category": "CLOUD & IA",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+      "published": "2026-12-29T17:58:28+00:00",
+      "image": ""
     },
     {
       "title": "Wyoming declara estado de emergência após enxurrada de ataques cibernéticos",
@@ -52,6 +88,15 @@
       "category": "AMEAÇAS",
       "source": "BleepingComputer",
       "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+      "published": "2026-12-29T15:00:16+00:00",
+      "image": ""
+    },
+    {
+      "title": "Google confirma que hackers roubaram código do modelo Gemini 4 AI em violação - BleepingComputer",
+      "summary": "Google confirma que hackers roubaram código do modelo Gemini 4 AI em violação BleepingComputer",
+      "category": "INCIDENTES",
+      "source": "BleepingComputer",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcENHTUlIOU5ObTFONVR4MVV3X3lKaF81Vk53Yi1vYm5oQk81Z295SjltMDJUaEZ0ZlU4Y1lZenhkQTZEbFVRNGhDRmVBb0FJbUNKVFdTUkd5M3ZrcnNva0VMaDFFMXAtQkNBY2V6c0xsT3JjUS0wVzhEaVhHQXhUcWpyXzE2ZlJHelRXUDBQdWkzQms5SUM4YWZHdmVHaWJ0UXZpN0hqWTFBUk1zOWN3?oc=5",
       "published": "2026-12-29T15:00:16+00:00",
       "image": ""
     },
@@ -116,51 +161,6 @@
       "source": "BleepingComputer",
       "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
       "published": "2026-12-29T12:28:42+00:00",
-      "image": ""
-    },
-    {
-      "title": "Uma estrutura defensiva para mitigar ataques de agentes",
-      "summary": "O ataque de intrusão não precisa mais de uma pessoa. Os invasores agora entregam toda a intrusão ao software. As estruturas ofensivas da Agentic fornecem aos agentes de IA um objetivo e um conjunto de ferramentas de hacking comuns. Os agentes escaneiam, tentam",
-      "category": "INCIDENTES",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
-      "published": "2026-12-29T12:15:11+00:00",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj9mvw6WcdzeNbYb_77FodHlv_ZEZy9fmHjhb2dYkaQQll49EZ-JAUO55BgRl3_q331NaVKzBE8UCxUAWshvXVzQNz_2z0CFHo92-QjW8OojwC3SD6UvVWZLm2fjztN6i5GdZTTbDqMj9FTlvNxvMeI1H3V14Q-u5quNmIRsM4U6pB1cGvd6ExVjE8qGEs/s1600/ctm360.jpg"
-    },
-    {
-      "title": "CISA alerta sobre ataques ativos que exploram falhas do SonicWall, Movable Type e Rocket Software",
-      "summary": "A Agência de Segurança Cibernética e de Infraestrutura dos EUA (CISA) adicionou na segunda-feira três falhas de segurança que afetam Six Apart Movable Type, dispositivos da série SonicWall Secure Mobile Access 1000 (SMA 1000) e Rocket Software Rocket Terminal ",
-      "category": "VULNERABILIDADES",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
-      "published": "2026-12-29T12:03:05+00:00",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjafgdqS3kdSM0LAuH29oY9hTpRX0JepDZHH612pRoqTiFCl5-MJvv7Z3LdiWEJj1AfjhLzplpfTc2cp45X8Afh3QRYH_8531vRKMZJnICr7ZRSbah-MQUMlMZksWVQQ7pDvyt0JTKpqnxk30YnKiaDHrk8QtjfD3bwag0oLppLcpchRvqOSFYzcDNAe1ZP/s1600/SONICWALL-cve.jpg"
-    },
-    {
-      "title": "CISA alerta sobre ataques ativos que exploram falhas do SonicWall, Movable Type e Rocket Software - The Hacker News",
-      "summary": "CISA alerta sobre ataques ativos que exploram falhas do SonicWall, Movable Type e Rocket Software The Hacker News",
-      "category": "VULNERABILIDADES",
-      "source": "The Hacker News",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZThQOFBQc28weVVJWGdheHpXYTZIYWt1TjhCVE1BeTItbGlGMGR4UjNKWTB1NWFHQVlpRzZ2Qk13VWVGbWpod0E5Q3hUTW9vYUhFa3pVV2U1N2VsUnI3STBSZE5ZUldqMXQzSXNsWmJMZmtfSmJqeXBQSXFmd2tibg?oc=5",
-      "published": "2026-12-29T12:03:00+00:00",
-      "image": ""
-    },
-    {
-      "title": "Citrix Cloud Service invadido por vulnerabilidade conhecida do Apache",
-      "summary": "Um invasor explorou uma falha do Apache Axis no serviço de nuvem Endpoint Management da Citrix, roubando dados de clientes. A postagem Citrix Cloud Service hackeado por meio de vulnerabilidade conhecida do Apache apareceu pela primeira vez na SecurityWeek.",
-      "category": "VULNERABILIDADES",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
-      "published": "2026-12-29T10:50:00+00:00",
-      "image": ""
-    },
-    {
-      "title": "HaloPSA Zero-Day Halo2Shell explorado um dia após a divulgação",
-      "summary": "O Halo corrigiu todas as instâncias hospedadas, mas os agentes da ameaça estão visando implantações auto-hospedadas. O posto HaloPSA Zero-Day Halo2Shell explorado um dia após a divulgação apareceu pela primeira vez na SecurityWeek.",
-      "category": "VULNERABILIDADES",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
-      "published": "2026-12-29T10:25:43+00:00",
       "image": ""
     }
   ]
