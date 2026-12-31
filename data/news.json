@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-31T17:21:18.935397+00:00",
+  "updated_at": "2026-12-31T23:44:43.430405+00:00",
   "items": [
+    {
+      "title": "Virgínia declara estado de emergência devido à escalada de ataques cibernéticos de IA",
+      "summary": "A governadora da Virgínia, Abigail Spanberger, declarou estado de emergência na quinta-feira em resposta à escalada de ameaças cibernéticas e aos ataques cibernéticos em curso contra agências estaduais, alimentados por inteligência artificial. [...]",
+      "category": "AMEAÇAS",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+      "published": "2026-12-31T20:56:54+00:00",
+      "image": ""
+    },
+    {
+      "title": "Mudando a economia da segurança cibernética dos agentes com MAI Cyber ​​2 Flash",
+      "summary": "A IA está reduzindo os custos de ataque. Saiba como o MAI Cyber ​​2 Flash no MDASH ajuda os defensores a identificar vulnerabilidades, expandir os testes de penetração e otimizar os custos do modelo. A postagem Mudando a economia da segurança cibernética de ag",
+      "category": "INCIDENTES",
+      "source": "Microsoft Security",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/",
+      "published": "2026-12-31T20:00:00+00:00",
+      "image": ""
+    },
     {
       "title": "Anthropic confirma ataques cibernéticos fracassados ​​em meio a violação de IA do Google",
       "summary": "A Anthropic confirmou que foi alvo de ataques cibernéticos malsucedidos na mesma época em que hackers invadiram o Google e roubaram código de dois de seus modelos Gemini AI. [...]",
@@ -48,7 +66,7 @@
     },
     {
       "title": "As boas notícias: os pontos positivos da segurança cibernética em 2026",
-      "summary": "Os líderes do setor destacam os ganhos de patches impulsionados pela IA, a colaboração em toda a comunidade e uma conversa mais intensa sobre segurança pública como pontos positivos em um ano difícil.",
+      "summary": "Os líderes do setor destacam os ganhos de patches impulsionados pela IA, a colaboração em toda a comunidade e um debate mais intenso sobre segurança pública como pontos positivos em um ano difícil.",
       "category": "VULNERABILIDADES",
       "source": "Dark Reading",
       "url": "https://www.darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026",
@@ -66,7 +84,7 @@
     },
     {
       "title": "Em outras notícias: Ataques cibernéticos Anthropic Foils, US$ 100 mil Starlink Hack, Linux Backdoor",
-      "summary": "Outras histórias dignas de nota que podem ter passado despercebidas: Pentágono revela nova estratégia cibernética, ZeroTier hackeado através de suspeita de dia zero, Google adiciona salvaguardas de criptoanálise. A postagem Em outras notícias: Ataques cibernét",
+      "summary": "Outras histórias dignas de nota que podem ter passado despercebidas: Pentágono revela nova estratégia cibernética, ZeroTier hackeado por meio de suspeita de dia zero, Google adiciona salvaguardas de criptoanálise. A postagem Em outras notícias: Ataques ciberné",
       "category": "VULNERABILIDADES",
       "source": "SecurityWeek",
       "url": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
@@ -144,24 +162,6 @@
       "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
       "published": "2026-12-31T08:34:19+00:00",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4kBDc1L0uVWQcckRU5kBguwkkiYcZHGaSCRpElmkmdkR9wgzD6qlUCFQywVDQEdlSbVqZCtrNrU_56KmizjvaPNDdcYMEyj8mrPWDcGX8FFi3UglUdw-KV67l33U6pnZz3F_YaiQGCoFNyfw_ymU4lA0sAE6_SGGXOofoq64aVHcZlGMUKrs11rDhzcGJ/s1600/android-google.jpg"
-    },
-    {
-      "title": "Governo dos EUA nomeia algoritmos criptográficos em risco devido a descobertas de IA",
-      "summary": "As agências dizem que DSA, antigos grupos Diffie-Hellman e criptografia baseada em emparelhamento precisam de atenção imediata, com P-256 e Ed25519 em seguida. A postagem Governo dos EUA nomeia algoritmos criptográficos em risco devido às descobertas de IA apa",
-      "category": "CLOUD & IA",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/",
-      "published": "2026-12-31T08:33:19+00:00",
-      "image": ""
-    },
-    {
-      "title": "Nova falha do Vim permite execução de comandos do Linux e macOS ao abrir arquivos",
-      "summary": "Uma vulnerabilidade no editor de texto Vim baseado em terminal para Linux e outros sistemas semelhantes ao Unix permite que invasores executem comandos arbitrários do sistema operacional quando os usuários abrem arquivos de texto especialmente criados. [...]",
-      "category": "VULNERABILIDADES",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
-      "published": "2026-12-31T08:15:23+00:00",
-      "image": ""
     }
   ]
 }
