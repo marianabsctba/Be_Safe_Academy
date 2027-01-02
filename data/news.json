@@ -1,9 +1,63 @@
 {
-  "updated_at": "2027-01-02T06:45:20.024345+00:00",
+  "updated_at": "2027-01-02T16:26:32.119184+00:00",
   "items": [
     {
+      "title": "Roblox alerta sobre jogos maliciosos que podem hackear os PCs com Windows dos jogadores",
+      "summary": "Roblox está alertando os jogadores que os invasores exploraram vulnerabilidades de execução remota de código (RCE) em jogos maliciosos para executar código em computadores Windows, potencialmente roubando credenciais de login e instalando malware. [...]",
+      "category": "VULNERABILIDADES",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/roblox-warns-of-malicious-games-that-can-hack-players-windows-pcs/",
+      "published": "2027-01-02T16:04:44+00:00",
+      "image": ""
+    },
+    {
+      "title": "A violação da Foxit pode ter exposto credenciais de provedores de identidade para até 5.000 organizações",
+      "summary": "A Foxit recomenda que os usuários alterem a senha da conta Foxit imediatamente, pois uma investigação em andamento identificou atividades não autorizadas envolvendo vários de seus produtos, incluindo Foxit eSign, Foxit Account e determinados sistemas internos,",
+      "category": "INCIDENTES",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2027/01/foxit-breach-may-have-exposed-identity.html",
+      "published": "2027-01-02T15:34:53+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj944LpFjPVGQ0AocmMg68RzU3GHYaJC4CZD4Ev90tYYyiCphrpBkkzd6MDYXa64n2csO2siwuOdWBO9g87m-JDTxZe4lJn0TKlSDpI7iljikYbHHU1WDHKcUGt4CPuNABdPvyB6PKA_DjwLhx2i5-uJS3FZil6_1DitxLSlKUXYjKHVcN427cknSRtKE7u/s1600/foxit.png"
+    },
+    {
+      "title": "As maiores histórias de segurança cibernética e ataques cibernéticos de 2026",
+      "summary": "O ano de 2026 marcou uma transformação na segurança cibernética, com o surgimento de ataques cibernéticos autónomos alimentados por IA, ataques generalizados à cadeia de fornecimento de software, violações de dados e um aumento sem precedentes nas vulnerabilid",
+      "category": "INCIDENTES",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/the-biggest-cybersecurity-and-cyberattack-stories-of-2026/",
+      "published": "2027-01-02T15:11:21+00:00",
+      "image": ""
+    },
+    {
+      "title": "Alby confirma roubo de Bitcoin de carteiras na nuvem e diz aos hubs auto-hospedados vinculados para desligarem",
+      "summary": "Os invasores invadiram os sistemas da Alby, a empresa por trás da carteira Bitcoin Lightning de autocustódia Alby Hub, e “os fundos foram drenados” de alguns clientes de seu serviço de hospedagem Alby Cloud, disse hoje. Por precaução, também pediu a qualquer p",
+      "category": "INCIDENTES",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html",
+      "published": "2027-01-02T12:30:52+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjhbirNOEVramVuKXPhhgo7ZjWf2KZi1JV_iijqpAWeeufwzRWHzwuF4F3LYA5GxlpIPBiFBSe3ByH72mRV0VVLrRZpJQgKfBl1Yk0HvX8IgWYRWNE-C-TMWT4CloKVWMmXqHqWxJcMYxCJb3RmUQUElII3wnpJ0cDx3uG2nYWyxkZ4vgkXW6g9V3HUYSE/s1600/alby.jpg"
+    },
+    {
+      "title": "Hackers coletam mais de 23.900 tokens comerciais do WhatsApp para clientes de mensagens de texto como empresas reais",
+      "summary": "Os invasores poderiam enviar mensagens do WhatsApp de números reais de bancos, lojas e agências governamentais, usando credenciais coletadas em uma campanha contínua contra os provedores que enviam mensagens para empresas, disse hoje a empresa de segurança cib",
+      "category": "INCIDENTES",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html",
+      "published": "2027-01-02T12:25:16+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg2tEQK1DaontcFOgcOf0ypS-PygYon5mfM_9-zZf9NdYyHcRaQVbk1JPQAC45Bs_pNtbU4jh7rXggzGMJnIA9-zhPVc3Dm0n7UqD_Gf9WuxZOL814ZFNV9SGIunebYK8CZKJdYyHQaps_oacSt1u4ob9XXgUH63m8nZOEuHBE2M-PHBpdfKxK_ZzU3Yp8/s1600/bbg-banks.jpg"
+    },
+    {
+      "title": "Hackers violam o AlmaLinux Bug Tracker por meio de suspeita de dia zero no software MantisBT",
+      "summary": "AlmaLinux redefiniu as senhas de todas as contas que já fizeram login em seu rastreador de bugs público, depois que invasores comprometeram o site explorando uma falha no MantisBT, o software em que o rastreador é executado, disse ontem a distribuição empresar",
+      "category": "VULNERABILIDADES",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html",
+      "published": "2027-01-02T12:00:38+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhw02BlPmqsiAOIRGNyLAzDpS4blG4Vo8FrA0NlrOaf2Dwzw-NZhyphenhyphenisgC1aJdeU2p97bpZFoFWhrrVshK4_YAuII9gb3keD51B1QWecbaJMgl8-JNuK-6bgv9Av1s1cK5MA9r-zQj_VY2-qNv3C4oUY3eznpigvgEgDp87alwqY1UYpAoimwIgMbIK2oKM/s1600/almalinux.jpg"
+    },
+    {
       "title": "Novo kit de exploração d0wnp0ur tem como alvo usuários do iOS 27 por meio de sites invadidos sem interação do usuário",
-      "summary": "A primeira cadeia de exploração conhecida direcionada ao iOS 27 surgiu e os agentes de ameaças estão usando-a ativamente para infectar alvos por meio do navegador Safari da Apple, de acordo com novas descobertas do iVerify e do Report URI. O código de exploraç",
+      "summary": "A primeira cadeia de exploração conhecida direcionada ao iOS 27 surgiu, e os agentes de ameaças estão usando-a ativamente para infectar alvos por meio do navegador Safari da Apple, de acordo com novas descobertas do iVerify e do Report URI. O código de explora",
       "category": "VULNERABILIDADES",
       "source": "The Hacker News",
       "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
@@ -39,7 +93,7 @@
     },
     {
       "title": "Foxit confirma violação do console de administração e pede aos usuários do Microsoft Entra que revoguem segredos de aplicativos",
-      "summary": "A Foxit divulgou que foi alvo de um ataque cibernético coordenado direcionado a seus sistemas, incluindo o Foxit Admin Console, após relatos de logins maliciosos em massa em aplicativos FoxIT PDF SSO. “Os invasores exploraram uma vulnerabilidade de autorização",
+      "summary": "A Foxit divulgou que foi alvo de um ataque cibernético coordenado direcionado a seus sistemas, incluindo o Foxit Admin Console, após relatos de logins maliciosos em massa nos aplicativos FoxIT PDF SSO. “Os invasores exploraram uma vulnerabilidade de autorizaçã",
       "category": "VULNERABILIDADES",
       "source": "The Hacker News",
       "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
@@ -108,60 +162,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
       "published": "2026-12-31T20:56:54+00:00",
       "image": ""
-    },
-    {
-      "title": "Mudando a economia da segurança cibernética dos agentes com MAI Cyber ​​2 Flash",
-      "summary": "A IA está reduzindo os custos de ataque. Saiba como o MAI Cyber ​​2 Flash no MDASH ajuda os defensores a identificar vulnerabilidades, expandir os testes de penetração e otimizar os custos do modelo. A postagem Mudando a economia da segurança cibernética de ag",
-      "category": "INCIDENTES",
-      "source": "Microsoft Security",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/",
-      "published": "2026-12-31T20:00:00+00:00",
-      "image": ""
-    },
-    {
-      "title": "Anthropic confirma ataques cibernéticos fracassados ​​em meio a violação de IA do Google",
-      "summary": "A Anthropic confirmou que foi alvo de ataques cibernéticos malsucedidos na mesma época em que hackers invadiram o Google e roubaram código de dois de seus modelos Gemini AI. [...]",
-      "category": "INCIDENTES",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
-      "published": "2026-12-31T16:14:11+00:00",
-      "image": ""
-    },
-    {
-      "title": "A violação de dados do Vail Resorts expôs informações pessoais de 8,9 milhões de hóspedes",
-      "summary": "Quase 9 milhões de endereços de e-mail dos sistemas do Vail Resorts foram vazados depois que a gangue de extorsão Inception publicou dados roubados. [...]",
-      "category": "INCIDENTES",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
-      "published": "2026-12-31T15:49:47+00:00",
-      "image": ""
-    },
-    {
-      "title": "ZeroTier divulga violação vinculada à suspeita de dia zero e incentiva os usuários a recriar redes",
-      "summary": "ZeroTier divulgou detalhes de uma violação que envolveu acesso não autorizado aos seus sistemas, aproveitando uma suspeita de vulnerabilidade de dia zero em sua plataforma Legacy Central. De acordo com o fornecedor de soluções de rede virtual, o incidente ocor",
-      "category": "VULNERABILIDADES",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
-      "published": "2026-12-31T15:17:26+00:00",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiKwIBLoVFPJQfW-Txeu4HEKZ0ieC2oBKZ0VlVUgDAtxZPtKfxiKN8KKqzTnp4snEHaKuxqkRpGvI7LupC99XHoTUagF8y0UaRpwwkqPccxIxEukWY4jWYjX9Gfde6gnIftp6kzVhmkqV8Vr3mqxj53sxUr_xtsVZWohBVyfva0gpbMfVzZgGUR9YelNEWZ/s1600/zero.jpg"
-    },
-    {
-      "title": "Zoho confirma violação de dados após hackers comprometerem contas de funcionários",
-      "summary": "A Zoho divulgou uma violação de dados depois que hackers comprometeram as contas de trabalho de dois funcionários por meio de um ataque de engenharia social. [...]",
-      "category": "INCIDENTES",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
-      "published": "2026-12-31T14:45:30+00:00",
-      "image": ""
-    },
-    {
-      "title": "Seu sistema Quote-to-Cash é o pior lugar para aprender sobre segurança de IA da Agentic",
-      "summary": "",
-      "category": "CLOUD & IA",
-      "source": "Dark Reading",
-      "url": "https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security",
-      "published": "2026-12-31T14:30:54+00:00",
-      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltd066ef06ad2271b4/6b2c2d6b7586536e29af9591/analytics-andreypopov-getty-2264719422.jpg?width=720&quality=80&disable=upscale"
     }
   ]
 }
